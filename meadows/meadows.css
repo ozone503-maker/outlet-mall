@@ -79,7 +79,7 @@ html:has(body.meadows){scroll-snap-type:y proximity}
 /* wide: the one view with a volcano, far off */
 .paint--wide{background:linear-gradient(180deg,#8FCDF0,#D9EFF6 75%)}
 .paint--wide .paint__far{background:#A9B9C9;
-  clip-path:polygon(0 100%,18% 78%,34% 64%,46% 56%,52% 55%,60% 60%,76% 74%,100% 88%,100% 100%)}
+  clip-path:polygon(0 100%,22% 92%,40% 84%,50% 81%,56% 81.5%,68% 86%,86% 94%,100% 98%,100% 100%);opacity:.85}
 .paint--wide .paint__mid{background:
   radial-gradient(ellipse 40% 50% at 15% 100%,#6FA35C 98%,transparent),
   radial-gradient(ellipse 50% 46% at 80% 100%,#5E9550 98%,transparent),
@@ -90,10 +90,10 @@ html:has(body.meadows){scroll-snap-type:y proximity}
 .paint--canopy{background:radial-gradient(ellipse at 50% 0,#F5F1C8 0,#BFE0A8 30%,#6FA35C 80%)}
 .paint--canopy .paint__far{background:repeating-linear-gradient(90deg,transparent 0 9%,rgba(62,90,50,.55) 9% 10.5%,transparent 10.5% 17%)}
 .paint--canopy .paint__mid{background:
-  radial-gradient(circle at 14% 18%,var(--lehua) 0 1.2%,transparent 1.6%),
-  radial-gradient(circle at 22% 10%,var(--lehua) 0 1%,transparent 1.4%),
-  radial-gradient(circle at 80% 14%,var(--lehua) 0 1.2%,transparent 1.6%),
-  radial-gradient(circle at 70% 22%,var(--lehua) 0 .9%,transparent 1.3%),
+  radial-gradient(circle at 14% 18%,var(--lehua) 0 .6%,transparent .9%),
+  radial-gradient(circle at 22% 10%,var(--lehua) 0 .5%,transparent .8%),
+  radial-gradient(circle at 80% 14%,var(--lehua) 0 .6%,transparent .9%),
+  radial-gradient(circle at 70% 22%,var(--lehua) 0 .5%,transparent .8%),
   radial-gradient(ellipse 22% 60% at 0 100%,#2E6E3E 98%,transparent),
   radial-gradient(ellipse 24% 64% at 100% 100%,#2A653A 98%,transparent)}
 .paint--canopy .paint__near{background:
