@@ -1,0 +1,136 @@
+{
+  "_schema": "Kudoken Meadows as a place. Each stop is a spot on the ground you can stand at. pos is metres on the ground plane (x east, z north, back door at 0,0), facing is degrees from north. Layers are stacked by depth in metres from where you stand: the web page uses depth for parallax, a VR build can place the same layer that far away. art is a filename under /meadows/assets/; a missing file shows a labeled slot. video plays a loop from the game's own site.",
+  "_how_to_add": "Add a stop object in walking order. kind picks the fixture built into it: scene (just the place), signage, paddock, track, gate. Nothing else needs to change.",
+  "world": {
+    "name": "Kudoken Meadows",
+    "game": "https://monkeyjockey.space/",
+    "time_of_day": "late afternoon, after rain"
+  },
+  "stops": [
+    {
+      "id": "back-door",
+      "name": "Back door",
+      "kind": "scene",
+      "pos": { "x": 0, "z": 0 },
+      "facing": 0,
+      "sky": "dusk",
+      "eyebrow": "Behind the Outlet Mall",
+      "title": "Out the back of the arcade",
+      "line": "Through the service door and into the light. Mind the step, it's been wet all week.",
+      "layers": [
+        { "art": "back-door.jpg", "depth": 6, "need": "The arcade's rear service door, seen from outside" }
+      ]
+    },
+    {
+      "id": "back-lot",
+      "name": "Back lot",
+      "kind": "scene",
+      "pos": { "x": 8, "z": 22 },
+      "facing": 10,
+      "sky": "afternoon",
+      "eyebrow": "The back lot",
+      "title": "Where the pavement gives up",
+      "line": "Wet basalt, a few puddles worth jumping, and ginger coming up through the cracks.",
+      "layers": [
+        { "art": "back-lot.jpg", "depth": 20, "need": "The back lot: wet basalt, pavement running out into green" }
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "The gate",
+      "kind": "gate",
+      "pos": { "x": 14, "z": 46 },
+      "facing": 0,
+      "sky": "wide",
+      "eyebrow": "You are entering",
+      "title": "Kudoken Meadows",
+      "line": "Named for a racetrack in Portland that isn't there anymore. This one is.",
+      "layers": [
+        { "art": "gate.jpg", "depth": 400, "need": "Wide establishing shot of the gate. The one view where a volcano belongs, far off" }
+      ]
+    },
+    {
+      "id": "path",
+      "name": "The path",
+      "kind": "scene",
+      "pos": { "x": 6, "z": 74 },
+      "facing": 345,
+      "sky": "canopy",
+      "eyebrow": "The path",
+      "title": "Under the ʻōhiʻa",
+      "line": "Monstera leaning in from both sides, red lehua overhead. Follow the paw prints.",
+      "layers": [
+        { "art": "path.jpg", "depth": 15, "need": "A path through ʻōhiʻa, ginger and monstera" }
+      ]
+    },
+    {
+      "id": "signage",
+      "name": "Old signs",
+      "kind": "signage",
+      "pos": { "x": -4, "z": 96 },
+      "facing": 270,
+      "sky": "canopy",
+      "eyebrow": "Still standing from 2021",
+      "title": "The old signs",
+      "line": "These were up before the mall was. Nobody's taking them down.",
+      "signs": [
+        { "art": "poster-2021-1.jpg", "need": "2021 Kudoken poster" },
+        { "art": "poster-2021-2.jpg", "need": "2021 Meadows race ad" },
+        { "art": "poster-2021-3.jpg", "need": "2021 Kudoken poster" }
+      ]
+    },
+    {
+      "id": "paddock",
+      "name": "Paddock",
+      "kind": "paddock",
+      "pos": { "x": 10, "z": 120 },
+      "facing": 90,
+      "sky": "afternoon",
+      "eyebrow": "The paddock",
+      "title": "Say hi to the dogs",
+      "line": "Real rescues, under their real names. Every one of them would rather be running.",
+      "video": "https://monkeyjockey.space/assets/video/ghostbuster-loop.mp4",
+      "layers": [
+        { "art": "paddock.jpg", "depth": 10, "need": "The paddock (only shows if the game's Ghostbuster loop can't load)" }
+      ]
+    },
+    {
+      "id": "track",
+      "name": "The track",
+      "kind": "track",
+      "pos": { "x": 24, "z": 146 },
+      "facing": 0,
+      "sky": "road",
+      "eyebrow": "The track",
+      "title": "Punahēle Sprint, 900 m",
+      "line": "A real road through the rainforest. Long, straight, and usually wet.",
+      "video": "https://monkeyjockey.space/assets/video/road-loop.mp4",
+      "layers": [
+        { "art": "track.jpg", "depth": 900, "need": "Punahēle road, dark wet asphalt (only shows if the game's road loop can't load)" }
+      ],
+      "tracks": [
+        { "name": "Punahēle Sprint", "length": "900 m", "opens": null },
+        { "name": "Rainforest Run", "length": "1400 m", "opens": "2027-01-01T00:00:00-10:00", "opens_label": "Jan 1, 2027" },
+        { "name": "Kīlauea Long Run", "length": "2100 m", "opens": "2027-02-14T00:00:00-10:00", "opens_label": "Feb 14, 2027" }
+      ]
+    },
+    {
+      "id": "start",
+      "name": "Starting gate",
+      "kind": "start",
+      "pos": { "x": 24, "z": 160 },
+      "facing": 0,
+      "sky": "gold",
+      "eyebrow": "The starting gate",
+      "title": "Monkey Jockey",
+      "presented": "Brought to you by the Kudoken",
+      "line": "Pick a dog, pick a rider, and go.",
+      "button": "Go to the race",
+      "video": "https://monkeyjockey.space/assets/video/title-5.mp4",
+      "poster": "https://monkeyjockey.space/assets/share/og-card.jpg?v=5",
+      "layers": [
+        { "art": "starting-gate.jpg", "depth": 12, "need": "The starting gate (only shows if the game's title video can't load)" }
+      ]
+    }
+  ]
+}
