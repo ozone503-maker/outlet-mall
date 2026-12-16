@@ -184,8 +184,8 @@
     "name": "Kudoken Meadows",
     "path": "/meadows/",
     "image": "/assets/meadows.jpg",
-    "description": "Behind the mall. Open grounds, mostly unfinished.",
+    "description": "Out the arcade's back door, past the paddock, to the Monkey Jockey track.",
     "district": "meadows",
-    "status": "construction"
+    "status": "open"
   }
 ]

@@ -2,42 +2,128 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kudoken Meadows &middot; Fruity Puppy Outlet Mall</title>
+<meta name="description" content="Out the back of the arcade, past the paddock, to the track. Monkey Jockey, brought to you by the Kudoken.">
 <link rel="stylesheet" href="/mall.css">
 <link rel="stylesheet" href="/meadows/meadows.css">
 </head>
 <body class="meadows">
 
-<section class="backdoor">
-  <div class="lamp"></div>
-  <p class="backdoor__eyebrow">Behind the Outlet Mall</p>
-  <p class="backdoor__line">Past the arcade, through the service door, across the
-    back lot. The lamp's been on out here a long time.</p>
-</section>
+<!-- The walk. Each .stop is one place you pass through, top to bottom.
+     Scenes load their art from /meadows/assets/ by filename. A missing file
+     shows a marked art slot instead; drop the file in and the slot fills.
+     See README.md for the full slot list. -->
 
-<section class="gate">
-  <div class="gate__arch">
-    <div class="gate__small">You are entering</div>
-    <h1 class="gate__name">Kudoken Meadows</h1>
+<nav class="trail" id="trail" aria-label="Where you are in the Meadows"></nav>
+
+<section class="stop stop--backdoor" id="backdoor" data-stop="Back door">
+  <div class="scene" data-art="back-door.jpg"
+       data-need="Photo: the arcade's rear service door from outside, at night, one lamp on"></div>
+  <div class="stop__band">
+    <div class="lamp" aria-hidden="true"></div>
+    <p class="eyebrow">Behind the Outlet Mall</p>
+    <p class="line">Out the back of the arcade, through the service door. The lamp's
+      been on out here a long time.</p>
+    <a class="onward" href="#back-lot">Keep walking</a>
   </div>
-  <p class="gate__note">Open grounds. Some of it is finished, most of it isn't.</p>
 </section>
 
-<div class="fence"></div>
+<section class="stop" id="back-lot" data-stop="Back lot">
+  <div class="scene" data-art="back-lot.jpg"
+       data-need="Photo: the back lot, wet basalt and pavement running out into green"></div>
+  <div class="stop__band">
+    <p class="eyebrow">The back lot</p>
+    <p class="line">Wet rock and a row of dumpsters nobody has been assigned to. The
+      pavement ends where the ginger starts.</p>
+    <a class="onward" href="#gate">Keep walking</a>
+  </div>
+</section>
 
-<section class="grounds">
+<section class="stop stop--gate" id="gate" data-stop="The gate">
+  <div class="scene" data-art="gate.jpg"
+       data-need="Wide establishing shot: the Meadows gate with the volcano far off (the one wide view where a volcano belongs)"></div>
+  <div class="stop__band stop__band--center">
+    <div class="arch">
+      <div class="arch__small">You are entering</div>
+      <h1 class="arch__name">Kudoken Meadows</h1>
+    </div>
+    <p class="line">Named for a racetrack in Portland that isn't there anymore.</p>
+    <a class="onward" href="#path">Keep walking</a>
+  </div>
+</section>
+
+<section class="stop" id="path" data-stop="The path">
+  <div class="scene" data-art="path.jpg"
+       data-need="Photo: a path through ʻōhiʻa, ginger and monstera"></div>
+  <div class="stop__band">
+    <p class="eyebrow">The path</p>
+    <p class="line">ʻŌhiʻa on both sides, monstera trying to get across. If it rained
+      this morning, and it did, watch the rock.</p>
+    <a class="onward" href="#signage">Keep walking</a>
+  </div>
+</section>
+
+<section class="stop stop--signage" id="signage" data-stop="Old signage">
+  <div class="stop__band stop__band--flow">
+    <p class="eyebrow">Signage from 2021</p>
+    <p class="line">Some of this was up before the mall was. It stays up.</p>
+    <div class="signs">
+      <div class="sign" data-art="poster-2021-1.jpg" data-need="2021 Kudoken poster"></div>
+      <div class="sign" data-art="poster-2021-2.jpg" data-need="2021 Meadows race ad"></div>
+      <div class="sign" data-art="poster-2021-3.jpg" data-need="2021 Kudoken poster"></div>
+    </div>
+    <a class="onward" href="#paddock">Keep walking</a>
+  </div>
+</section>
+
+<section class="stop stop--paddock" id="paddock" data-stop="Paddock">
+  <div class="scene" data-video="https://monkeyjockey.space/assets/video/ghostbuster-loop.mp4"
+       data-art="paddock.jpg" data-need="Photo: the paddock fence and stalls"></div>
+  <div class="stop__band stop__band--flow">
+    <p class="eyebrow">The paddock</p>
+    <p class="line">Real rescues, under their real names. They'd rather be running.</p>
+    <div class="stalls" id="stalls"></div>
+    <a class="onward" href="#track">Keep walking</a>
+  </div>
+</section>
+
+<section class="stop stop--track" id="track" data-stop="The track">
+  <div class="scene" data-video="https://monkeyjockey.space/assets/video/road-loop.mp4"
+       data-art="track.jpg" data-need="Still: Punahēle road, dark wet asphalt, long and straight"></div>
+  <div class="stop__band stop__band--flow">
+    <p class="eyebrow">The track</p>
+    <h2 class="big">Punahēle Sprint, 900 m</h2>
+    <p class="line">A real road through the rainforest. Long, straight, usually wet.</p>
+    <div class="board" id="board"></div>
+    <a class="onward" href="#start">Keep walking</a>
+  </div>
+</section>
+
+<section class="stop stop--start" id="start" data-stop="Starting gate">
+  <div class="scene" data-video="https://monkeyjockey.space/assets/video/title-5.mp4"
+       data-poster="https://monkeyjockey.space/assets/share/og-card.jpg?v=5"
+       data-art="starting-gate.jpg" data-need="Still: the starting gate"></div>
+  <div class="stop__band stop__band--center">
+    <p class="eyebrow">The starting gate</p>
+    <h2 class="mj">Monkey Jockey</h2>
+    <p class="by">Brought to you by the Kudoken</p>
+    <a class="door" href="https://monkeyjockey.space/">Go to the race</a>
+    <p class="fine">Opens monkeyjockey.space in a new tab. The Meadows stay right here.</p>
+  </div>
+</section>
+
+<section class="grounds" id="grounds" data-stop="Also out here">
   <div class="plot">
     <div class="purse">
       <div><b id="purse-bal">0</b><small>Tickets on you</small></div>
     </div>
 
-    <div class="sect"><h2>The grounds</h2><span></span></div>
-    <p class="sect__note">What's out here, and what's still being built.</p>
+    <div class="sect"><h2>Also out here</h2><span></span></div>
     <div class="lots" id="lots"></div>
 
     <p class="legacy">The Meadows were laid out in <em>2021</em> and left alone for
-      a while. Signage from that era is still standing. We're not taking it down.</p>
+      a while. They're open again.</p>
   </div>
 </section>
 
@@ -53,20 +139,6 @@
 <script src="/mall.js" defer></script>
 <script src="/mall-tickets.js" defer></script>
 <script src="/meadows/meadows.js" defer></script>
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const prev = document.getElementById('nav-prev');
-  const next = document.getElementById('nav-next');
-  const unitId = 'meadows';
-  const prevUnit = window.mallNav.getPrev(unitId);
-  const nextUnit = window.mallNav.getNext(unitId);
-  
-  if (prevUnit) prev.href = prevUnit.path;
-  else prev.style.display = 'none';
-  
-  if (nextUnit) next.href = nextUnit.path;
-  else next.style.display = 'none';
-});
-</script>
+<script src="/video-governor.js" defer></script>
 </body>
 </html>
