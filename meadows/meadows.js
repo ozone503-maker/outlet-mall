@@ -395,11 +395,11 @@
     }
     markMap(0, stops);
 
-    /* arriving from a link like /meadows/#start */
-    if (location.hash) {
-      var t = document.getElementById(location.hash.slice(1));
-      if (t) setTimeout(function () { t.scrollIntoView({ block: "start" }); }, 0);
-    }
+    /* arriving from a link like /meadows/#start; otherwise start at the
+       back door (the browser would keep the grounds pinned in view) */
+    var t = location.hash && document.getElementById(location.hash.slice(1));
+    if (t) setTimeout(function () { t.scrollIntoView({ block: "start" }); }, 0);
+    else window.scrollTo(0, 0);
   }
 
   function fallback() {

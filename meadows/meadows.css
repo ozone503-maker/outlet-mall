@@ -13,7 +13,7 @@
   --ease:cubic-bezier(.22,1,.36,1); --bounce:cubic-bezier(.34,1.56,.64,1);
   --pad:clamp(16px,4vw,56px); --round:ui-rounded,"SF Pro Rounded","Nunito","Varela Round",system-ui,sans-serif;
 }
-body.meadows{background:#E7F0DF;color:var(--ink);padding-bottom:64px}
+body.meadows{overflow-anchor:none;background:#E7F0DF;color:var(--ink);padding-bottom:64px}
 html:has(body.meadows){scroll-snap-type:y proximity}
 
 /* ---------- top bar ---------- */
@@ -52,9 +52,11 @@ html:has(body.meadows){scroll-snap-type:y proximity}
 .paint--dusk{background:linear-gradient(180deg,#FFB38A 0%,#F9D3B4 42%,#D8C3EA 100%)}
 .paint--dusk .paint__far{background:radial-gradient(circle at 70% 38%,#FFE7A8 0 6%,rgba(255,231,168,.4) 9%,transparent 20%)}
 .paint--dusk .paint__mid{background:
-  linear-gradient(90deg,transparent 0 38%,#5A4E46 38% 62%,transparent 62%) 0 100%/100% 74% no-repeat,
-  linear-gradient(90deg,transparent 0 41%,#FFD79A 41% 59%,transparent 59%) 0 100%/100% 64% no-repeat,
-  linear-gradient(180deg,#9C8E86,#7B6F69)}
+  radial-gradient(ellipse 9% 7% at 64% 18%,rgba(255,226,160,.95) 0,rgba(255,215,154,.35) 60%,transparent),
+  linear-gradient(90deg,transparent 0 56%,#FFE2A6 56% 68%,transparent 68%) 0 100%/100% 64% no-repeat,
+  linear-gradient(90deg,transparent 0 54%,#5A4A3E 54% 70%,transparent 70%) 0 100%/100% 70% no-repeat,
+  repeating-linear-gradient(180deg,transparent 0 22px,rgba(0,0,0,.05) 22px 24px),
+  linear-gradient(180deg,#C2A48C,#A48873)}
 .paint--dusk .paint__near{background:linear-gradient(180deg,#4F5658,#3B4142);
   box-shadow:inset 0 14px 30px rgba(255,215,154,.25)}
 
@@ -238,7 +240,7 @@ html:has(body.meadows){scroll-snap-type:y proximity}
 .legacy em{font-style:normal;color:var(--wood);font-weight:700}
 
 /* ---------- the map ---------- */
-.map{position:fixed;left:12px;bottom:80px;z-index:900;width:136px;padding:8px;border-radius:20px;
+.map{position:fixed;right:12px;bottom:190px;z-index:900;width:136px;padding:8px;border-radius:20px;
   background:rgba(255,248,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
   box-shadow:0 8px 26px rgba(34,48,31,.2);opacity:0;pointer-events:none;transition:opacity 400ms var(--ease)}
 body.is-walking .map{opacity:1;pointer-events:auto}
@@ -276,7 +278,7 @@ body.is-walking .steps{opacity:1;pointer-events:auto}
   .card{padding:18px 18px 16px;border-radius:20px}
   .mtop{font-size:.72rem}
   .mtop__home{display:none}
-  .map{bottom:auto;top:60px;left:10px}
+  .map{bottom:auto;top:60px;left:10px;right:auto}
   .steps{display:none}
   .slot{top:60px}
 }
