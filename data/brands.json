@@ -1,0 +1,325 @@
+{
+  "_schema": "The Fruity Puppy wing of the Outlet Mall. One record per brand. scripts/build-brand-stores.mjs turns each record into its brand store (units/<store>/index.html) and its merch store shell (units/<merch>/index.html). Facts come from fruitypuppy.com (read Dec 17, 2026). A field left out means fruitypuppy.com didn't say; the page leaves that line off rather than guess.",
+  "_images": "An image is either a path in this repo (starts with /) or a full https URL on fruitypuppy.com. If a photo can't load, the page shows a painted card in the brand's colours with the photo's name on it, so nothing looks broken. To keep a copy in the repo, drop it in units/<store>/assets/ and change the path here.",
+  "_room": "Where the store sits in the wing, for the VR build. pos is metres on the mall floor (x along the hallway, z into the store), facing is degrees, size is the floor plan in metres. Same convention as meadows/data/walk.json.",
+  "_how_to_rebuild": "After editing this file run: node scripts/build-brand-stores.mjs && node scripts/prerender-directory.mjs",
+
+  "wing": {
+    "name": "The Fruity Puppy wing",
+    "line": "One family, six fridges. Every brand has its store and its merch store right next door.",
+    "shop": "https://www.fruitypuppy.com/store"
+  },
+
+  "brands": [
+    {
+      "id": "fruity-puppy",
+      "store": "fruity-puppy-skincare",
+      "merch": "fruity-puppy-merch",
+      "name": "Fruity Puppy",
+      "store_name": "Fruity Puppy Skincare",
+      "product": "Fruity Puppy Original",
+      "short": "Original",
+      "tagline": "Skin eats. Feed it well.",
+      "kind": "Fresh biological skin cream",
+      "colors": { "main": "#E2558F", "soft": "#FFD9E8", "deep": "#7A1F48", "sun": "#FFB347" },
+      "icon": "jar",
+      "status": "available",
+      "facts": [
+        { "label": "Size", "value": "2 oz jar" },
+        { "label": "Price", "value": "$59.99" },
+        { "label": "Fridge Club", "value": "$49.99 a month" },
+        { "label": "Free sample", "value": "Pay $5 shipping" }
+      ],
+      "stats": [
+        { "big": "45%", "small": "fresh fruit" },
+        { "big": "17", "small": "antioxidants" },
+        { "big": "6", "small": "Hawaiian botanicals" },
+        { "big": "0", "small": "synthetic fragrance" }
+      ],
+      "about": [
+        "The flagship. Fresh biological skin cream made with 45% real Hawaiian fruit, ice-extracted and handmade on the Big Island.",
+        "It lives in the fridge because it's alive in the way yogurt is alive. The fruit in the jar was growing on a volcano within walking distance of the kitchen it was made in."
+      ],
+      "hero": {
+        "video": "https://www.fruitypuppy.com/images/hero/home-hero.mp4",
+        "poster": "/units/fruity-puppy-skincare/assets/booth.jpg",
+        "alt": "Pink robot dog at a market booth with Fruity Puppy jars"
+      },
+      "ingredients_title": "What's in the jar",
+      "ingredients": [
+        { "name": "Lilikoi", "role": "Passionfruit, the bright one", "image": "https://www.fruitypuppy.com/images/ingredients/lilikoi.webp" },
+        { "name": "Papaya", "role": "Fruit enzymes", "image": "https://www.fruitypuppy.com/images/ingredients/papaya.webp" },
+        { "name": "Cranberry hibiscus", "role": "Red leaf, protective pigments", "image": "https://www.fruitypuppy.com/images/ingredients/cranberry-hibiscus.webp" },
+        { "name": "Ice cream bean", "role": "Sweet pod pulp", "image": "https://www.fruitypuppy.com/images/ingredients/ice-cream-bean.webp" },
+        { "name": "Spearmint", "role": "Cool, fresh leaf", "image": "https://www.fruitypuppy.com/images/ingredients/spearmint.webp" },
+        { "name": "Aloe vera", "role": "Slip and soothe", "image": "https://www.fruitypuppy.com/images/ingredients/aloe-vera.webp" },
+        { "name": "Shea butter", "role": "Butter base", "image": "https://www.fruitypuppy.com/images/process/butter-block.jpg" },
+        { "name": "Mango butter", "role": "Butter base", "image": "https://www.fruitypuppy.com/images/process/lipid-batch.jpg" },
+        { "name": "Cocoa butter", "role": "Butter base", "image": "https://www.fruitypuppy.com/images/process/cream-texture.jpg" },
+        { "name": "92° coconut oil", "role": "Oil base", "image": "https://www.fruitypuppy.com/images/process/open-cream.jpg" }
+      ],
+      "how_to": [],
+      "gallery": [
+        { "image": "https://www.fruitypuppy.com/images/actions/fresh-open-jars.webp", "caption": "A fresh batch, still open, right before the lids go on." },
+        { "image": "/units/fruity-puppy-skincare/assets/jars.jpg", "caption": "The label: a pink dog on a papaya." },
+        { "image": "/units/fruity-puppy-skincare/assets/farm.jpg", "caption": "Lilikoi, picked by hand on the farm out back." },
+        { "image": "https://www.fruitypuppy.com/images/process/fruit-on-ice.jpg", "caption": "Fruit goes on ice, not in a heater." },
+        { "image": "/units/fruity-puppy-skincare/assets/science.jpg", "caption": "Ipo explains what mint does for skin." },
+        { "image": "/units/fruity-puppy-skincare/assets/samples.jpg", "caption": "Little pink sample jars for the curious." }
+      ],
+      "buy": { "label": "Shop Fruity Puppy Original", "url": "https://www.fruitypuppy.com/store/product/fruity-puppy-original" },
+      "extra_links": [
+        { "label": "Free sample", "url": "https://www.fruitypuppy.com/store/product/free-sample" },
+        { "label": "Fridge Club", "url": "https://www.fruitypuppy.com/store/product/fridge-club" }
+      ],
+      "page": "https://www.fruitypuppy.com/",
+      "label_collection": true,
+      "room": { "pos": { "x": 0, "z": 0 }, "facing": 0, "size": { "w": 12, "d": 16 } },
+      "merch_room": { "pos": { "x": 12, "z": 0 }, "facing": 0, "size": { "w": 10, "d": 14 } }
+    },
+
+    {
+      "id": "thorny-toad",
+      "store": "thorny-toad",
+      "merch": "thorny-toad-merch",
+      "hand_built": true,
+      "name": "Thorny Toad",
+      "store_name": "Thorny Toad Toner Warehouse",
+      "product": "Thorny Toad Face Juice",
+      "short": "Face Juice",
+      "tagline": "Five volcano plants. Four functions.",
+      "kind": "Hawaiian botanical toner",
+      "colors": { "main": "#22A867", "soft": "#D6F5E3", "deep": "#0D4A2E", "sun": "#3DE0FF" },
+      "icon": "toad",
+      "status": "available",
+      "facts": [
+        { "label": "Size", "value": "2 fl oz (59 ml)" },
+        { "label": "Price", "value": "$29.99" },
+        { "label": "Keep", "value": "Refrigerated" }
+      ],
+      "how_to": [
+        "Wash your face and pat it dry.",
+        "Spray two or three times on your skin or on a cotton pad.",
+        "Wait about 30 seconds, then moisturize if you use one."
+      ],
+      "buy": { "label": "Shop Face Juice", "url": "https://www.fruitypuppy.com/store/product/thorny-toad" },
+      "page": "https://www.fruitypuppy.com/thorny-toad",
+      "label_collection": true,
+      "room": { "pos": { "x": 24, "z": 0 }, "facing": 0, "size": { "w": 14, "d": 18 } },
+      "merch_room": { "pos": { "x": 38, "z": 0 }, "facing": 0, "size": { "w": 10, "d": 14 } }
+    },
+
+    {
+      "id": "moon-tea",
+      "store": "moon-tea",
+      "merch": "moon-tea-merch",
+      "name": "Moon Tea",
+      "store_name": "Moon Tea",
+      "product": "Moon Tea",
+      "short": "Moon Tea",
+      "tagline": "Evening botanical toner",
+      "kind": "Night toner, Face Juice's evening twin",
+      "colors": { "main": "#6A4FC4", "soft": "#E6DEFF", "deep": "#23175A", "sun": "#FFD36E" },
+      "icon": "moon",
+      "status": "coming-soon",
+      "facts": [
+        { "label": "Price", "value": "$29.99" },
+        { "label": "Status", "value": "Coming soon" },
+        { "label": "Keep", "value": "Refrigerated" }
+      ],
+      "about": [
+        "The night shift. Face Juice works the day, Moon Tea mists on after the evening wash, before cream.",
+        "Six plants, brewed cold. It's also the one to reach for after sun, sweat, or a long day."
+      ],
+      "hero": {
+        "video": "https://www.fruitypuppy.com/images/hero/moon-tea-hero.mp4",
+        "poster": "https://www.fruitypuppy.com/images/hero/moon-tea-hero-poster.jpg",
+        "alt": "Moon Tea at night on the farm"
+      },
+      "ingredients_title": "Six plants in the pot",
+      "ingredients": [
+        { "name": "Blackberry leaf", "role": "Tannins for structure", "image": "https://www.fruitypuppy.com/images/moon-tea/ingredients/blackberry-leaf.jpg" },
+        { "name": "Orange peel", "role": "Whole citrus peel, acids and aroma", "image": "https://www.fruitypuppy.com/images/moon-tea/ingredients/orange-peel.jpg" },
+        { "name": "Green tea", "role": "Polyphenols, antioxidant support", "image": "https://www.fruitypuppy.com/images/moon-tea/ingredients/green-tea.jpg" },
+        { "name": "Spearmint", "role": "Fresh leaf, cool finish", "image": "https://www.fruitypuppy.com/images/moon-tea/ingredients/spearmint.jpg" },
+        { "name": "Cranberry hibiscus shoots", "role": "Young red growth, protective pigments", "image": "https://www.fruitypuppy.com/images/moon-tea/ingredients/cranberry-hibiscus-shoots.jpg" },
+        { "name": "Filtered aloe pulp", "role": "Slip, hydration, softness", "image": "https://www.fruitypuppy.com/images/moon-tea/ingredients/aloe.jpg" }
+      ],
+      "how_to": [
+        "Shake it gently.",
+        "Mist onto clean skin at night and let it soak in.",
+        "If you like, seal it in with a little Fruity Puppy Original or FPX."
+      ],
+      "gallery": [
+        { "image": "https://www.fruitypuppy.com/images/moon-tea/night-01-cabin-pond.jpg", "caption": "The cabin by the pond, after dark." },
+        { "image": "https://www.fruitypuppy.com/images/moon-tea/night-02-pond-ferns.jpg", "caption": "Ferns at the water's edge." },
+        { "image": "https://www.fruitypuppy.com/images/moon-tea/night-03-purple-sky.jpg", "caption": "Purple sky over the jungle." },
+        { "image": "https://www.fruitypuppy.com/images/moon-tea/night-04-purple-lagoon.jpg", "caption": "The lagoon, lit up." }
+      ],
+      "buy": { "label": "Moon Tea on the Fruity Puppy store", "url": "https://www.fruitypuppy.com/store/product/moon-tea" },
+      "page": "https://www.fruitypuppy.com/moon-tea",
+      "label_collection": true,
+      "room": { "pos": { "x": 48, "z": 0 }, "facing": 0, "size": { "w": 12, "d": 16 } },
+      "merch_room": { "pos": { "x": 60, "z": 0 }, "facing": 0, "size": { "w": 10, "d": 14 } }
+    },
+
+    {
+      "id": "desert-squirt",
+      "store": "desert-squirt",
+      "merch": "desert-squirt-merch",
+      "name": "Desert Squirt",
+      "store_name": "Desert Squirt",
+      "product": "Desert Squirt",
+      "short": "Desert Squirt",
+      "tagline": "For skin that's been parched.",
+      "kind": "Dry-climate botanical toner",
+      "colors": { "main": "#D9692F", "soft": "#FBE6CC", "deep": "#6B2B12", "sun": "#3FA7B5" },
+      "icon": "cactus",
+      "status": "returning",
+      "facts": [
+        { "label": "Status", "value": "Coming back to the fridge" },
+        { "label": "Loved in", "value": "Texas, Arizona, New Mexico" }
+      ],
+      "about": [
+        "The Southwest sibling of Face Juice. A mineral-rich mist for skin worn down by sun, air conditioning, altitude and desert air.",
+        "Same four-function toner system as Face Juice, built for dry country. It's on its way back to the fridge line."
+      ],
+      "hero": {
+        "video": "https://www.fruitypuppy.com/images/hero/desert-squirt-hero.mp4",
+        "poster": "https://www.fruitypuppy.com/images/hero/desert-squirt-hero-poster.jpg",
+        "alt": "Desert Squirt in Southwest light"
+      },
+      "ingredients_title": "Four jobs, four jars",
+      "ingredients_note": "fruitypuppy.com hasn't named the plants yet. The jars below are the four jobs they do.",
+      "ingredients": [
+        { "name": "Hold", "role": "Mucilage", "image": "https://www.fruitypuppy.com/images/desert-squirt/ingredients/jar-green.jpg" },
+        { "name": "pH", "role": "Acid", "image": "https://www.fruitypuppy.com/images/desert-squirt/ingredients/jar-gold.jpg" },
+        { "name": "Tannins", "role": "Defense", "image": "https://www.fruitypuppy.com/images/desert-squirt/ingredients/jar-red-leaf.jpg" },
+        { "name": "Catalyst", "role": "Signal", "image": "https://www.fruitypuppy.com/images/desert-squirt/ingredients/jar-amber-field.jpg" }
+      ],
+      "how_to": [
+        "Mist your skin before cream.",
+        "Let the minerals settle.",
+        "Reach for it when skin feels tight, sandy or wind-burned, and on heat or travel days."
+      ],
+      "gallery": [],
+      "buy": { "label": "Desert Squirt on the Fruity Puppy store", "url": "https://www.fruitypuppy.com/store/product/desert-squirt" },
+      "page": "https://www.fruitypuppy.com/desert-squirt",
+      "label_collection": false,
+      "room": { "pos": { "x": 70, "z": 0 }, "facing": 0, "size": { "w": 12, "d": 16 } },
+      "merch_room": { "pos": { "x": 82, "z": 0 }, "facing": 0, "size": { "w": 10, "d": 14 } }
+    },
+
+    {
+      "id": "lava-guava",
+      "store": "lava-guava",
+      "merch": "lava-guava-merch",
+      "name": "Lava-Guava",
+      "store_name": "Lava-Guava Bomb Balm",
+      "product": "Lava-Guava Bomb Balm",
+      "short": "Bomb Balm",
+      "tagline": "Heat happens.",
+      "kind": "Firm, shea-free bomb balm",
+      "colors": { "main": "#E2432A", "soft": "#FFE0D6", "deep": "#5E140B", "sun": "#FF8FB3" },
+      "icon": "volcano",
+      "status": "coming-soon",
+      "facts": [
+        { "label": "Size", "value": "2 oz" },
+        { "label": "Plants", "value": "Seven" },
+        { "label": "Free of", "value": "Shea, essential oils, synthetic fragrance" },
+        { "label": "Status", "value": "Coming soon" }
+      ],
+      "about": [
+        "When heat, sweat, moisture and friction team up and make relentless jungle funk, this is the answer. Firm in the jar, softens on contact, stays where you put it.",
+        "Made for the parts of real bodies that work, rub and sweat: thighs, feet, under folds, working hands, rubbing seams. Small jungle batches on Hawaiʻi Island."
+      ],
+      "hero": {
+        "video": "https://www.fruitypuppy.com/images/hero/lava-guava-hero.mp4",
+        "poster": "https://www.fruitypuppy.com/images/lava-guava/open-balm.webp",
+        "alt": "Open jars of Lava-Guava Bomb Balm"
+      },
+      "ingredients_title": "The crew behind the bomb",
+      "ingredients": [
+        { "name": "Lava-Guava leaf", "role": "Tannin-rich backbone, from the invasive guava in the lava beds", "image": "https://www.fruitypuppy.com/images/lava-guava/guava-growth.webp" },
+        { "name": "Stickerbush shoots", "role": "Harvested by hand at FlashTown", "image": "https://www.fruitypuppy.com/images/lava-guava/stickerbush-harvest.webp" },
+        { "name": "Ti leaf", "role": "Whole leaf" },
+        { "name": "Papaya leaf", "role": "Whole leaf" },
+        { "name": "Cranberry hibiscus", "role": "Red leaf" },
+        { "name": "Wild spearmint", "role": "Fresh leaf, not essential oil" },
+        { "name": "Ginger leaf", "role": "Whole leaf" },
+        { "name": "The base", "role": "Mango, deodorized cocoa and 92° coconut oil", "image": "https://www.fruitypuppy.com/images/lava-guava/finished-batch.webp" }
+      ],
+      "how_to": [
+        "Warm a little between your fingertips.",
+        "Press it onto clean, dry skin where heat and friction hit hardest.",
+        "Add more only if you need it."
+      ],
+      "gallery": [
+        { "image": "/units/lava-guava/assets/hero.jpg", "caption": "The label: a lava creature holding half a guava, grinning about it." },
+        { "image": "https://www.fruitypuppy.com/images/lava-guava/fresh-leaves.webp", "caption": "Whole plants, freshly gathered." },
+        { "image": "/units/lava-guava/assets/erv.png", "caption": "Erv does quality control. He won't argue about this one in public." },
+        { "image": "https://www.fruitypuppy.com/images/lava-guava/lava-guava-circle.png", "caption": "Defunkolate it." }
+      ],
+      "buy": { "label": "Lava-Guava on the Fruity Puppy store", "url": "https://www.fruitypuppy.com/store/product/lava-guava" },
+      "page": "https://www.fruitypuppy.com/lava-guava",
+      "label_collection": true,
+      "room": { "pos": { "x": 92, "z": 0 }, "facing": 0, "size": { "w": 12, "d": 16 } },
+      "merch_room": { "pos": { "x": 104, "z": 0 }, "facing": 0, "size": { "w": 10, "d": 14 } }
+    },
+
+    {
+      "id": "fpx",
+      "store": "fpx-boutique",
+      "merch": "fpx-merch",
+      "name": "FPX",
+      "store_name": "FPX Boutique",
+      "product": "FPX, Fruity Puppy Extra Strength",
+      "short": "FPX",
+      "tagline": "Original. Amplified.",
+      "kind": "Extra-strength exfoliating fruit cream",
+      "colors": { "main": "#E8A400", "soft": "#FFF0C2", "deep": "#3A2A00", "sun": "#FF5E8A" },
+      "icon": "star",
+      "status": "coming-soon",
+      "facts": [
+        { "label": "Size", "value": "2 oz" },
+        { "label": "Price", "value": "$59.99" },
+        { "label": "Status", "value": "Coming soon" },
+        { "label": "Heads up", "value": "Not for sensitive skin" }
+      ],
+      "about": [
+        "Fruity Puppy Original, turned up. Same formula, then more papaya and added starfruit, for the strongest exfoliating cream Fruity Puppy makes.",
+        "The badge says it plainly: not for sensitive skin. Patch test first and start slower than you would with Original."
+      ],
+      "hero": {
+        "video": "https://www.fruitypuppy.com/images/hero/fpx-hero.mp4",
+        "poster": "https://www.fruitypuppy.com/images/fpx/starfruit-harvest.jpg",
+        "alt": "Starfruit harvest for FPX"
+      },
+      "ingredients_title": "What gets turned up",
+      "ingredients": [
+        { "name": "More papaya", "role": "Extra fruit enzymes", "image": "https://www.fruitypuppy.com/images/ingredients/papaya.webp" },
+        { "name": "Starfruit", "role": "Natural fruit acids", "image": "https://www.fruitypuppy.com/images/fpx/starfruit-harvest.jpg" },
+        { "name": "The Original base", "role": "Fresh whole fruit, plant lipids, plant butters", "image": "https://www.fruitypuppy.com/images/products/original-jar.png" }
+      ],
+      "how_to": [
+        "Patch test before you use it more widely.",
+        "Use a small amount on clean, dry skin. No scrubbing needed.",
+        "Start less often than you would with Original.",
+        "Keep it away from your eyes, and off sensitive, broken or irritated skin. Stop if it irritates.",
+        "Keep it in the fridge."
+      ],
+      "gallery": [
+        { "image": "/units/fpx-boutique/assets/hero.jpg", "caption": "The FPX badge: a robot puppy with starfruit at sunset." },
+        { "image": "https://www.fruitypuppy.com/images/fpx/when-original-isnt-enough.jpg", "caption": "When Original isn't enough." },
+        { "image": "/units/fpx-boutique/assets/ipo.png", "caption": "Ipo runs the boutique floor. Tall, pink, and unbothered." },
+        { "image": "https://www.fruitypuppy.com/images/fpx/humans-and-robots-make-puppy.png", "caption": "Humans and robots make Puppy." },
+        { "image": "/units/fpx-boutique/assets/mark.jpg", "caption": "The original pink label, where it all started." }
+      ],
+      "buy": { "label": "FPX on the Fruity Puppy store", "url": "https://www.fruitypuppy.com/store/product/fpx" },
+      "page": "https://www.fruitypuppy.com/fpx",
+      "label_collection": true,
+      "room": { "pos": { "x": 114, "z": 0 }, "facing": 0, "size": { "w": 12, "d": 16 } },
+      "merch_room": { "pos": { "x": 126, "z": 0 }, "facing": 0, "size": { "w": 10, "d": 14 } }
+    }
+  ]
+}

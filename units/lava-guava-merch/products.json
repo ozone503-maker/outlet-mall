@@ -1,0 +1,59 @@
+{
+  "_read_me": "Merch Bot: add products to \"products\". Each one hangs on the rack named in its \"rack\". Open hangers show for every slot a rack still has free. Full guide: /docs/MERCH-BOT.md",
+  "_product_shape": {
+    "id": "unique-slug-for-this-piece",
+    "name": "Name exactly as it is sold",
+    "rack": "hoodies",
+    "image": "assets/your-photo.jpg  (or a full https URL)",
+    "price": "$00.00 as shown on the real store",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "status": "available  or  coming-soon",
+    "buy_url": "https://www.fruitypuppy.com/store/product/...",
+    "blurb": "One short line"
+  },
+  "store": "lava-guava-merch",
+  "brand": "lava-guava",
+  "racks": [
+    {
+      "id": "jackets",
+      "name": "Jackets",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "sweatsuits",
+      "name": "Sweatsuits",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "hoodies",
+      "name": "Hoodies",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "jerseys",
+      "name": "Jerseys",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "hats",
+      "name": "Hats",
+      "slots": 3,
+      "wall": "counter"
+    }
+  ],
+  "products": []
+}

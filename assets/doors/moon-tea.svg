@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Moon Tea">
+  <rect width="600" height="800" fill="#E6DEFF"/>
+  <rect x="0" y="0" width="600" height="130" fill="#23175A"/>
+  <text x="300" y="82" text-anchor="middle" font-family="ui-rounded,'Nunito','Varela Round',system-ui,sans-serif" font-size="52" font-weight="800" fill="#FFFFFF">Moon Tea</text>
+  <rect x="0" y="120" width="75" height="70" fill="#6A4FC4"/><rect x="75" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="150" y="120" width="75" height="70" fill="#6A4FC4"/><rect x="225" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="300" y="120" width="75" height="70" fill="#6A4FC4"/><rect x="375" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="450" y="120" width="75" height="70" fill="#6A4FC4"/><rect x="525" y="120" width="75" height="70" fill="#FFFFFF"/><circle cx="37.5" cy="190" r="37.5" fill="#6A4FC4"/><circle cx="112.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="187.5" cy="190" r="37.5" fill="#6A4FC4"/><circle cx="262.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="337.5" cy="190" r="37.5" fill="#6A4FC4"/><circle cx="412.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="487.5" cy="190" r="37.5" fill="#6A4FC4"/><circle cx="562.5" cy="190" r="37.5" fill="#FFFFFF"/>
+  <rect x="50" y="290" width="500" height="290" rx="34" fill="#FFF8EC" stroke="#23175A" stroke-width="10"/>
+  <g transform="translate(225 330) scale(6.2)" fill="#6A4FC4"><path d="M15.5 3a8.5 8.5 0 1 0 5.4 14.9A7 7 0 0 1 15.5 3z"/><circle cx="18" cy="6" r="1.2"/><circle cx="20.5" cy="10" r=".8"/></g>
+  <rect x="190" y="600" width="220" height="200" rx="18" fill="#23175A"/>
+  <circle cx="380" cy="700" r="9" fill="#FFD36E"/>
+  <text x="300" y="660" text-anchor="middle" font-family="ui-rounded,'Nunito',system-ui,sans-serif" font-size="26" font-weight="700" fill="#E6DEFF">MOON TEA</text>
+</svg>
