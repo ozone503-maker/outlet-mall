@@ -26,6 +26,7 @@ body.bk{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,
   -webkit-backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(42,35,32,.16);font:600 .8rem/1 var(--round);
   max-width:calc(100vw - 20px)}
 .bk-top a,.bk-top span{text-decoration:none;color:var(--ink-2);padding:9px 13px;border-radius:999px;white-space:nowrap}
+.bk-top a span{padding:0;border-radius:0}
 .bk-top a:hover,.bk-top a:focus-visible{background:var(--cream-2);color:var(--ink)}
 .bk-top .here{background:var(--main);color:#fff;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
 @media (max-width:520px){.bk-top .hide-sm{display:none}}
