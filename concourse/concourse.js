@@ -375,6 +375,11 @@ async function start() {
     else if (hash && jumpTo(hash, true)) { /* deep link to a store */ }
     else if (!startId || !jumpTo(startId)) setHere(0);
   });
+  window.addEventListener('hashchange', () => {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (h === 'map') { history.replaceState(null, '', location.pathname + location.search); openMap(); }
+    else if (h) jumpTo(h, true);
+  });
   window.addEventListener('resize', () => { if (here >= 0) walk.scrollTo({ left: centerOf(here), behavior: 'auto' }); });
 }
 
