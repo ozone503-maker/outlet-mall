@@ -59,8 +59,13 @@ ${items}
   </nav>`;
 }
 
+// Photos from fruitypuppy.com go through the mall's own /fp/ proxy (see vercel.json),
+// because the shop won't serve its images straight to another site.
+const FP = 'https://www.fruitypuppy.com/';
+function media(u) { return u && u.startsWith(FP) ? '/fp/' + u.slice(FP.length) : u; }
+
 function img(src, alt, label, extra = '') {
-  return `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy" decoding="async" data-fallback data-label="${esc(label || alt)}"${extra}>`;
+  return `<img src="${esc(media(src))}" alt="${esc(alt)}" loading="lazy" decoding="async" data-fallback data-label="${esc(label || alt)}"${extra}>`;
 }
 
 function tile(t) {
@@ -132,7 +137,7 @@ ${b.gallery.map((g) => `      <figure><div class="pic">${img(g.image, g.caption,
     .map((l) => `<a href="${esc(l.url)}">${esc(l.label)} &#8599;</a>`).join('');
   const hero = b.hero || {};
   const video = hero.video
-    ? `\n    <video muted loop playsinline preload="metadata"${hero.poster ? ` poster="${esc(hero.poster)}"` : ''}><source src="${esc(hero.video)}" type="video/mp4"></video>` : '';
+    ? `\n    <video muted loop playsinline preload="metadata"${hero.poster ? ` poster="${esc(media(hero.poster))}"` : ''}><source src="${esc(media(hero.video))}" type="video/mp4"></video>` : '';
   const desc = `${b.product}: ${b.kind.toLowerCase()}. ${b.tagline} In the Fruity Puppy wing of the Outlet Mall.`;
 
   return `${head(`${b.store_name} | Fruity Puppy Outlet Mall`, desc, hero.poster || '/assets/entrance.jpg', b)}
@@ -148,7 +153,7 @@ ${GEN}
 <header class="bk-hero" id="top">
   <div class="bk-hero__paint"></div>
   <div class="bk-hero__media">
-    ${hero.poster ? `<img src="${esc(hero.poster)}" alt="${esc(hero.alt || b.product)}" decoding="async" data-fallback="hide">` : ''}${video}
+    ${hero.poster ? `<img src="${esc(media(hero.poster))}" alt="${esc(hero.alt || b.product)}" decoding="async" data-fallback="hide">` : ''}${video}
   </div>
   <div class="bk-card">
     <p class="bk-eyebrow">Fruity Puppy wing &middot; ${esc(b.kind)}</p>

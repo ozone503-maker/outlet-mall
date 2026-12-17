@@ -20,6 +20,7 @@
 
   function src(path) {
     if (!path) return "";
+    path = path.replace(/^https:\/\/www\.fruitypuppy\.com\//, "/fp/");
     if (/^https?:\/\//.test(path) || path.charAt(0) === "/") return path;
     return base + path.replace(/^\.?\//, "");
   }
