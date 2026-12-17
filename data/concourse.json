@@ -1,0 +1,85 @@
+{
+  "_schema": "The mall as a place. Metres on the ground plane: x east, z north, the front entrance at 0,0. Headings are degrees from north (0 north, 90 east). Wings are walked in this order; each one starts where the one before it ends. Stores come from data/stores.json and land in the first wing that lists their district (a wing with \"*\" takes anything unclaimed), in stores.json order. concourse/layout.js turns this file into a position and facing for every store, which the web walk, the mall map and a later 3D/VR build all read.",
+  "_how_to_add": "A new store needs nothing here: add it to data/stores.json and it shows up in its district's wing. Use stores.<id> only to override something (sign art, sign colour). To move a whole group, edit a wing's districts. kind is corridor (stores on both sides), court (an open square, stores on its free walls) or door (one store at the end, like the arcade's back door).",
+  "world": {
+    "name": "Fruity Puppy Outlet Mall",
+    "bay": 12,
+    "corridor_width": 16,
+    "court_size": 30,
+    "ceiling": 7
+  },
+  "entrance": {
+    "name": "Front entrance",
+    "video": "/assets/approach.mp4",
+    "poster": "/assets/approach-poster.jpg"
+  },
+  "wings": [
+    {
+      "id": "fruity-puppy-wing",
+      "name": "Fruity Puppy Wing",
+      "kind": "corridor",
+      "heading": 0,
+      "districts": ["main"],
+      "color": "#FF7AA8",
+      "bench_every": 4
+    },
+    {
+      "id": "center-court",
+      "name": "Center Court",
+      "kind": "court",
+      "heading": 0,
+      "districts": [],
+      "art": "/assets/concourse/center-court.jpg",
+      "need": "Center Court: the open square under the big skylight, a fountain in the middle",
+      "paint": "fountain"
+    },
+    {
+      "id": "shops-wing",
+      "name": "Shops Wing",
+      "kind": "corridor",
+      "heading": 90,
+      "districts": ["retail", "*"],
+      "color": "#4FB3E8",
+      "bench_every": 4
+    },
+    {
+      "id": "food-court",
+      "name": "Food Court",
+      "kind": "court",
+      "heading": 90,
+      "districts": ["food"],
+      "color": "#FFB238",
+      "art": "/assets/concourse/food-court.jpg",
+      "need": "Food Court: tables and chairs in front of the food counters",
+      "paint": "tables"
+    },
+    {
+      "id": "fun-wing",
+      "name": "Fun Wing",
+      "kind": "corridor",
+      "heading": 180,
+      "districts": ["entertainment"],
+      "last": ["arcade"],
+      "color": "#9B7BFF",
+      "bench_every": 4
+    },
+    {
+      "id": "out-back",
+      "name": "Out the back",
+      "kind": "door",
+      "heading": 180,
+      "districts": ["meadows"],
+      "color": "#7BC86C"
+    }
+  ],
+  "stores": {
+    "_example": { "sign": "/assets/signs/<store-id>.png", "color": "#hex" }
+  },
+  "exits": [
+    { "name": "BroBots Space Factory", "href": "https://brobots.space" },
+    { "name": "Fruity Puppy Shop", "href": "https://www.fruitypuppy.com/store" },
+    { "name": "FruityPuppy.com", "href": "https://fruitypuppy.com" },
+    { "name": "I Ship My Plants", "href": "https://ishipmyplants.shop" },
+    { "name": "Town map", "href": "/map/" }
+  ]
+}
