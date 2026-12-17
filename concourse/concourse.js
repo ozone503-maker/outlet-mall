@@ -323,6 +323,7 @@ async function start() {
   }
   function showMap() {
     mapParts.map.setAttribute('viewBox', mapParts.full.join(' '));
+    mapParts.map.style.height = '';
     placeHere();
     sheet.hidden = false;
     sheet.scrollTop = 0;
@@ -354,8 +355,10 @@ async function start() {
     const t0 = performance.now(), dur = 420;
     sheet.classList.add('zooming');
     mapParts.map.closest('.mallmap__plan').scrollIntoView({ block: 'start', behavior: 'auto' });
+    // Hold the plan's size so only the view moves, not the box.
+    mapParts.map.style.height = mapParts.map.getBoundingClientRect().height + 'px';
     const tick = (t) => {
-      const k = Math.min(1, (t - t0) / dur);
+      const k = Math.max(0, Math.min(1, (t - t0) / dur));
       const e = 1 - Math.pow(1 - k, 3);
       mapParts.map.setAttribute('viewBox', from.map((v, j) => v + (to[j] - v) * e).join(' '));
       if (k < 1) requestAnimationFrame(tick); else setTimeout(done, 90);
