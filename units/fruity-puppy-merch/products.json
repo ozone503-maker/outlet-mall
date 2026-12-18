@@ -25,6 +25,30 @@
   "brand": "fruity-puppy",
   "racks": [
     {
+      "id": "tees",
+      "name": "Tees",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "hoodies",
+      "name": "Hoodies",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "sweatshirts",
+      "name": "Crewnecks",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "hats",
+      "name": "Hats",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
       "id": "jackets",
       "name": "Jackets",
       "slots": 3,
@@ -37,25 +61,94 @@
       "wall": "left"
     },
     {
-      "id": "hoodies",
-      "name": "Hoodies",
-      "slots": 3,
-      "wall": "back"
-    },
-    {
       "id": "jerseys",
       "name": "Jerseys",
       "slots": 3,
       "wall": "right"
-    },
-    {
-      "id": "hats",
-      "name": "Hats",
-      "slots": 3,
-      "wall": "counter"
     }
   ],
-  "products": [],
+  "products": [
+    {
+      "id": "mall-fruity-puppy-tee",
+      "name": "Fruity Puppy Brand Tee",
+      "rack": "tees",
+      "image": "assets/mall-fruity-puppy-tee.jpg",
+      "price": "$17.99",
+      "colors": [
+        "Black",
+        "Dark Grey Heather"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-tee",
+      "blurb": "Skin eats. Feed it well."
+    },
+    {
+      "id": "mall-fruity-puppy-hoodie",
+      "name": "Fruity Puppy Pullover Hoodie",
+      "rack": "hoodies",
+      "image": "assets/mall-fruity-puppy-hoodie.jpg",
+      "price": "$29.99",
+      "colors": [
+        "Black",
+        "Dark Heather"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-hoodie",
+      "blurb": "Skin eats. Feed it well."
+    },
+    {
+      "id": "mall-fruity-puppy-crewneck",
+      "name": "Fruity Puppy Crewneck Sweatshirt",
+      "rack": "sweatshirts",
+      "image": "assets/mall-fruity-puppy-crewneck.jpg",
+      "price": "$25.99",
+      "colors": [
+        "Black",
+        "Dark Heather"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-crewneck",
+      "blurb": "Skin eats. Feed it well."
+    },
+    {
+      "id": "mall-fruity-puppy-beanie",
+      "name": "Fruity Puppy Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/mall-fruity-puppy-beanie.jpg",
+      "price": "$19.99",
+      "colors": [
+        "Black",
+        "Dark Grey"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-beanie",
+      "blurb": "Skin eats. Feed it well."
+    }
+  ],
   "wall": [
     {
       "image": "assets/tee-lava-piranhas.jpg",
