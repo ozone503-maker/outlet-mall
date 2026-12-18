@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LASTHUMAN</title>
+<meta name="description" content="LASTHUMAN. Hoodies, sweatsuits, jackets, hats and jerseys.">
+<link rel="stylesheet" href="/mall.css">
+<link rel="stylesheet" href="/units/lasthuman/lasthuman.css">
+<link rel="stylesheet" href="/units/lasthuman/room.css">
+</head>
+<body class="lasthuman" id="top">
+<div class="lh-page">
+<header class="head">
+  <a class="logo" href="#top"><img src="/lh/art/logos/mon-afternoon-lasthuman-c-header.png" alt="LASTHUMAN" width="1120" height="183"></a>
+  <nav>[ <a href="#top">Home</a> | <a href="https://lasthuman.shop/news/">News</a> | <a href="#shop">Shop</a> | <a href="https://lasthuman.shop/cart/">Cart</a> ]</nav>
+</header>
+<hr>
+<main id="room">
+  <div data-section="intro" id="intro"><h1>LASTHUMAN</h1></div>
+  <div data-section="featured" id="featured" class="merch"><p class="center">Loading...</p></div>
+  <div data-section="line-1" class="rhetoric" id="line-1" hidden></div>
+  <div data-section="merch-1" id="merch-1" class="merch"></div>
+  <div data-section="line-2" class="rhetoric" id="line-2" hidden></div>
+  <div data-section="merch-2" id="merch-2" class="merch"></div>
+  <section data-section="shop" id="shop"><hr><h2>Shop</h2><p class="human-made shop-note">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><div id="shelves" class="merch"></div></section>
+  <div data-section="line-3" class="rhetoric" id="line-3" hidden></div>
+  <section data-section="news" id="news-wall"><hr><h2 id="news-title">News</h2><div id="news" class="news"></div></section>
+</main>
+<hr>
+<footer class="foot"><p class="human-made">nothing in our store is made with generative AI. its all clip art, canva, and fb text tools. made by humans.</p><p id="footer-line">&copy; LASTHUMAN</p></footer>
+</div>
+
+<div id="lh-item" class="lh-item" hidden>
+  <div class="lh-item__box product" role="dialog" aria-modal="true" aria-labelledby="lh-item-title">
+    <p class="lh-item__close"><button type="button" id="lh-item-close">Close</button></p>
+    <h3 id="lh-item-title"></h3>
+    <div class="pics" id="lh-item-pics"></div>
+    <div class="info">
+      <label for="lh-item-pick" id="lh-item-label">Pick one</label>
+      <select id="lh-item-pick"></select>
+      <p><span class="price" id="lh-item-price"></span></p>
+      <p><a class="btn" id="lh-item-buy" href="https://lasthuman.shop/store">Buy</a> <a id="lh-item-page" href="https://lasthuman.shop/store">See it on lasthuman.shop</a></p>
+      <p id="lh-item-desc"></p>
+      <p class="fine">Checkout is lasthuman.shop's own Stripe checkout. Printed to order and shipped by Printify.</p>
+    </div>
+  </div>
+</div>
+
+<div class="unit-nav">
+  <a class="unit-nav__back" href="/" aria-label="Back to hallway">← Back to hallway</a>
+  <div class="unit-nav__doors">
+    <a class="unit-nav__prev" href="#" id="nav-prev" aria-label="Previous store">&larr; Previous</a>
+    <a class="unit-nav__next" href="#" id="nav-next" aria-label="Next store">Next &rarr;</a>
+  </div>
+</div>
+
+<script src="/hallway.js" defer></script>
+<script src="/mall.js" defer></script>
+<script src="/units/lasthuman/ransom.js" defer></script>
+<script src="/units/lasthuman/lasthuman.js" defer></script>
+</body>
+</html>

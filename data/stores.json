@@ -171,6 +171,15 @@
     "status": "open"
   },
   {
+    "id": "lasthuman",
+    "name": "LASTHUMAN",
+    "path": "/units/lasthuman/",
+    "image": "/assets/lasthuman.jpg",
+    "description": "Hoodies, sweatsuits, jackets, hats and jerseys.",
+    "district": "retail",
+    "status": "open"
+  },
+  {
     "id": "peter-herres",
     "name": "Peter's Rocks",
     "path": "/units/peter-herres/",
