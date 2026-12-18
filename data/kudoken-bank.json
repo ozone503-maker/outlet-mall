@@ -1,0 +1,44 @@
+{
+  "_about": "Shared settings for the Kudoken wallet and KDU checkout, used by every site that loads /kudoken/kdu-pay.js and by /api/kdu-verify. mode is off, testnet or live. testnet runs on Base Sepolia with test KDU that has no value. live stays off until Base has a real KDU token and the merchants below have real receiving wallets.",
+  "mode": "testnet",
+  "usd_per_kdu": 0.0001,
+  "usd_per_kdu_note": "Test rate, close to the Uniswap price on Dec 18 2026. Jessie sets the real rate.",
+  "chains": {
+    "base-sepolia": {
+      "chain_id": 84532,
+      "token": "0xA3e077C25d3e2279B1429eDb9F25071674C53b51",
+      "rpc": "https://base-sepolia-rpc.publicnode.com",
+      "explorer": "https://sepolia.basescan.org",
+      "note": "Test KDU from the kudoken.space wallet demo (v4 branch). No value."
+    },
+    "base": {
+      "chain_id": 8453,
+      "token": null,
+      "rpc": "https://base-rpc.publicnode.com",
+      "explorer": "https://basescan.org",
+      "note": "Filled in after KDU is bridged to Base."
+    },
+    "ethereum": {
+      "chain_id": 1,
+      "token": "0x09851dd4760a8ed111f850affb38b10f84e80c8a",
+      "explorer": "https://etherscan.io",
+      "note": "Real KDU today. Checkout does not run here."
+    }
+  },
+  "merchants": {
+    "default": {
+      "testnet": "0x000000000000000000000000000000000000dEaD",
+      "live": null,
+      "note": "Placeholder burn address for test KDU. The real receiving wallet comes from Jessie."
+    }
+  },
+  "items": {
+    "kudoken-credit-union": {
+      "test-order": { "usd": 1.0, "name": "Test order, one dollar" }
+    }
+  },
+  "get_kdu": {
+    "label": "Get real KDU on Uniswap (Ethereum)",
+    "url": "https://app.uniswap.org/explore/pools/ethereum/0x7324ee57e121963dced1089661cdfdfc1c11923d"
+  }
+}

@@ -2,6 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "^/(kudoken/.*|data/kudoken-bank\\.json)$",
+      "headers": {
+        "access-control-allow-origin": "*"
+      },
+      "continue": true
+    },
+    {
       "src": "^/fp/(.*)$",
       "dest": "https://www.fruitypuppy.com/$1",
       "headers": {

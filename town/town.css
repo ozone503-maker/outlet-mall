@@ -124,3 +124,7 @@ a.exhibit:hover,a.exhibit:focus-visible{transform:translate(-2px,-2px);box-shado
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 a:focus-visible{outline:3px solid var(--road);outline-offset:3px}
+.teller__glass:has(.kdu-box){border-style:solid;background:#fff;min-height:0}
+.teller__try{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin:0 18px 18px;padding:16px;border:2px solid var(--d);border-radius:10px}
+.teller__try b{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--d)}
+.teller__try p{margin:.4em 0 0;max-width:46ch;color:var(--ink-2);font-size:.9rem}

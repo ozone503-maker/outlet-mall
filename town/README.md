@@ -29,4 +29,4 @@ Put it in `site.url` for that place in `data/town.json`, set `status` to `live`,
 Each new room shows its building from the town map until a photo lands at `units/<id>/assets/storefront.jpg`. Drop the file in and it covers the map building. No code change. What each photo should show is in `need` in `data/town.json`.
 
 ## The wallet
-The Kudoken Credit Union has a teller window, `#kudoken-wallet` (`data-kudoken-wallet`), where the shared Kudoken wallet module mounts once it's built. No payment code lives here.
+The Kudoken Credit Union has a teller window, `#kudoken-wallet` (`data-kudoken-wallet`). The shared wallet from `/kudoken/kdu-pay.js` mounts there, with a one dollar test checkout beside it. How it works and how other sites use it: `kudoken/README.md`.

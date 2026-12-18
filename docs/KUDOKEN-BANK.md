@@ -1,6 +1,9 @@
 # Kudoken Bank: KDU checkout plan (Dec 18 2026)
 
-Status: plan only, no code yet. Waiting on Jessie's go-ahead to build.
+Status (Dec 18): first build on Base Sepolia test network. Wallet and a one dollar
+test checkout in the Kudoken Credit Union teller window, a server check for
+payments, one shared config. Test KDU only, paid to a placeholder burn address.
+How to use it on other sites: kudoken/README.md.
 
 ## What Jessie said
 - Shoppers pay in KDU or USD only. USD stays on Stripe.
@@ -61,5 +64,12 @@ Open meaning of "sell": his stores selling for KDU (covered above), or
 shoppers selling to each other for KDU (a marketplace, a bigger build).
 
 ## Needed from Jessie
-- Receiving wallet address for KDU (only from him).
+- Receiving wallet address for KDU (only from him). Testnet uses a placeholder
+  burn address until then.
+- Which KDU contract the bank and the Base bridge use: 0x0985... (the one on
+  kudoken.space) or the second Kudoken KDU contract 0xA990... .
+- The real USD per KDU rate (testnet uses 0.0001).
+- Test KDU on Base Sepolia: testers start at zero, so whoever deployed the
+  test token (kudoken repo, v4) has to send some out before a test payment
+  can go through.
 - Which repo holds the Stripe/Printify kit, so paid KDU orders can go to Printify.

@@ -52,10 +52,17 @@ function room(p) {
   <div class="label"><h2>Teller window</h2><span>Your wallet, at the counter</span></div>
   <div class="teller">
    <div class="teller__glass" id="kudoken-wallet" data-kudoken-wallet>
-    <b>Wallet goes here</b>
+    <b>Wallet loading</b>
     <strong>Link a wallet, pay in KDU or USD</strong>
-    <p>The shared Kudoken wallet plugs into this window once it's built, the same one every site in town will use. Nothing here takes payment yet.</p>
+    <p>The shared Kudoken wallet opens here, the same one every site in town uses.</p>
     <div class="teller__pays"><span>KDU</span><span>USD</span></div>
+   </div>
+   <div class="teller__try">
+    <div>
+     <b>Try a checkout</b>
+     <p>A one dollar test order, paid in test KDU on Base Sepolia. It shows how a KDU payment works in any store in town. Dollar prices keep their usual checkout.</p>
+    </div>
+    <div data-kdu-pay data-store="${esc(p.id)}" data-sku="test-order"></div>
    </div>
   </div>
  </section>` : '';
@@ -126,7 +133,7 @@ ${roadList}
 <script src="/hallway.js" defer></script>
 <script src="/mall.js" defer></script>
 <script src="/town/town.js" defer></script>
-</body>
+${p.wallet ? '<script src="/kudoken/kdu-pay.js" defer></script>\n' : ''}</body>
 </html>
 `;
 }
