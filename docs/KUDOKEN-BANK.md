@@ -32,6 +32,25 @@ Status: plan only, no code yet. Waiting on Jessie's go-ahead to build.
 4. Pay in USD: unchanged Stripe flow.
 5. Get KDU button: Uniswap on Base, once a pool exists.
 
+## Everywhere, not just the mall (Jessie, Dec 18)
+Jessie: everything needs to buy and sell with KDU and have a digital wallet
+interface. That covers the connected set: Biorama, BroBots, the outlet mall,
+Kudoken, Fruity Puppy, Monkey Jockey, Fly Hawaii, FlashTown, Rooster Island.
+
+So the build is one shared drop-in module, not a mall-only checkout:
+- kudoken-wallet.js: a wallet button and panel (connect, show address,
+  KDU balance, network switch to Base), same look on every site.
+- KDU pay: one call any site makes with an item, a USD price and a merchant
+  wallet; it converts with the shared rate and sends transfer().
+- One shared config (contract per chain, rate, merchant wallets per store).
+- One shared order-check function that confirms the payment on chain.
+- The mall goes first; each other site adds one script tag and a config entry.
+- The mall's play-money ledger (mall-kudokens.js) can read the real wallet
+  balance once a wallet is linked.
+
+Open meaning of "sell": his stores selling for KDU (covered above), or
+shoppers selling to each other for KDU (a marketplace, a bigger build).
+
 ## Needed from Jessie
 - Receiving wallet address for KDU (only from him).
 - Which repo holds the Stripe/Printify kit, so paid KDU orders can go to Printify.
