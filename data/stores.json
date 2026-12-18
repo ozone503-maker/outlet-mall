@@ -103,7 +103,7 @@
     "name": "Thorny Toad Toner Warehouse",
     "path": "/units/thorny-toad/",
     "image": "/assets/thorny-toad.jpg",
-    "description": "Face Juice: Hawai\u02bbi small-batch botanical facial toner. Five plants, four principles.",
+    "description": "Face Juice: Hawaiʻi small-batch botanical facial toner. Five plants, four principles.",
     "district": "main",
     "status": "open"
   },
@@ -149,6 +149,15 @@
     "path": "/units/museum/",
     "image": "/assets/museum.jpg",
     "description": "Natural history, dinosaurs, and discovery.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "fly-hawaii-hangar",
+    "name": "Fly Hawaii Hangar",
+    "path": "/units/fly-hawaii-hangar/",
+    "image": "/assets/fly-hawaii-hangar.jpg",
+    "description": "A bubble dome ship on the pad. Climb in and fly the Big Island.",
     "district": "entertainment",
     "status": "open"
   },
