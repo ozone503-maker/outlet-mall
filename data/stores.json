@@ -189,6 +189,69 @@
     "status": "open"
   },
   {
+    "id": "fruity-puppy-front-door",
+    "name": "Fruity Puppy Front Door",
+    "path": "/units/fruity-puppy-front-door/",
+    "image": "/assets/town/fruity-puppy-front-door.png",
+    "description": "The front door to the whole town. Opens onto fruitypuppy.com.",
+    "district": "town",
+    "status": "open"
+  },
+  {
+    "id": "biorama",
+    "name": "Biorama Apartments",
+    "path": "/units/biorama/",
+    "image": "/assets/town/biorama.png",
+    "description": "The apartments in town. Everyone owns their own room.",
+    "district": "town",
+    "status": "open"
+  },
+  {
+    "id": "kudoken-credit-union",
+    "name": "Kudoken Credit Union",
+    "path": "/units/kudoken-credit-union/",
+    "image": "/assets/town/kudoken-credit-union.png",
+    "description": "Tokens and fulfillment. Earn KDU in the games, spend it in town.",
+    "district": "town",
+    "status": "open"
+  },
+  {
+    "id": "monkey-jockey",
+    "name": "Monkey Jockey",
+    "path": "/units/monkey-jockey/",
+    "image": "/assets/town/monkey-jockey.png",
+    "description": "Rescue-dog races down a lava rock trail.",
+    "district": "town",
+    "status": "open"
+  },
+  {
+    "id": "ishipmyplants",
+    "name": "ishipmyplants",
+    "path": "/units/ishipmyplants/",
+    "image": "/assets/town/ishipmyplants.png",
+    "description": "The real plant store. Plants from the farms, shipped.",
+    "district": "town",
+    "status": "open"
+  },
+  {
+    "id": "flashtown",
+    "name": "FlashTown",
+    "path": "/units/flashtown/",
+    "image": "/assets/town/flashtown.png",
+    "description": "Farm and sanctuary. Where Fruity Puppy is made.",
+    "district": "town",
+    "status": "open"
+  },
+  {
+    "id": "rooster-island",
+    "name": "Rooster Island",
+    "path": "/units/rooster-island/",
+    "image": "/assets/town/rooster-island.png",
+    "description": "The farm across the road from FlashTown.",
+    "district": "town",
+    "status": "open"
+  },
+  {
     "id": "meadows",
     "name": "Kudoken Meadows",
     "path": "/meadows/",

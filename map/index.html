@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Town map | Fruity Puppy Outlet Mall</title>
-<meta name="description" content="The town around Fruity Puppy Outlet Mall. Apartments, a space factory, a credit union, dog races, farms, a robot lounge, and a movie theater.">
+<meta name="description" content="The town around Fruity Puppy Outlet Mall. Tap any building to walk in. Apartments, a space factory, a credit union, dog races, farms, a robot lounge, and a movie theater.">
 <link rel="canonical" href="https://outletmall.space/map/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Town map">
-<meta property="og:description" content="The town around Fruity Puppy Outlet Mall. Apartments, a space factory, a credit union, dog races, farms, a robot lounge, and a movie theater.">
+<meta property="og:description" content="The town around Fruity Puppy Outlet Mall. Tap any building to walk in.">
 <meta property="og:url" content="https://outletmall.space/map/">
 <meta property="og:image" content="https://outletmall.space/assets/town-map.png">
 <meta property="og:image:width" content="1600">
@@ -16,43 +16,68 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/mall.css">
 <style>
-body{margin:0;background:#0B0A08;color:#EFEAE0;font-family:system-ui,-apple-system,sans-serif;line-height:1.5}
-.map{max-width:1400px;margin:0 auto;padding:clamp(28px,6vh,64px) clamp(18px,4vw,64px) 90px}
-.map__back{display:inline-block;margin:0 0 clamp(24px,5vh,48px);color:#8C826C;text-decoration:none;font-size:.9rem;transition:color 180ms cubic-bezier(.22,1,.36,1)}
-.map__back:hover,.map__back:focus-visible{color:#EFEAE0}
-.map h1{margin:0 0 clamp(24px,5vh,48px);font-weight:600;letter-spacing:-.025em;font-size:clamp(2rem,7vmin,4.4rem);line-height:1}
-.map figure{margin:0;padding:clamp(10px,2vw,20px);background:#0F0D0A;border:1px solid #241F18;border-radius:4px}
-.map figure img{display:block;width:100%;height:auto;border-radius:2px}
-.places{list-style:none;margin:clamp(32px,6vh,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.places li{padding:16px 18px;background:#0F0D0A;border:1px solid #241F18;border-radius:4px}
-.places strong{display:block;font-weight:600;font-size:1.05rem;line-height:1.2}
-.places a{color:#EFEAE0;text-decoration:none;border-bottom:1px solid #4A4233}
-.places a:hover,.places a:focus-visible{border-color:#EFEAE0}
-.places span{display:block;margin-top:.3em;font-size:.9rem;color:#9A9184}
+body{margin:0;background:#FFF6E6;color:#1C1712;font-family:system-ui,-apple-system,sans-serif;line-height:1.5}
+.map{max-width:1400px;margin:0 auto;padding:clamp(28px,6vh,64px) clamp(14px,4vw,64px) 90px}
+.map__back{display:inline-block;margin:0 0 clamp(18px,4vh,36px);color:#5B3F8C;text-decoration:none;font-weight:600;font-size:.9rem}
+.map h1{margin:0;font-weight:800;letter-spacing:-.025em;font-size:clamp(2rem,7vmin,4.4rem);line-height:1}
+.map__lede{margin:.6em 0 clamp(18px,4vh,36px);color:#5A5046;max-width:56ch}
+.board{position:relative;margin:0;border:3px solid #5B3F8C;border-radius:14px;overflow:hidden;background:#FFF6E6}
+.board img{display:block;width:100%;height:auto}
+.spot{position:absolute;display:flex;align-items:flex-end;justify-content:center;border-radius:12px;text-decoration:none;
+  outline:3px solid transparent;transition:outline-color 160ms,background 160ms}
+.spot span{margin-bottom:-2px;padding:2px 10px;border-radius:999px 999px 0 0;background:var(--d);color:#fff;font-size:clamp(.5rem,1.1vw,.75rem);font-weight:700;opacity:0;transition:opacity 160ms}
+.spot:hover,.spot:focus-visible{outline-color:var(--d);background:rgba(255,255,255,.18)}
+.spot:hover span,.spot:focus-visible span{opacity:1}
+.places{list-style:none;margin:clamp(28px,6vh,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.places li{background:var(--c);border:2px solid var(--d);border-radius:12px;box-shadow:4px 5px 0 var(--d);overflow:hidden}
+.places .walk{display:block;padding:14px 16px 10px;text-decoration:none;color:inherit}
+.places .walk strong{display:block;font-size:1.05rem;line-height:1.2}
+.places .walk strong::after{content:" \2192";color:var(--d)}
+.places .walk span{display:block;font-size:.85rem;color:#5A5046}
+.places p{margin:0;padding:8px 16px 12px;background:rgba(255,255,255,.55);font-size:.82rem}
+.places .site{color:#1C1712;font-weight:600}
+.places .site::after{content:" \2197"}
+.places em{font-style:normal;color:#5A5046}
+.places em.needed{border-bottom:1px dashed #5A5046}
 </style>
 </head>
+<!-- Built by scripts/build-town.mjs from data/town.json. Edit those, not this file. -->
 <body>
   <main class="map">
     <a class="map__back" href="/">&larr; Back to hallway</a>
     <h1>Town map</h1>
-    <figure>
+    <p class="map__lede">The mall sits in the middle of town. Tap any building to walk in; every place has a door in the mall that opens onto its real site.</p>
+    <figure class="board">
       <img src="/assets/town-map.png" width="1600" height="1260" decoding="async"
-        alt="A map of the town with Fruity Puppy Outlet Mall at the center. Roads connect it to BIORAMA Apartment Complex (user rooms), BroBots Space Factory (retail space), Kudoken Credit Union (tokens and fulfillment), Monkey Jockey (rescue-dog races), Fly Hawaiʻi (tourist game), ishipmyplants (real plant store), Rooster Island (farm), FlashTown (farm and sanctuary), Fruity Puppy (front door), Metal Dicks (robot lounge), and the Movie Theater, with tourists and visitors arriving.">
+        alt="A map of the town with Fruity Puppy Outlet Mall at the center, roads running to every other place: Fruity Puppy (front door), BIORAMA Apartment Complex (user rooms), BroBots Space Factory (retail space), Kudoken Credit Union (tokens and fulfillment), Monkey Jockey (rescue-dog races), Fly Hawaiʻi (tourist game), ishipmyplants (real plant store), Rooster Island (farm), FlashTown (farm and sanctuary), Metal Dicks (robot lounge), Movie Theater (now playing), Tourists and visitors (start at the front entrance).">
+   <a class="spot" href="/" style="left:35.25%;top:40.87%;width:23.63%;height:22.78%;--d:#D9A400" aria-label="Fruity Puppy Outlet Mall: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/fruity-puppy-front-door/" style="left:39%;top:70.16%;width:21.13%;height:11.9%;--d:#C44FB0" aria-label="Fruity Puppy: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/biorama/" style="left:8.25%;top:21.03%;width:21.63%;height:17.06%;--d:#D9802B" aria-label="BIORAMA Apartment Complex: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/brobots-retail/" style="left:32%;top:18.89%;width:15.13%;height:15.87%;--d:#9A9A9A" aria-label="BroBots Space Factory: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/kudoken-credit-union/" style="left:51.5%;top:14.76%;width:20.13%;height:14.44%;--d:#279A8C" aria-label="Kudoken Credit Union: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/monkey-jockey/" style="left:73.75%;top:31.59%;width:15.63%;height:11.27%;--d:#3B8DD6" aria-label="Monkey Jockey: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/fly-hawaii-hangar/" style="left:73.5%;top:44.6%;width:16.13%;height:11.43%;--d:#3550B8" aria-label="Fly Hawaiʻi: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/ishipmyplants/" style="left:10.5%;top:42.46%;width:16.13%;height:10.71%;--d:#6DB33F" aria-label="ishipmyplants: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/rooster-island/" style="left:11.5%;top:58.49%;width:16.13%;height:10.4%;--d:#D0444F" aria-label="Rooster Island: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/flashtown/" style="left:13%;top:72.46%;width:16.13%;height:10.71%;--d:#36A651" aria-label="FlashTown: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/metal-dicks-robot-lounge/" style="left:65.13%;top:60.95%;width:12.88%;height:11.11%;--d:#33B3C0" aria-label="Metal Dicks: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/units/theater/" style="left:78.63%;top:58.73%;width:12.38%;height:11.11%;--d:#9DB12E" aria-label="Movie Theater: walk in"><span>Walk in</span></a>
+   <a class="spot" href="/" style="left:75.5%;top:4.6%;width:16%;height:7.7%;--d:#5B3F8C" aria-label="Tourists and visitors: walk in"><span>Walk in</span></a>
     </figure>
     <ul class="places">
-      <li><strong><a href="/">Fruity Puppy Outlet Mall</a></strong><span>Center of town</span></li>
-      <li><strong>BIORAMA Apartment Complex</strong><span>User rooms</span></li>
-      <li><strong><a href="https://brobots.space" target="_blank" rel="noopener">BroBots Space Factory</a></strong><span>Retail space</span></li>
-      <li><strong>Kudoken Credit Union</strong><span>Tokens and fulfillment</span></li>
-      <li><strong>Monkey Jockey</strong><span>Rescue-dog races</span></li>
-      <li><strong>Fly Hawaiʻi</strong><span>Tourist game</span></li>
-      <li><strong><a href="https://ishipmyplants.shop" target="_blank" rel="noopener">ishipmyplants</a></strong><span>Real plant store</span></li>
-      <li><strong>Rooster Island</strong><span>Farm</span></li>
-      <li><strong>FlashTown</strong><span>Farm and sanctuary</span></li>
-      <li><strong><a href="https://fruitypuppy.com" target="_blank" rel="noopener">Fruity Puppy</a></strong><span>Front door</span></li>
-      <li><strong><a href="/units/metal-dicks-robot-lounge/">Metal Dicks</a></strong><span>Robot lounge</span></li>
-      <li><strong><a href="/units/theater/">Movie Theater</a></strong></li>
-      <li><strong>Tourists and visitors</strong></li>
+   <li style="--c:#FFD84A;--d:#D9A400"><a class="walk" href="/"><strong>Fruity Puppy Outlet Mall</strong><span>Center of town</span></a><p><a class="site" href="https://outletmall.space" target="_blank" rel="noopener">outletmall.space</a></p></li>
+   <li style="--c:#FF9EE0;--d:#C44FB0"><a class="walk" href="/units/fruity-puppy-front-door/"><strong>Fruity Puppy</strong><span>Front door</span></a><p><a class="site" href="https://fruitypuppy.com" target="_blank" rel="noopener">fruitypuppy.com</a></p></li>
+   <li style="--c:#FFBE5C;--d:#D9802B"><a class="walk" href="/units/biorama/"><strong>BIORAMA Apartment Complex</strong><span>User rooms</span></a><p><a class="site" href="https://biorama.space" target="_blank" rel="noopener">biorama.space</a></p></li>
+   <li style="--c:#E8E8E8;--d:#9A9A9A"><a class="walk" href="/units/brobots-retail/"><strong>BroBots Space Factory</strong><span>Retail space</span></a><p><a class="site" href="https://brobots.space" target="_blank" rel="noopener">brobots.space</a></p></li>
+   <li style="--c:#7FE2D6;--d:#279A8C"><a class="walk" href="/units/kudoken-credit-union/"><strong>Kudoken Credit Union</strong><span>Tokens and fulfillment</span></a><p><a class="site" href="https://kudoken.space" target="_blank" rel="noopener">kudoken.space</a></p></li>
+   <li style="--c:#8ED0FF;--d:#3B8DD6"><a class="walk" href="/units/monkey-jockey/"><strong>Monkey Jockey</strong><span>Rescue-dog races</span></a><p><a class="site" href="https://monkeyjockey.space" target="_blank" rel="noopener">monkeyjockey.space</a></p></li>
+   <li style="--c:#7FA0FF;--d:#3550B8"><a class="walk" href="/units/fly-hawaii-hangar/"><strong>Fly Hawaiʻi</strong><span>Tourist game</span></a><p><a class="site" href="https://flyhawaii.space" target="_blank" rel="noopener">flyhawaii.space</a></p></li>
+   <li style="--c:#C3F285;--d:#6DB33F"><a class="walk" href="/units/ishipmyplants/"><strong>ishipmyplants</strong><span>Real plant store</span></a><p><a class="site" href="https://ishipmyplants.shop" target="_blank" rel="noopener">ishipmyplants.shop</a> <em class="soon">launching soon</em></p></li>
+   <li style="--c:#FF8E93;--d:#D0444F"><a class="walk" href="/units/rooster-island/"><strong>Rooster Island</strong><span>Farm</span></a><p><em class="needed">Site address needed</em></p></li>
+   <li style="--c:#8EE59A;--d:#36A651"><a class="walk" href="/units/flashtown/"><strong>FlashTown</strong><span>Farm and sanctuary</span></a><p><em class="needed">Site address needed</em></p></li>
+   <li style="--c:#A3EEF2;--d:#33B3C0"><a class="walk" href="/units/metal-dicks-robot-lounge/"><strong>Metal Dicks</strong><span>Robot lounge</span></a><p><a class="site" href="https://metaldicks.outletmall.space" target="_blank" rel="noopener">metaldicks.outletmall.space</a></p></li>
+   <li style="--c:#E8F57A;--d:#9DB12E"><a class="walk" href="/units/theater/"><strong>Movie Theater</strong><span>Now playing</span></a><p><em class="inside">Inside the mall</em></p></li>
+   <li style="--c:#FFFFFF;--d:#5B3F8C"><a class="walk" href="/"><strong>Tourists and visitors</strong><span>Start at the front entrance</span></a><p><em class="inside">Inside the mall</em></p></li>
     </ul>
   </main>
 </body>
