@@ -1,0 +1,160 @@
+{
+  "_schema": "Every place on the town map (assets/town-map.png, drawn Oct 18) and how the mall reaches it. door = the mall page you walk into. site = the place's own live address; status is live, soon (address known, site not finished yet) or needed (no site found yet, the room shows an 'Address goes here' slot). box = the building on town-map.png in pixels [x0,y0,x1,y1], used for the clickable map. room = true means scripts/build-town.mjs writes units/<id>/index.html from this file. roads = the arrows on the map. Edit this file, then run: node scripts/build-town.mjs",
+  "map": { "image": "/assets/town-map.png", "width": 1600, "height": 1260 },
+  "places": [
+    {
+      "id": "outlet-mall", "name": "Fruity Puppy Outlet Mall", "tag": "Center of town",
+      "color": "#FFD84A", "dark": "#D9A400",
+      "door": "/", "site": { "url": "https://outletmall.space", "status": "live" },
+      "box": [564, 515, 942, 802]
+    },
+    {
+      "id": "fruity-puppy-front-door", "name": "Fruity Puppy", "tag": "Front door",
+      "color": "#FF9EE0", "dark": "#C44FB0",
+      "door": "/units/fruity-puppy-front-door/", "room": true,
+      "site": { "url": "https://fruitypuppy.com", "status": "live" },
+      "box": [624, 884, 962, 1034],
+      "line": "The front door to the whole town. Fresh fruit skin nutrition, handmade in Hawaiʻi, and the way in to the mall.",
+      "need": "The Fruity Puppy front door from the street, mall sign behind it",
+      "exhibits": [
+        { "n": "Shop Fruity Puppy", "d": "The real store. Cream, toner, balm, tea.", "u": "https://www.fruitypuppy.com/store" },
+        { "n": "Skincare in the mall", "d": "The Fruity Puppy shop on the Fruity Puppy Wing.", "u": "/units/fruity-puppy-skincare/" },
+        { "n": "Merch in the mall", "d": "Tees, hats and everything else.", "u": "/units/fruity-puppy-merch/" }
+      ]
+    },
+    {
+      "id": "biorama", "name": "BIORAMA Apartment Complex", "short": "Biorama", "tag": "User rooms",
+      "color": "#FFBE5C", "dark": "#D9802B",
+      "door": "/units/biorama/", "room": true,
+      "site": { "url": "https://biorama.space", "status": "live" },
+      "box": [132, 265, 478, 480],
+      "line": "The apartments in town. Everyone owns their own room: your own domain, your own code, your own hosting, and an AI caretaker that keeps it running.",
+      "need": "The Biorama apartment building, lit windows, one door per tenant",
+      "exhibits": [
+        { "n": "Own your room", "d": "Your domain, your repo, your hosting. One payment, no rent.", "u": "https://biorama.space" },
+        { "n": "The caretaker", "d": "An AI that looks after your site while you live your life.", "u": "https://biorama.space" },
+        { "n": "Kudoken in the building", "d": "Biorama lists Kudoken as a way to pay. The Credit Union is next door.", "u": "/units/kudoken-credit-union/" }
+      ]
+    },
+    {
+      "id": "brobots", "name": "BroBots Space Factory", "tag": "Retail space",
+      "color": "#E8E8E8", "dark": "#9A9A9A",
+      "door": "/units/brobots-retail/",
+      "site": { "url": "https://brobots.space", "status": "live" },
+      "box": [512, 238, 754, 438]
+    },
+    {
+      "id": "kudoken-credit-union", "name": "Kudoken Credit Union", "tag": "Tokens and fulfillment",
+      "color": "#7FE2D6", "dark": "#279A8C",
+      "door": "/units/kudoken-credit-union/", "room": true, "wallet": true,
+      "site": { "url": "https://kudoken.space", "status": "live" },
+      "box": [824, 186, 1146, 368],
+      "line": "The town's bank. Kudoken (KDU) is the town's token: earn it in the games, spend it at the mall and Biorama.",
+      "need": "The Credit Union lobby, teller windows, a big KDU coin on the wall",
+      "exhibits": [
+        { "n": "Earn", "d": "Race at Monkey Jockey, fly deliveries in Fly Hawaiʻi.", "u": "/units/monkey-jockey/" },
+        { "n": "Spend", "d": "kudoken.space lists the mall and Biorama. KDU checkout for the mall is on the way: pay in KDU or USD.", "u": "/" },
+        { "n": "The token", "d": "KDU is an ERC-20 token on Ethereum. Facts and contract on kudoken.space.", "u": "https://kudoken.space" }
+      ]
+    },
+    {
+      "id": "monkey-jockey", "name": "Monkey Jockey", "tag": "Rescue-dog races",
+      "color": "#8ED0FF", "dark": "#3B8DD6",
+      "door": "/units/monkey-jockey/", "room": true,
+      "site": { "url": "https://monkeyjockey.space", "status": "live" },
+      "box": [1180, 398, 1430, 540],
+      "line": "Rescue-dog races. Pick a dog and a rider and run 900 m of lava rock trail through the jungle.",
+      "need": "The starting gate, dogs and riders lined up, jungle behind",
+      "exhibits": [
+        { "n": "Race now", "d": "Punahēle Sprint is open.", "u": "https://monkeyjockey.space" },
+        { "n": "Walk Kudoken Meadows", "d": "The grounds out the back of the mall, all the way to the track.", "u": "/meadows/" },
+        { "n": "Coming up", "d": "Rainforest Run from Jan 1, 2027. Kīlauea Long Run from Feb 14, 2027.", "u": "https://monkeyjockey.space" }
+      ]
+    },
+    {
+      "id": "fly-hawaii", "name": "Fly Hawaiʻi", "tag": "Tourist game",
+      "color": "#7FA0FF", "dark": "#3550B8",
+      "door": "/units/fly-hawaii-hangar/",
+      "site": { "url": "https://flyhawaii.space", "status": "live" },
+      "box": [1176, 562, 1434, 706]
+    },
+    {
+      "id": "ishipmyplants", "name": "ishipmyplants", "tag": "Real plant store",
+      "color": "#C3F285", "dark": "#6DB33F",
+      "door": "/units/ishipmyplants/", "room": true,
+      "site": { "url": "https://ishipmyplants.space", "status": "live" },
+      "box": [168, 535, 426, 670],
+      "line": "The real plant store. Plants from FlashTown Farm and the neighbors, photographed and shipped.",
+      "need": "Plant tables in the sun, boxes packed and ready to ship",
+      "exhibits": [
+        { "n": "The shop", "d": "Plants for sale and shipping on ishipmyplants.space.", "u": "https://ishipmyplants.space" },
+        { "n": "Where they grow", "d": "FlashTown Farm, down the road.", "u": "/units/flashtown/" },
+        { "n": "Next door", "d": "Rooster Island farm.", "u": "/units/rooster-island/" }
+      ]
+    },
+    {
+      "id": "rooster-island", "name": "Rooster Island", "tag": "Farm",
+      "color": "#FF8E93", "dark": "#D0444F",
+      "door": "/units/rooster-island/", "room": true,
+      "site": { "url": "https://roosterisland.space", "status": "soon" },
+      "box": [184, 737, 442, 868],
+      "line": "The farm across the road from FlashTown, growing for Fruity Puppy.",
+      "need": "Rooster Island farm from the road, roosters out front",
+      "exhibits": [
+        { "n": "Grown for Fruity Puppy", "d": "Fruit that goes into the cream.", "u": "/units/fruity-puppy-front-door/" },
+        { "n": "Across the road", "d": "FlashTown Farm.", "u": "/units/flashtown/" },
+        { "n": "Plants to ship", "d": "ishipmyplants, the plant store.", "u": "/units/ishipmyplants/" }
+      ]
+    },
+    {
+      "id": "flashtown", "name": "FlashTown", "tag": "Farm and sanctuary",
+      "color": "#8EE59A", "dark": "#36A651",
+      "door": "/units/flashtown/", "room": true,
+      "site": { "url": "https://flashtown.space", "status": "live" },
+      "box": [208, 913, 466, 1048],
+      "line": "Fruit farm, botanical garden and cat sanctuary on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.",
+      "need": "FlashTown Farm: berries, jungle and a few of the cats",
+      "exhibits": [
+        { "n": "The fruit", "d": "Berries and tropical fruit, watered from the rain.", "u": "/units/fruity-puppy-front-door/" },
+        { "n": "The sanctuary", "d": "About twenty-five cats live here.", "u": "https://flashtown.space" },
+        { "n": "Plants to ship", "d": "ishipmyplants, the plant store.", "u": "/units/ishipmyplants/" }
+      ]
+    },
+    {
+      "id": "metal-dicks", "name": "Metal Dicks", "tag": "Robot lounge",
+      "color": "#A3EEF2", "dark": "#33B3C0",
+      "door": "/units/metal-dicks-robot-lounge/",
+      "site": { "url": "https://metaldicks.outletmall.space", "status": "live" },
+      "box": [1042, 768, 1248, 908]
+    },
+    {
+      "id": "movie-theater", "name": "Movie Theater", "tag": "Now playing",
+      "color": "#E8F57A", "dark": "#9DB12E",
+      "door": "/units/theater/",
+      "site": { "url": "", "status": "inside" },
+      "box": [1258, 740, 1456, 880]
+    },
+    {
+      "id": "tourists", "name": "Tourists and visitors", "tag": "Start at the front entrance",
+      "color": "#FFFFFF", "dark": "#5B3F8C",
+      "door": "/",
+      "site": { "url": "", "status": "inside" },
+      "box": [1208, 58, 1464, 155]
+    }
+  ],
+  "roads": [
+    ["biorama", "brobots"], ["biorama", "kudoken-credit-union"], ["biorama", "ishipmyplants"], ["biorama", "outlet-mall"],
+    ["biorama", "fruity-puppy-front-door"], ["biorama", "tourists"],
+    ["brobots", "kudoken-credit-union"], ["brobots", "outlet-mall"], ["brobots", "monkey-jockey"], ["brobots", "fly-hawaii"],
+    ["brobots", "ishipmyplants"], ["brobots", "rooster-island"], ["brobots", "flashtown"], ["brobots", "metal-dicks"], ["brobots", "tourists"],
+    ["kudoken-credit-union", "outlet-mall"], ["kudoken-credit-union", "monkey-jockey"], ["kudoken-credit-union", "fly-hawaii"],
+    ["kudoken-credit-union", "fruity-puppy-front-door"],
+    ["monkey-jockey", "outlet-mall"], ["monkey-jockey", "fly-hawaii"], ["monkey-jockey", "tourists"],
+    ["fly-hawaii", "outlet-mall"],
+    ["ishipmyplants", "outlet-mall"], ["ishipmyplants", "rooster-island"], ["ishipmyplants", "flashtown"],
+    ["rooster-island", "fruity-puppy-front-door"],
+    ["flashtown", "fruity-puppy-front-door"], ["flashtown", "outlet-mall"],
+    ["outlet-mall", "fruity-puppy-front-door"], ["outlet-mall", "metal-dicks"], ["outlet-mall", "movie-theater"],
+    ["tourists", "metal-dicks"], ["tourists", "movie-theater"]
+  ]
+}

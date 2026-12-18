@@ -1,0 +1,152 @@
+{
+  "_read_me": "Merch Bot: add products to \"products\". Each one hangs on the rack named in its \"rack\". Open hangers show for every slot a rack still has free. Full guide: /docs/MERCH-BOT.md",
+  "_product_shape": {
+    "id": "unique-slug-for-this-piece",
+    "name": "Name exactly as it is sold",
+    "rack": "hoodies",
+    "image": "assets/your-photo.jpg  (or a full https URL)",
+    "price": "$00.00 as shown on the real store",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "status": "available  or  coming-soon",
+    "buy_url": "https://www.fruitypuppy.com/store/product/...",
+    "blurb": "One short line"
+  },
+  "store": "thorny-toad-merch",
+  "brand": "thorny-toad",
+  "racks": [
+    {
+      "id": "tees",
+      "name": "Tees",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "hoodies",
+      "name": "Hoodies",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "sweatshirts",
+      "name": "Crewnecks",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "hats",
+      "name": "Hats",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "jackets",
+      "name": "Jackets",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "sweatsuits",
+      "name": "Sweatsuits",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "jerseys",
+      "name": "Jerseys",
+      "slots": 3,
+      "wall": "right"
+    }
+  ],
+  "products": [
+    {
+      "id": "mall-thorny-toad-tee",
+      "name": "Thorny Toad Brand Tee",
+      "rack": "tees",
+      "image": "assets/mall-thorny-toad-tee.jpg",
+      "price": "$17.99",
+      "colors": [
+        "Black",
+        "Heather Forest"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-thorny-toad-tee",
+      "blurb": "Five volcano plants. Four functions."
+    },
+    {
+      "id": "mall-thorny-toad-hoodie",
+      "name": "Thorny Toad Pullover Hoodie",
+      "rack": "hoodies",
+      "image": "assets/mall-thorny-toad-hoodie.jpg",
+      "price": "$29.99",
+      "colors": [
+        "Black",
+        "Forest Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-thorny-toad-hoodie",
+      "blurb": "Five volcano plants. Four functions."
+    },
+    {
+      "id": "mall-thorny-toad-crewneck",
+      "name": "Thorny Toad Crewneck Sweatshirt",
+      "rack": "sweatshirts",
+      "image": "assets/mall-thorny-toad-crewneck.jpg",
+      "price": "$25.99",
+      "colors": [
+        "Black",
+        "Forest Green"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-thorny-toad-crewneck",
+      "blurb": "Five volcano plants. Four functions."
+    },
+    {
+      "id": "mall-thorny-toad-beanie",
+      "name": "Thorny Toad Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/mall-thorny-toad-beanie.jpg",
+      "price": "$19.99",
+      "colors": [
+        "Black",
+        "Spruce"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-thorny-toad-beanie",
+      "blurb": "Five volcano plants. Four functions."
+    }
+  ]
+}

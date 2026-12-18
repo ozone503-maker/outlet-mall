@@ -1,0 +1,31 @@
+/* Kudoken Reels cabinet */
+.reels{display:grid;gap:clamp(16px,2.6vw,34px);justify-items:center;align-items:center}
+@media (min-aspect-ratio:13/9){.reels{grid-template-columns:minmax(0,auto) minmax(0,340px);justify-content:center}}
+
+.reels__cab{position:relative;width:min(430px,92vw);padding:14px 14px 22px;
+  border-radius:22px 22px 10px 10px;
+  background:linear-gradient(180deg,#ff4fb8,#7d2a8f 46%,#2a0f3a);
+  box-shadow:0 0 0 2px #45c9ff,0 0 34px rgba(255,79,184,.45),0 24px 54px rgba(0,0,0,.7)}
+.reels__marquee{margin:0 0 10px;text-align:center;font-weight:700;letter-spacing:.18em;
+  text-transform:uppercase;color:#fff;font-size:clamp(.8rem,2.4vmin,1rem);
+  text-shadow:0 0 6px #fff,0 0 18px #45c9ff}
+.reels__screen{position:relative;width:100%;aspect-ratio:9/16;max-height:82vh;
+  overflow:hidden;border-radius:12px;background:#05060A;border:2px solid #0a0c14}
+.reels__screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.reels__face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:18px;width:100%;border:0;cursor:pointer;color:#fff;
+  background:radial-gradient(ellipse at 50% 30%,rgba(255,79,184,.35),transparent 70%),#0a0c14}
+.reels__screen.is-on .reels__face{display:none}
+.reels__row{display:flex;gap:10px}
+.reels__row img{width:clamp(64px,17vw,92px);aspect-ratio:1;object-fit:cover;border-radius:10px;
+  box-shadow:0 0 0 2px #45c9ff}
+.reels__go{padding:.85em 2.2em;border-radius:999px;background:#C8FF3D;color:#05060A;
+  font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.8rem;
+  box-shadow:0 0 22px rgba(200,255,61,.5)}
+.reels__face:hover .reels__go,.reels__face:focus-visible .reels__go{background:#fff}
+
+.reels__say{max-width:340px}
+.reels__say p{margin:0 0 13px;font-size:clamp(.86rem,1.6vmin,1rem);line-height:1.62;color:var(--ink-2)}
+.reels__full{display:inline-block;margin-top:6px;padding:.85em 1.8em;border:1px solid var(--cool);
+  color:var(--cool);text-decoration:none;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem}
+.reels__full:hover{background:var(--cool);color:var(--black)}

@@ -1,41 +1,67 @@
 # Kudoken Meadows
 
-A zone, not a page. Sits behind the Outlet Mall, reached out the back of the
-arcade. Built to hold several attractions; two exist so far, both shells.
+The district behind the Outlet Mall, and the virtual home of
+[monkeyjockey.space](https://monkeyjockey.space/). You get here through the
+arcade's rear exit and walk out to the race.
 
-    /outletmall/meadows/                  the zone
-    /outletmall/meadows/gift-shop/        Kudoken Gift Shop
-    /outletmall/meadows/data/             riders.json, dogs.json
-    /outletmall/meadows/assets/           riders/, dogs/, signage
-    /outletmall/units/arcade/monkey-jockey/   reserved game mount
+## The place is data
 
-## Adding an attraction
+Everything about the walk lives in `data/walk.json`. Each stop is a spot on
+the ground:
 
-Add a record to `LOTS` at the top of `meadows.js`:
+| field | what it is |
+|---|---|
+| `pos` | where the stop sits, in metres. `x` east, `z` north, the mall's back door at 0,0 |
+| `facing` | which way you look from there, degrees from north |
+| `sky` | which painted scene sits underneath (dusk, afternoon, wide, canopy, road, gold) |
+| `layers` | art you see from there, each with a `depth` in metres |
+| `kind` | which fixture the stop gets: scene, gate, signage, paddock, track, start |
+| `video` / `poster` | a loop from the game's own site |
 
-    { id, name, state: "open" | "soon", href, ico, desc }
+`meadows.js` turns that into the scrolling walk, the map in the corner, and
+the parallax (layers drift by their depth). A VR or 3D build reads the same
+file: put the camera at `pos`, turn it to `facing`, hang each layer `depth`
+metres away. Nothing about the walk is written into the page itself.
 
-`soon` renders greyed with no link. Set `state: "open"` and give it an `href`
-when it's real. The zone imposes nothing else on what lives inside a lot.
+Add a stop by adding an object to `stops` in walking order. Move one by
+changing its `pos`; the map follows.
 
-## The way in
+## Art slots
 
-`index.html` opens with the back-of-the-mall approach, then the gate, then the
-grounds. To wire the arcade's rear exit, drop a link to `/outletmall/meadows/`
-at the bottom of the arcade unit — the transition reads correctly from there.
+Every stop is painted in CSS, so the walk reads as a place with no art at
+all. Drop a file into `/meadows/assets/` with the name below and it covers
+the painting. Until then the stop shows a small "Art goes here" note naming
+the file.
 
-## Tickets
+| file | stop | what goes there |
+|---|---|---|
+| `back-door.jpg` | Back door | The arcade's rear service door, seen from outside |
+| `back-lot.jpg` | Back lot | Wet basalt, pavement running out into green |
+| `gate.jpg` | The gate | Wide establishing shot of the gate; the one view where a volcano belongs, far off |
+| `path.jpg` | The path | ʻŌhiʻa, ginger and monstera over a path |
+| `poster-2021-1.jpg`, `-2`, `-3` | Old signs | The 2021 Kudoken posters and ads |
+| `dogs/<id>.jpg` | Paddock | One photo per dog (`meatball`, `beaux`, `kira`, `penny`, `mike`, `diva`, `noodle`, `ghostbuster`) |
+| `paddock.jpg` | Paddock | Only shows if the game's Ghostbuster loop can't load |
+| `track.jpg` | The track | Only shows if the game's road loop can't load |
+| `starting-gate.jpg` | Starting gate | Only shows if the game's title video can't load |
 
-The zone displays the balance and never changes it. Only games award and only
-stores spend, both through `MallTickets`.
+## Video
 
-## Legacy assets
+The paddock, the track and the starting gate play the game's own loops
+straight from monkeyjockey.space (`ghostbuster-loop.mp4`, `road-loop.mp4`,
+`title-5.mp4`), using the mall video pattern. If the game's site can't be
+reached, the still art (or the painting) shows instead.
 
-2021 Kudoken material is canon, not clutter. Old signage, race advertising and
-promo art belong in `assets/` and can be placed as period fixtures. Age is part
-of the story here — nothing gets modernised just for looking its age.
+## The rest
 
-## Restraint
+- **Paddock:** names come from the launch roster in `meadows.js` until
+  `data/dogs.json` has records; then dogs.json wins.
+- **Track board:** reads the tracks and their opening dates from walk.json.
+  Locked tracks open on their own on the date, Hawaiʻi time.
+- **Around the grounds:** the gift shop and the results board, plus the
+  arcade ticket balance (read only).
+- **Getting here:** the arcade's rear exit, `kudoken.outletmall.space`, or
+  the hallway door.
 
-The Kudoken is not explained. "Brought to you by the Kudoken" appears as legacy
-branding and is left to do its work. No lore dump on this page.
+Kudoken stays a little mysterious on purpose. The signs say it was here in
+2021. Nobody explains more than that.

@@ -2,6 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "^/fp/(.*)$",
+      "dest": "https://www.fruitypuppy.com/$1",
+      "headers": {
+        "cache-control": "public, max-age=86400"
+      }
+    },
+    {
       "src": "^/$",
       "has": [
         {
@@ -140,6 +147,10 @@
         }
       ],
       "dest": "/meadows/index.html"
+    },
+    {
+      "src": "^/lh/(.*)$",
+      "dest": "https://lasthuman.shop/$1"
     }
   ]
 }

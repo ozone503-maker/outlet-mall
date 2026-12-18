@@ -289,3 +289,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--acid);outline-offse
   .track .cab{width:min(30vw,300px)}
   .focus__stage{max-width:min(460px,44vw)}
 }
+
+/* rear exit to Kudoken Meadows */
+.rear-exit{display:block;width:fit-content;margin:clamp(20px,5vh,56px) auto clamp(80px,12vh,120px);
+  padding:16px 26px;text-align:center;text-decoration:none;color:var(--ink);
+  border:1px solid #6B5436;background:linear-gradient(180deg,#0C1116,#141A16)}
+.rear-exit__small{display:block;font-size:.55rem;letter-spacing:.3em;text-transform:uppercase;color:#C9A227}
+.rear-exit__name{display:block;margin-top:6px;font-size:1.1rem;letter-spacing:.14em;text-transform:uppercase}
+.rear-exit__note{display:block;margin-top:6px;font-size:.72rem;color:var(--ink-3)}
+.rear-exit:hover,.rear-exit:focus-visible{border-color:#C9A227}

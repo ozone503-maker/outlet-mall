@@ -1,15 +1,12 @@
-# Fruity Puppy Merch - Unit 02
+# Fruity Puppy Merch
 
-Merch wall lookbook. The line is not live yet, so this page is honest about that:
-designs on the wall, first drop still in the oven. No SKUs, no prices, no fake
-buy buttons.
+Merch store for Fruity Puppy Skincare (`/units/fruity-puppy-skincare/`), in the Fruity Puppy wing.
 
-## Art (copies from the batch2 pool, `assets/`)
-- `tee-lava-piranhas.jpg` - "Beware of the lava piranhas" FlashTown tee.
-- `tee-cat-pee.jpg` - "Do I smell like cat pee a little bit?" FlashTown tee.
-- `tee-people-food.jpg` - "I feed animals people food" FlashTown tee.
-- `tee-hot-dog-party.jpg` - "So is this your first hot dog party?" FlashTown tee.
+- `index.html` is built by `scripts/build-brand-stores.mjs` from `data/brands.json`. Don't hand-edit it.
+- `products.json` is the stock. Merch Bot owns it. The page reads it live, no build step.
+- `products.json` also has a `wall`: the four FlashTown tee designs from Jessie's tee library
+  (`tee-lava-piranhas.jpg`, `tee-cat-pee.jpg`, `tee-people-food.jpg`, `tee-hot-dog-party.jpg`).
+  They are design mockups, not photographed garments, so they hang on the wall, not the racks.
+- `assets/` holds product photos. Point a product's `image` at `assets/<file>`.
 
-All four are FlashTown Hawaii designs from Jessie's tee library, presented as
-design mockups, not photographed garments. Do not caption them as products for
-sale until the drop is real.
+How to add a product: see `/docs/MERCH-BOT.md`.

@@ -2,44 +2,59 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kudoken Meadows &middot; Fruity Puppy Outlet Mall</title>
+<meta name="description" content="Out the back of the arcade, past the paddock, to the track. Monkey Jockey, brought to you by the Kudoken.">
 <link rel="stylesheet" href="/mall.css">
 <link rel="stylesheet" href="/meadows/meadows.css">
 </head>
 <body class="meadows">
 
-<section class="backdoor">
-  <div class="lamp"></div>
-  <p class="backdoor__eyebrow">Behind the Outlet Mall</p>
-  <p class="backdoor__line">Past the arcade, through the service door, across the
-    back lot. The lamp's been on out here a long time.</p>
-</section>
+<!-- Kudoken Meadows is a place, not a page. The walk itself lives in
+     /meadows/data/walk.json: every stop has a spot on the ground (pos, in
+     metres), a direction you face, and art layers at a depth. meadows.js
+     turns that into this scrolling walk; a VR build can read the same file
+     and stand you at each spot. See README.md. -->
 
-<section class="gate">
-  <div class="gate__arch">
-    <div class="gate__small">You are entering</div>
-    <h1 class="gate__name">Kudoken Meadows</h1>
-  </div>
-  <p class="gate__note">Open grounds. Some of it is finished, most of it isn't.</p>
-</section>
+<header class="mtop">
+  <a class="mtop__home" href="/">Outlet Mall</a>
+  <span class="mtop__here" id="here">Kudoken Meadows</span>
+  <a class="mtop__go" href="https://monkeyjockey.space/">Skip to the race</a>
+</header>
 
-<div class="fence"></div>
+<main id="walk" class="walk" aria-label="A walk through Kudoken Meadows">
+  <noscript>
+    <section class="stop stop--plain">
+      <div class="card">
+        <p class="eyebrow">Kudoken Meadows</p>
+        <h2 class="title">Out the back of the arcade</h2>
+        <p class="line">The walk needs JavaScript. The race doesn't.</p>
+        <a class="door" href="https://monkeyjockey.space/">Go to the race</a>
+      </div>
+    </section>
+  </noscript>
+</main>
 
-<section class="grounds">
+<section class="grounds" id="grounds">
   <div class="plot">
-    <div class="purse">
-      <div><b id="purse-bal">0</b><small>Tickets on you</small></div>
-    </div>
-
-    <div class="sect"><h2>The grounds</h2><span></span></div>
-    <p class="sect__note">What's out here, and what's still being built.</p>
+    <p class="eyebrow">Also out here</p>
+    <h2 class="title">Around the grounds</h2>
+    <div class="purse"><b id="purse-bal">0</b><small>tickets on you</small></div>
     <div class="lots" id="lots"></div>
-
     <p class="legacy">The Meadows were laid out in <em>2021</em> and left alone for
-      a while. Signage from that era is still standing. We're not taking it down.</p>
+      a while. They're open again.</p>
   </div>
 </section>
+
+<aside class="map" id="map" aria-label="Map of the Meadows">
+  <button class="map__toggle" id="map-toggle" type="button" aria-expanded="true">Map</button>
+  <svg class="map__svg" id="map-svg" role="img" aria-label="Route through the Meadows"></svg>
+</aside>
+
+<div class="steps" id="steps" aria-label="Walk controls">
+  <button type="button" id="step-back" aria-label="Walk back">&uarr;</button>
+  <button type="button" id="step-next" aria-label="Keep walking">&darr;</button>
+</div>
 
 <div class="unit-nav">
   <a class="unit-nav__back" href="/" aria-label="Back to hallway">← Back to hallway</a>
@@ -53,20 +68,6 @@
 <script src="/mall.js" defer></script>
 <script src="/mall-tickets.js" defer></script>
 <script src="/meadows/meadows.js" defer></script>
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  const prev = document.getElementById('nav-prev');
-  const next = document.getElementById('nav-next');
-  const unitId = 'meadows';
-  const prevUnit = window.mallNav.getPrev(unitId);
-  const nextUnit = window.mallNav.getNext(unitId);
-  
-  if (prevUnit) prev.href = prevUnit.path;
-  else prev.style.display = 'none';
-  
-  if (nextUnit) next.href = nextUnit.path;
-  else next.style.display = 'none';
-});
-</script>
+<script src="/video-governor.js" defer></script>
 </body>
 </html>
