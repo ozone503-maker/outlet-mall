@@ -24,7 +24,7 @@ for (const p of places) if (p.id !== 'outlet-mall' && p.id !== 'tourists') { roa
 
 const STATUS = {
   live: 'Live site',
-  soon: 'Site says launching soon',
+  soon: 'Site coming soon',
   needed: 'Site address needed',
   inside: 'Inside the mall'
 };
@@ -32,7 +32,7 @@ const STATUS = {
 function siteBlock(p) {
   const s = p.site || {};
   if (s.url && s.status !== 'needed') {
-    const note = s.status === 'soon' ? `<p class="go__note">${esc(host(s.url))} says it's launching soon.</p>` : `<p class="go__note">Opens the real site in a new tab. The mall stays where you left it.</p>`;
+    const note = s.status === 'soon' ? `<p class="go__note">${esc(host(s.url))} is coming soon, so the page may not be up yet.</p>` : `<p class="go__note">Opens the real site in a new tab. The mall stays where you left it.</p>`;
     return `<a class="go" href="${esc(s.url)}" target="_blank" rel="noopener">Go to ${esc(host(s.url))}</a>\n   ${note}`;
   }
   return `<div class="needsite" data-site-slot="${esc(p.id)}"><b>Site address goes here</b>${esc(label(p))} doesn't have a live site we could find yet. Put its address in data/town.json (site.url) and run node scripts/build-town.mjs; this turns into the door out.</div>`;
@@ -141,7 +141,7 @@ function mapPage() {
   const rows = places.map((p) => {
     const s = p.site || {};
     const site = s.url && s.status !== 'needed' && s.status !== 'inside'
-      ? `<a class="site" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(host(s.url))}</a>${s.status === 'soon' ? ' <em class="soon">launching soon</em>' : ''}`
+      ? `<a class="site" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(host(s.url))}</a>${s.status === 'soon' ? ' <em class="soon">coming soon</em>' : ''}`
       : s.status === 'needed' ? '<em class="needed">Site address needed</em>' : '<em class="inside">Inside the mall</em>';
     return `   <li style="--c:${p.color};--d:${p.dark}"><a class="walk" href="${esc(p.door)}"><strong>${esc(p.name)}</strong><span>${esc(p.tag)}</span></a><p>${site}</p></li>`;
   }).join('\n');

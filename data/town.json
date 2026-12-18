@@ -1,5 +1,5 @@
 {
-  "_schema": "Every place on the town map (assets/town-map.png, drawn Oct 18) and how the mall reaches it. door = the mall page you walk into. site = the place's own live address; status is live, soon (site up but says launching soon) or needed (no site found yet, the room shows an 'Address goes here' slot). box = the building on town-map.png in pixels [x0,y0,x1,y1], used for the clickable map. room = true means scripts/build-town.mjs writes units/<id>/index.html from this file. roads = the arrows on the map. Edit this file, then run: node scripts/build-town.mjs",
+  "_schema": "Every place on the town map (assets/town-map.png, drawn Oct 18) and how the mall reaches it. door = the mall page you walk into. site = the place's own live address; status is live, soon (address known, site not finished yet) or needed (no site found yet, the room shows an 'Address goes here' slot). box = the building on town-map.png in pixels [x0,y0,x1,y1], used for the clickable map. room = true means scripts/build-town.mjs writes units/<id>/index.html from this file. roads = the arrows on the map. Edit this file, then run: node scripts/build-town.mjs",
   "map": { "image": "/assets/town-map.png", "width": 1600, "height": 1260 },
   "places": [
     {
@@ -82,12 +82,12 @@
       "id": "ishipmyplants", "name": "ishipmyplants", "tag": "Real plant store",
       "color": "#C3F285", "dark": "#6DB33F",
       "door": "/units/ishipmyplants/", "room": true,
-      "site": { "url": "https://ishipmyplants.shop", "status": "soon" },
+      "site": { "url": "https://ishipmyplants.space", "status": "live" },
       "box": [168, 535, 426, 670],
       "line": "The real plant store. Plants from FlashTown Farm and the neighbors, photographed and shipped.",
       "need": "Plant tables in the sun, boxes packed and ready to ship",
       "exhibits": [
-        { "n": "The shop", "d": "ishipmyplants.shop says launching soon.", "u": "https://ishipmyplants.shop" },
+        { "n": "The shop", "d": "Plants for sale and shipping on ishipmyplants.space.", "u": "https://ishipmyplants.space" },
         { "n": "Where they grow", "d": "FlashTown Farm, down the road.", "u": "/units/flashtown/" },
         { "n": "Next door", "d": "Rooster Island farm.", "u": "/units/rooster-island/" }
       ]
@@ -96,7 +96,7 @@
       "id": "rooster-island", "name": "Rooster Island", "tag": "Farm",
       "color": "#FF8E93", "dark": "#D0444F",
       "door": "/units/rooster-island/", "room": true,
-      "site": { "url": "", "status": "needed" },
+      "site": { "url": "https://roosterisland.space", "status": "soon" },
       "box": [184, 737, 442, 868],
       "line": "The farm across the road from FlashTown, growing for Fruity Puppy.",
       "need": "Rooster Island farm from the road, roosters out front",
@@ -110,13 +110,13 @@
       "id": "flashtown", "name": "FlashTown", "tag": "Farm and sanctuary",
       "color": "#8EE59A", "dark": "#36A651",
       "door": "/units/flashtown/", "room": true,
-      "site": { "url": "", "status": "needed" },
+      "site": { "url": "https://flashtown.space", "status": "live" },
       "box": [208, 913, 466, 1048],
       "line": "Fruit farm, botanical garden and cat sanctuary on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.",
       "need": "FlashTown Farm: berries, jungle and a few of the cats",
       "exhibits": [
         { "n": "The fruit", "d": "Berries and tropical fruit, watered from the rain.", "u": "/units/fruity-puppy-front-door/" },
-        { "n": "The sanctuary", "d": "About twenty-five cats live here.", "u": "" },
+        { "n": "The sanctuary", "d": "About twenty-five cats live here.", "u": "https://flashtown.space" },
         { "n": "Plants to ship", "d": "ishipmyplants, the plant store.", "u": "/units/ishipmyplants/" }
       ]
     },

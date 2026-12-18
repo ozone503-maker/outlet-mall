@@ -15,9 +15,9 @@ Every place on the town map (`assets/town-map.png`) has a door in the mall that 
 | Kudoken Credit Union | `/units/kudoken-credit-union/` (new, wallet slot) | kudoken.space |
 | Monkey Jockey | `/units/monkey-jockey/` (new) and Kudoken Meadows | monkeyjockey.space |
 | Fly Hawaiʻi | `/units/fly-hawaii-hangar/` | flyhawaii.space |
-| ishipmyplants | `/units/ishipmyplants/` (new) | ishipmyplants.shop (says launching soon) |
-| Rooster Island | `/units/rooster-island/` (new) | none found yet |
-| FlashTown | `/units/flashtown/` (new) | none found yet |
+| ishipmyplants | `/units/ishipmyplants/` (new) | ishipmyplants.space |
+| Rooster Island | `/units/rooster-island/` (new) | roosterisland.space (coming soon) |
+| FlashTown | `/units/flashtown/` (new) | flashtown.space |
 | Metal Dicks | `/units/metal-dicks-robot-lounge/` | metaldicks.outletmall.space |
 | Movie Theater | `/units/theater/` | inside the mall |
 | Tourists and visitors | `/` front entrance | |
