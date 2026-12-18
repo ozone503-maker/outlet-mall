@@ -54,7 +54,7 @@ function family(current, which) {
     const here = b.id === current ? ' aria-current="page"' : '';
     return `      <li><a href="${href}"${here} style="--c:${b.colors.main}"><span class="dot">${icon(b.icon)}</span>${esc(b.name)}<small>${which === 'merch' ? 'merch' : esc(b.short)}</small></a></li>`;
   }).join('\n');
-  const label = which === 'merch' ? `Every merch store in ${w.name.replace(/^The /, 'the ')}` : w.family_store;
+  const label = which === 'merch' ? w.family_merch : w.family_store;
   return `<nav class="bk-family" aria-label="${label}">
     <p>${label}</p>
     <ul>
@@ -119,7 +119,7 @@ function brandStore(b) {
   const about = (b.about || []).map((p) => `      <p>${esc(p)}</p>`).join('\n');
   const ing = (b.ingredients || []).length ? `
   <section class="bk-sec" id="inside">
-    <div class="bk-h"><h2>${esc(b.ingredients_title || "What's inside")}</h2><span>${b.ingredients.length} on the shelf</span></div>${b.ingredients_note ? `\n    <p class="bk-note">${esc(b.ingredients_note)}</p>` : ''}
+    <div class="bk-h"><h2>${esc(b.ingredients_title || "What's inside")}</h2><span>${b.ingredients.length} ${esc(w.shelf)}</span></div>${b.ingredients_note ? `\n    <p class="bk-note">${esc(b.ingredients_note)}</p>` : ''}
     <div class="bk-grid">
 ${b.ingredients.map((t) => tile(t, b.wing ? 'art to come' : 'photo to come')).join('\n')}
     </div>
@@ -230,7 +230,7 @@ ${GEN}
 <nav class="bk-top" aria-label="Where you are">
   <a href="/">&larr; Hallway</a>
   <span class="here">${esc(b.name)} Merch</span>
-  <a href="/units/${b.store}/"><span class="hide-sm">Back to </span>${esc(b.short)} &rarr;</a>
+  <a href="/units/${b.store}/"><span class="hide-sm">Back to </span>${esc(b.wing ? b.name : b.short)} &rarr;</a>
 </nav>
 
 <header class="bk-hero bk-hero--merch" id="top">

@@ -13,6 +13,8 @@
       "shop": "https://www.fruitypuppy.com/store",
       "shop_label": "Fruity Puppy store",
       "family_store": "The fridge line, one store each",
+      "family_merch": "Every merch store in the Fruity Puppy wing",
+      "shelf": "on the shelf",
       "counter": "This room is the window. Buying happens on fruitypuppy.com, in a new tab, and the mall stays right where you left it.",
       "merch_counter": "Everything that's on sale lives on the Fruity Puppy store.",
       "fine": "Facts and photos from fruitypuppy.com. Handmade on Hawaiʻi Island.",
@@ -25,6 +27,8 @@
       "eyebrow": "Kudoken games",
       "line": "The Kudoken games, each with its store and its merch store next door.",
       "family_store": "Kudoken games, one store each",
+      "family_merch": "Every Kudoken game merch store",
+      "shelf": "to pick from",
       "counter": "This room is the window. The game runs on its own site, in a new tab, and the mall stays right where you left it.",
       "merch_counter": "Merch Bot is stocking these racks. The game is open right now.",
       "fine": "Facts and art from the game's own site. Made by Kudoken and BROBOTS Space Factory.",
@@ -466,7 +470,7 @@
         },
         {
           "video": "https://monkeyjockey.space/assets/video/ghostbuster-loop.mp4",
-          "caption": "Ghostbuster, fastest dog in the kennel."
+          "caption": "Nonna and Ghostbuster."
         }
       ],
       "buy": {
@@ -518,7 +522,7 @@
       "product": "Fly Hawaiʻi",
       "short": "Flight",
       "tagline": "Pilot a delivery saucer over the real Big Island.",
-      "kind": "A Kudoken flight game",
+      "kind": "Flying saucer deliveries over the Big Island",
       "colors": {
         "main": "#1E88E5",
         "soft": "#D8ECFF",
@@ -526,6 +530,7 @@
         "sun": "#FFC93C"
       },
       "icon": "saucer",
+      "gallery_sub": "Art from flyhawaii.space",
       "status": "available",
       "facts": [
         {
