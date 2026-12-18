@@ -16,9 +16,12 @@ Status: plan only, no code yet. Waiting on Jessie's go-ahead to build.
 - The contract's approve() requires the owner to hold at least the approved
   amount, so the checkout should use a plain transfer(), not approve plus
   transferFrom.
-- DexScreener showed no trading pool for KDU on any chain (Dec 18), so the
-  Uniswap button has nothing to buy yet. Bridge to Base and a pool there are
-  Jessie's steps.
+- Uniswap pool on Ethereum: KDU/WETH 0.3% (Uniswap v3), created March 2022,
+  pool 0x7324ee57e121963dced1089661cdfdfc1c11923d. GeckoTerminal (Dec 18):
+  about $5,100 in the pool, KDU near $0.00011, no trades in the last 24h.
+  (DexScreener didn't list it, which is why an earlier note said no pool.)
+  So "Get KDU" can point at this pool today; a Base pool comes with the bridge,
+  which is Jessie's step.
 - mall-kudokens.js is the in-mall play-money ledger; prices live in
   data/kdu-pricing.json (it already has a "store" venue).
 
@@ -38,6 +41,12 @@ interface. That covers the connected set: Biorama, BroBots, the outlet mall,
 Kudoken, Fruity Puppy, Monkey Jockey, Fly Hawaii, FlashTown, Rooster Island.
 
 So the build is one shared drop-in module, not a mall-only checkout:
+- Start from the wallet widget already built in ozone503-maker/kudoken,
+  branch v4 (Oct 18): connect, send, tips, a "Pay at the Outlet Mall"
+  checkout and Monkey Jockey winnings, on Base Sepolia with a test KDU,
+  switchable to Base. (Reported by another session; this repo's session can't
+  open the kudoken or kudoken-wallet repos to check.) What it lacks: contracts,
+  bridge, deploy scripts, a server-side payment check.
 - kudoken-wallet.js: a wallet button and panel (connect, show address,
   KDU balance, network switch to Base), same look on every site.
 - KDU pay: one call any site makes with an item, a USD price and a merchant
