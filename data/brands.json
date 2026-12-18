@@ -4,10 +4,34 @@
   "_room": "Where the store sits in the wing, for the VR build. pos is metres on the mall floor (x along the hallway, z into the store), facing is degrees, size is the floor plan in metres. Same convention as meadows/data/walk.json.",
   "_how_to_rebuild": "After editing this file run: node scripts/build-brand-stores.mjs && node scripts/prerender-directory.mjs",
 
-  "wing": {
-    "name": "The Fruity Puppy wing",
-    "line": "One family, six fridges. Every brand has its store and its merch store right next door.",
-    "shop": "https://www.fruitypuppy.com/store"
+  "_wings": "A brand belongs to the Fruity Puppy wing unless it names another \"wing\". The family row on each page only lists brands from the same wing.",
+  "wings": {
+    "fruity-puppy": {
+      "name": "The Fruity Puppy wing",
+      "eyebrow": "Fruity Puppy wing",
+      "line": "One family, six fridges. Every brand has its store and its merch store right next door.",
+      "shop": "https://www.fruitypuppy.com/store",
+      "shop_label": "Fruity Puppy store",
+      "family_store": "The fridge line, one store each",
+      "counter": "This room is the window. Buying happens on fruitypuppy.com, in a new tab, and the mall stays right where you left it.",
+      "merch_counter": "Everything that's on sale lives on the Fruity Puppy store.",
+      "fine": "Facts and photos from fruitypuppy.com. Handmade on Hawaiʻi Island.",
+      "merch_fine": "Every piece links to its real page on fruitypuppy.com. No second checkout in the mall.",
+      "gallery_title": "Around the shop",
+      "gallery_sub": "From the farm and the label wall"
+    },
+    "kudoken": {
+      "name": "The Kudoken games",
+      "eyebrow": "Kudoken games",
+      "line": "The Kudoken games, each with its store and its merch store next door.",
+      "family_store": "Kudoken games, one store each",
+      "counter": "This room is the window. The game runs on its own site, in a new tab, and the mall stays right where you left it.",
+      "merch_counter": "Merch Bot is stocking these racks. The game is open right now.",
+      "fine": "Facts and art from the game's own site. Made by Kudoken and BROBOTS Space Factory.",
+      "merch_fine": "Every piece links to its real page. No second checkout in the mall.",
+      "gallery_title": "Around the game",
+      "gallery_sub": "Art and clips from the game's own site"
+    }
   },
 
   "brands": [
@@ -320,6 +344,301 @@
       "label_collection": true,
       "room": { "pos": { "x": 114, "z": 0 }, "facing": 0, "size": { "w": 12, "d": 16 } },
       "merch_room": { "pos": { "x": 126, "z": 0 }, "facing": 0, "size": { "w": 10, "d": 14 } }
+    },
+
+    {
+      "id": "monkey-jockey",
+      "wing": "kudoken",
+      "store": "monkey-jockey-store",
+      "merch": "monkey-jockey-merch",
+      "name": "Monkey Jockey",
+      "store_name": "Monkey Jockey",
+      "product": "Monkey Jockey",
+      "short": "Racing",
+      "tagline": "ALOHA, let's race.",
+      "kind": "Digital rescue dog racing on a volcano",
+      "colors": {
+        "main": "#2F7A4B",
+        "soft": "#DDEFD9",
+        "deep": "#1F5634",
+        "sun": "#F4B942"
+      },
+      "icon": "dog",
+      "status": "available",
+      "facts": [
+        {
+          "label": "Racing now",
+          "value": "Punahēle Sprint, 900 m"
+        },
+        {
+          "label": "Dogs",
+          "value": "8 rescue dogs"
+        },
+        {
+          "label": "Prizes",
+          "value": "Kudoken, play money for now"
+        },
+        {
+          "label": "From",
+          "value": "Kudoken and BROBOTS Space Factory"
+        }
+      ],
+      "stats": [
+        {
+          "big": "8",
+          "small": "rescue dogs"
+        },
+        {
+          "big": "8",
+          "small": "riders"
+        },
+        {
+          "big": "3",
+          "small": "races"
+        },
+        {
+          "big": "100",
+          "small": "Kudoken for 1st place"
+        }
+      ],
+      "about": [
+        "Digital rescue dog racing on a volcano. Pick one of eight rescue dogs and a rider, race 900 m down a lava rock trail, then share your replay and challenge your friends.",
+        "Two more races are on the way. The Rainforest Run, 1400 m, unlocks January 1, 2027. The Kīlauea Long Run, 2100 m, unlocks February 14, 2027.",
+        "The track lives out back in Kudoken Meadows, past the paddock."
+      ],
+      "hero": {
+        "video": "https://monkeyjockey.space/assets/video/title-5.mp4",
+        "poster": "https://monkeyjockey.space/assets/share/og-card.jpg?v=5",
+        "alt": "Monkey Jockey title card"
+      },
+      "ingredients_title": "The kennel",
+      "ingredients_note": "Speed, burst and stamina out of 10, as listed on monkeyjockey.space.",
+      "ingredients": [
+        {
+          "name": "Penny",
+          "role": "Ridden by Monkey Jockey. Speed 8, burst 7, stamina 7."
+        },
+        {
+          "name": "Mike",
+          "role": "Ridden by Mystery Drone Pilot. Speed 8, burst 8, stamina 7."
+        },
+        {
+          "name": "Beaux",
+          "role": "Ridden by Ipo. Speed 6, burst 5, stamina 8."
+        },
+        {
+          "name": "Noodle",
+          "role": "Ridden by Dinny. Speed 9, burst 8, stamina 5."
+        },
+        {
+          "name": "Ghostbuster",
+          "role": "Ridden by Nonna. Speed 9, burst 9, stamina 5."
+        },
+        {
+          "name": "Meatball",
+          "role": "Ridden by Fonk. Speed 6, burst 4, stamina 9."
+        },
+        {
+          "name": "Kira",
+          "role": "Ridden by Erv. Speed 7, burst 5, stamina 8."
+        },
+        {
+          "name": "Diva",
+          "role": "Ridden by ShockBot. Speed 8, burst 8, stamina 6."
+        }
+      ],
+      "how_to_title": "How to race",
+      "how_to": [
+        "Pick your dog.",
+        "Choose a rider.",
+        "Race. Win up to 100 Kudoken: 100 for 1st place, 50 for 2nd, 25 for 3rd, and 10 just for playing. Play money for now, real Kudoken payouts coming soon."
+      ],
+      "gallery_title": "Around the track",
+      "gallery_sub": "Clips from monkeyjockey.space",
+      "gallery": [
+        {
+          "image": "https://monkeyjockey.space/assets/share/og-card.jpg?v=5",
+          "caption": "Monkey Jockey, brought to you by Kudoken and BROBOTS Space Factory."
+        },
+        {
+          "video": "https://monkeyjockey.space/assets/video/road-loop.mp4",
+          "caption": "Down the lava rock trail."
+        },
+        {
+          "video": "https://monkeyjockey.space/assets/video/ghostbuster-loop.mp4",
+          "caption": "Ghostbuster, fastest dog in the kennel."
+        }
+      ],
+      "buy": {
+        "label": "Play Monkey Jockey",
+        "url": "https://monkeyjockey.space/"
+      },
+      "extra_links": [
+        {
+          "label": "Walk to Kudoken Meadows",
+          "url": "/meadows/"
+        },
+        {
+          "label": "Fly Hawaiʻi store",
+          "url": "/units/fly-hawaii-store/"
+        }
+      ],
+      "page": "https://monkeyjockey.space/",
+      "room": {
+        "pos": {
+          "x": 140,
+          "z": 0
+        },
+        "facing": 0,
+        "size": {
+          "w": 12,
+          "d": 16
+        }
+      },
+      "merch_room": {
+        "pos": {
+          "x": 152,
+          "z": 0
+        },
+        "facing": 0,
+        "size": {
+          "w": 10,
+          "d": 14
+        }
+      }
+    },
+
+    {
+      "id": "fly-hawaii",
+      "wing": "kudoken",
+      "store": "fly-hawaii-store",
+      "merch": "fly-hawaii-merch",
+      "name": "Fly Hawaiʻi",
+      "store_name": "Fly Hawaiʻi",
+      "product": "Fly Hawaiʻi",
+      "short": "Flight",
+      "tagline": "Pilot a delivery saucer over the real Big Island.",
+      "kind": "A Kudoken flight game",
+      "colors": {
+        "main": "#1E88E5",
+        "soft": "#D8ECFF",
+        "deep": "#0B2545",
+        "sun": "#FFC93C"
+      },
+      "icon": "saucer",
+      "status": "available",
+      "facts": [
+        {
+          "label": "Starring",
+          "value": "Mystery Drone Pilot"
+        },
+        {
+          "label": "Guest stars",
+          "value": "Ipo and Monkey Jockey"
+        },
+        {
+          "label": "Map",
+          "value": "The Big Island at true scale"
+        },
+        {
+          "label": "Music",
+          "value": "ShockBot"
+        }
+      ],
+      "stats": [
+        {
+          "big": "3",
+          "small": "ways to fly"
+        },
+        {
+          "big": "1",
+          "small": "real island, true scale"
+        }
+      ],
+      "about": [
+        "Pilot a delivery saucer over the real Big Island. Pick up packages from local shops, drop them across the island and stack up electric blue Kudoken.",
+        "The pickup and drop-off stops are real Big Island businesses, and ShockBot plays from the sound crystal while you fly."
+      ],
+      "hero": {
+        "poster": "https://www.flyhawaii.space/art/title-cover.webp",
+        "alt": "Fly Hawaiʻi title cover, starring Mystery Drone Pilot"
+      },
+      "ingredients_title": "Three ways to fly",
+      "ingredients": [
+        {
+          "name": "Deliveries",
+          "role": "Pick up from local shops, drop off across the island, collect Kudoken.",
+          "image": "https://www.flyhawaii.space/art/mode-deliver.webp"
+        },
+        {
+          "name": "Time trial",
+          "role": "A lap of the whole island through hex gates, starting off Hilo Bay. Race your ghost.",
+          "image": "https://www.flyhawaii.space/art/mode-tt.webp"
+        },
+        {
+          "name": "Defend the island",
+          "role": "Mantis alien craft raid a town each wave. Stop them.",
+          "image": "https://www.flyhawaii.space/art/mode-defend.webp"
+        }
+      ],
+      "how_to_title": "How to fly a delivery",
+      "how_to": [
+        "Fly to a beacon at a local shop.",
+        "Hover low inside the beacon to beam the package up.",
+        "Fly it across the island and hover low in the drop beacon to beam it down.",
+        "Stack up electric blue Kudoken."
+      ],
+      "gallery": [
+        {
+          "image": "https://www.flyhawaii.space/art/shift-home.webp",
+          "caption": "Shift complete, back home."
+        },
+        {
+          "image": "https://www.flyhawaii.space/pilots/drone-badge.webp",
+          "caption": "Mystery Drone Pilot's badge."
+        },
+        {
+          "image": "https://www.flyhawaii.space/art/title-cover.webp",
+          "caption": "Starring Mystery Drone Pilot, guest starring Ipo and Monkey Jockey."
+        }
+      ],
+      "buy": {
+        "label": "Play Fly Hawaiʻi",
+        "url": "https://www.flyhawaii.space/"
+      },
+      "extra_links": [
+        {
+          "label": "Fly Hawaiʻi hangar",
+          "url": "/units/fly-hawaii-hangar/"
+        },
+        {
+          "label": "Monkey Jockey store",
+          "url": "/units/monkey-jockey-store/"
+        }
+      ],
+      "page": "https://www.flyhawaii.space/",
+      "room": {
+        "pos": {
+          "x": 164,
+          "z": 0
+        },
+        "facing": 0,
+        "size": {
+          "w": 12,
+          "d": 16
+        }
+      },
+      "merch_room": {
+        "pos": {
+          "x": 176,
+          "z": 0
+        },
+        "facing": 0,
+        "size": {
+          "w": 10,
+          "d": 14
+        }
+      }
     }
   ]
 }

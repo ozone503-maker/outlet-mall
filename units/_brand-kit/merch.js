@@ -1,4 +1,4 @@
-/* The Fruity Puppy wing: merch store racks.
+/* Outlet Mall brand wings: merch store racks.
    Reads products.json from the store's own folder and hangs every product
    on its rack. Each rack shows open hangers for the slots that are still
    empty, so the store looks stocked-in-progress, never broken.
@@ -50,6 +50,12 @@
     return li;
   }
 
+  function shopName(url) {
+    var host = "";
+    try { host = new URL(url, location.href).hostname.replace(/^www\./, ""); } catch (e) { return "its shop"; }
+    return host === "fruitypuppy.com" ? "Fruity Puppy" : host;
+  }
+
   function productCard(p) {
     var li = el("li", "slot");
     var inner = p.buy_url ? el("a", "slot__link") : el("div", "slot__link");
@@ -64,7 +70,7 @@
     if (meta.childNodes.length) body.append(meta);
     if (p.colors && p.colors.length) body.append(el("small", null, p.colors.join(" · ")));
     if (p.sizes && p.sizes.length) body.append(el("small", null, p.sizes.join(" · ")));
-    body.append(el("i", "slot__go", p.buy_url ? "See it on Fruity Puppy \u2197" : "Not on sale yet"));
+    body.append(el("i", "slot__go", p.buy_url ? "See it on " + shopName(p.buy_url) + " \u2197" : "Not on sale yet"));
     inner.append(body);
     li.append(inner);
     return li;

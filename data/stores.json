@@ -189,6 +189,42 @@
     "status": "open"
   },
   {
+    "id": "monkey-jockey-store",
+    "name": "Monkey Jockey",
+    "path": "/units/monkey-jockey-store/",
+    "image": "/assets/doors/monkey-jockey-store.svg",
+    "description": "Digital rescue dog racing on a volcano. Eight rescue dogs, eight riders, Kudoken prizes.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "monkey-jockey-merch",
+    "name": "Monkey Jockey Merch",
+    "path": "/units/monkey-jockey-merch/",
+    "image": "/assets/doors/monkey-jockey-merch.svg",
+    "description": "Monkey Jockey colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "fly-hawaii-store",
+    "name": "Fly Hawaiʻi",
+    "path": "/units/fly-hawaii-store/",
+    "image": "/assets/doors/fly-hawaii-store.svg",
+    "description": "Pilot a delivery saucer over the real Big Island. Starring Mystery Drone Pilot.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "fly-hawaii-merch",
+    "name": "Fly Hawaiʻi Merch",
+    "path": "/units/fly-hawaii-merch/",
+    "image": "/assets/doors/fly-hawaii-merch.svg",
+    "description": "Fly Hawaiʻi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
     "id": "seven-eleven",
     "name": "7-Eleven",
     "path": "/units/seven-eleven/",

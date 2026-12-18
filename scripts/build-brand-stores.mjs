@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const data = JSON.parse(readFileSync(join(root, 'data', 'brands.json'), 'utf8'));
 const brands = data.brands;
+const wingOf = (b) => data.wings[b.wing || 'fruity-puppy'];
 const SITE = 'https://outletmall.space';
 
 const esc = (v) => String(v ?? '')
@@ -40,17 +41,20 @@ const ICONS = {
   cactus: '<path d="M10 22V5a2 2 0 0 1 4 0v17z"/><path d="M5 9a1.5 1.5 0 0 1 3 0v3h2v2.5H7A2 2 0 0 1 5 12.5zM19 7a1.5 1.5 0 0 0-3 0v4h-2v2.5h3a2 2 0 0 0 2-2z"/><path d="M6 22h12v-1.5H6z"/>',
   volcano: '<path d="M9 10h6l7 12H2z"/><circle cx="9" cy="5" r="2.2"/><circle cx="13" cy="3.6" r="2.6"/><circle cx="16" cy="6" r="1.8"/>',
   star: '<path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/>',
+  dog: '<path d="M4 9l3-5 2 4h6l2-4 3 5v5a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><circle cx="9" cy="12" r="1.3" fill="#fff"/><circle cx="15" cy="12" r="1.3" fill="#fff"/><path d="M10.5 15.5h3L12 17z" fill="#fff"/>',
+  saucer: '<path d="M8 10a4 4 0 0 1 8 0z"/><ellipse cx="12" cy="13" rx="10" ry="3.5"/><path d="M7 17l-1.5 4M17 17l1.5 4M12 17.5V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>',
   hanger: '<path d="M12 4a2 2 0 1 1 2 2c-1.2 0-2 .8-2 2v1L2 17h20L12 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
 };
 const icon = (name, size = 24) => `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="currentColor" aria-hidden="true">${ICONS[name] || ICONS.jar}</svg>`;
 
 function family(current, which) {
-  const items = brands.map((b) => {
+  const w = wingOf(brands.find((b) => b.id === current));
+  const items = brands.filter((b) => wingOf(b) === w).map((b) => {
     const href = which === 'merch' ? `/units/${b.merch}/` : `/units/${b.store}/`;
     const here = b.id === current ? ' aria-current="page"' : '';
     return `      <li><a href="${href}"${here} style="--c:${b.colors.main}"><span class="dot">${icon(b.icon)}</span>${esc(b.name)}<small>${which === 'merch' ? 'merch' : esc(b.short)}</small></a></li>`;
   }).join('\n');
-  const label = which === 'merch' ? 'Every merch store in the wing' : 'The fridge line, one store each';
+  const label = which === 'merch' ? `Every merch store in ${w.name.replace(/^The /, 'the ')}` : w.family_store;
   return `<nav class="bk-family" aria-label="${label}">
     <p>${label}</p>
     <ul>
@@ -68,10 +72,10 @@ function img(src, alt, label, extra = '') {
   return `<img src="${esc(media(src))}" alt="${esc(alt)}" loading="lazy" decoding="async" data-fallback data-label="${esc(label || alt)}"${extra}>`;
 }
 
-function tile(t) {
+function tile(t, ph = 'photo to come') {
   const pic = t.image
     ? img(t.image, t.name, t.name)
-    : `<div class="ph" role="img" aria-label="${esc(t.name)}"><b>${esc(t.name)}</b><small>photo to come</small></div>`;
+    : `<div class="ph" role="img" aria-label="${esc(t.name)}"><b>${esc(t.name)}</b><small>${esc(ph)}</small></div>`;
   return `      <figure class="bk-tile"><div class="pic">${pic}</div><figcaption><b>${esc(t.name)}</b><span>${esc(t.role || '')}</span></figcaption></figure>`;
 }
 
@@ -108,6 +112,7 @@ const GEN = '<!-- Built by scripts/build-brand-stores.mjs from data/brands.json.
 
 // ---------- brand store ----------
 function brandStore(b) {
+  const w = wingOf(b);
   const facts = (b.facts || []).map((f) => `<li>${esc(f.label)}: <b>${esc(f.value)}</b></li>`).join('');
   const stats = (b.stats || []).length
     ? `\n    <div class="bk-stats">${b.stats.map((s) => `<div class="bk-stat"><b>${esc(s.big)}</b><span>${esc(s.small)}</span></div>`).join('')}</div>` : '';
@@ -116,21 +121,23 @@ function brandStore(b) {
   <section class="bk-sec" id="inside">
     <div class="bk-h"><h2>${esc(b.ingredients_title || "What's inside")}</h2><span>${b.ingredients.length} on the shelf</span></div>${b.ingredients_note ? `\n    <p class="bk-note">${esc(b.ingredients_note)}</p>` : ''}
     <div class="bk-grid">
-${b.ingredients.map(tile).join('\n')}
+${b.ingredients.map((t) => tile(t, b.wing ? 'art to come' : 'photo to come')).join('\n')}
     </div>
   </section>` : '';
   const how = (b.how_to || []).length ? `
   <section class="bk-sec" id="how">
-    <div class="bk-h"><h2>How to use it</h2><span>${b.how_to.length} steps</span></div>
+    <div class="bk-h"><h2>${esc(b.how_to_title || 'How to use it')}</h2><span>${b.how_to.length} steps</span></div>
     <ol class="bk-steps">
 ${b.how_to.map((s) => `      <li>${esc(s)}</li>`).join('\n')}
     </ol>
   </section>` : '';
   const gal = (b.gallery || []).length ? `
   <section class="bk-sec" id="around">
-    <div class="bk-h"><h2>Around the shop</h2><span>From the farm and the label wall</span></div>
+    <div class="bk-h"><h2>${esc(b.gallery_title || w.gallery_title)}</h2><span>${esc(b.gallery_sub || w.gallery_sub)}</span></div>
     <div class="bk-gallery">
-${b.gallery.map((g) => `      <figure><div class="pic">${img(g.image, g.caption, g.caption)}</div><figcaption>${esc(g.caption)}</figcaption></figure>`).join('\n')}
+${b.gallery.map((g) => `      <figure><div class="pic">${g.video
+    ? `<video src="${esc(media(g.video))}" muted loop playsinline autoplay preload="metadata" aria-label="${esc(g.caption)}"></video>`
+    : img(g.image, g.caption, g.caption)}</div><figcaption>${esc(g.caption)}</figcaption></figure>`).join('\n')}
     </div>
   </section>` : '';
   const more = [{ label: `The ${b.name} page`, url: b.page }, ...(b.extra_links || [])]
@@ -138,7 +145,7 @@ ${b.gallery.map((g) => `      <figure><div class="pic">${img(g.image, g.caption,
   const hero = b.hero || {};
   const video = hero.video
     ? `\n    <video muted loop playsinline preload="metadata"${hero.poster ? ` poster="${esc(media(hero.poster))}"` : ''}><source src="${esc(media(hero.video))}" type="video/mp4"></video>` : '';
-  const desc = `${b.product}: ${b.kind.toLowerCase()}. ${b.tagline} In the Fruity Puppy wing of the Outlet Mall.`;
+  const desc = `${b.product}: ${b.kind.toLowerCase()}. ${b.tagline} In ${w.name.replace(/^The /, 'the ')} of the Outlet Mall.`;
 
   return `${head(`${b.store_name} | Fruity Puppy Outlet Mall`, desc, hero.poster || '/assets/entrance.jpg', b)}
 <body class="bk bk--${b.id}" style="${styleVars(b.colors)}">
@@ -156,7 +163,7 @@ ${GEN}
     ${hero.poster ? `<img src="${esc(media(hero.poster))}" alt="${esc(hero.alt || b.product)}" decoding="async" data-fallback="hide">` : ''}${video}
   </div>
   <div class="bk-card">
-    <p class="bk-eyebrow">Fruity Puppy wing &middot; ${esc(b.kind)}</p>
+    <p class="bk-eyebrow">${esc(w.eyebrow)} &middot; ${esc(b.kind)}</p>
     <h1 class="bk-title">${esc(b.product)}</h1>
     <p class="bk-tag">${esc(b.tagline)}</p>
     <ul class="bk-chips">${facts}</ul>
@@ -178,7 +185,7 @@ ${ing}${how}${gal}
   <div class="bk-two">
     <aside class="bk-counter">
       <h2>The real counter</h2>
-      <p>This room is the window. Buying happens on fruitypuppy.com, in a new tab, and the mall stays right where you left it.</p>
+      <p>${esc(w.counter)}</p>
       <a class="bk-btn" href="${esc(b.buy.url)}">${esc(b.buy.label)} &#8599;</a>
       <div class="more">${more}</div>
     </aside>
@@ -191,7 +198,7 @@ ${ing}${how}${gal}
   </div>
 </main>
 
-<p class="bk-fine">Facts and photos from fruitypuppy.com. Handmade on Hawaiʻi Island.</p>
+<p class="bk-fine">${esc(w.fine)}</p>
 
 ${unitNav()}
 
@@ -205,12 +212,16 @@ ${unitNav()}
 
 // ---------- merch store ----------
 function merchStore(b) {
-  const desc = `${b.name} merch in the Fruity Puppy wing of the Outlet Mall. Jackets, sweatsuits, hats, hoodies and jerseys.`;
+  const w = wingOf(b);
+  const desc = `${b.name} merch in ${w.name.replace(/^The /, 'the ')} of the Outlet Mall. Jackets, sweatsuits, hats, hoodies and jerseys.`;
+  const counterBtn = w.shop
+    ? `<a class="bk-btn" href="${esc(w.shop)}">${esc(w.shop_label)} &#8599;</a>`
+    : `<a class="bk-btn" href="${esc(b.buy.url)}">${esc(b.buy.label)} &#8599;</a>`;
   const label = b.label_collection
     ? `<p>The ${esc(b.name)} jar-label collection is on the Fruity Puppy store right now.</p>
-      <a class="bk-btn" href="${esc(data.wing.shop)}">Fruity Puppy store &#8599;</a>`
-    : `<p>Everything that's on sale lives on the Fruity Puppy store.</p>
-      <a class="bk-btn" href="${esc(data.wing.shop)}">Fruity Puppy store &#8599;</a>`;
+      ${counterBtn}`
+    : `<p>${esc(w.merch_counter)}</p>
+      ${counterBtn}`;
   return `${head(`${b.name} Merch | Fruity Puppy Outlet Mall`, desc, `/assets/doors/${b.merch}.svg`, b,
     '\n<link rel="stylesheet" href="/units/_brand-kit/merch.css">')}
 <body class="bk bk--merch bk--${b.id}" style="${styleVars(b.colors)}">
@@ -226,7 +237,7 @@ ${GEN}
   <div class="bk-hero__paint"></div>
   <div class="rail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   <div class="bk-card">
-    <p class="bk-eyebrow">Fruity Puppy wing &middot; Merch</p>
+    <p class="bk-eyebrow">${esc(w.eyebrow)} &middot; Merch</p>
     <h1 class="bk-title">${esc(b.name)} Merch</h1>
     <p class="bk-tag" data-count>Racks are up, stock is on the way</p>
     <div class="bk-btns">
@@ -246,7 +257,7 @@ ${family(b.id, 'merch')}
 
   <section class="bk-sec" id="racks" data-live>
     <div class="bk-h"><h2>The racks</h2><span>Human apparel, ${esc(b.name)} colours</span></div>
-    <div class="bk-racks"><noscript><p class="bk-note">The racks need JavaScript to hang. Everything on sale is on fruitypuppy.com/store.</p></noscript></div>
+    <div class="bk-racks"><noscript><p class="bk-note">The racks need JavaScript to hang.</p></noscript></div>
   </section>
 
   <div class="bk-two">
@@ -262,7 +273,7 @@ ${family(b.id, 'merch')}
   </div>
 </main>
 
-<p class="bk-fine">Every piece links to its real page on fruitypuppy.com. No second checkout in the mall.</p>
+<p class="bk-fine">${esc(w.merch_fine)}</p>
 
 ${unitNav()}
 
@@ -287,7 +298,7 @@ function emptyProducts(b) {
       colors: ['Black', 'White'],
       sizes: ['S', 'M', 'L', 'XL', '2XL'],
       status: 'available  or  coming-soon',
-      buy_url: 'https://www.fruitypuppy.com/store/product/...',
+      buy_url: 'https://... the page where it is really sold',
       blurb: 'One short line'
     },
     store: b.merch,
@@ -306,7 +317,7 @@ function emptyProducts(b) {
 function merchReadme(b) {
   return `# ${b.name} Merch
 
-Merch store for ${b.store_name} (\`/units/${b.store}/\`), in the Fruity Puppy wing.
+Merch store for ${b.store_name} (\`/units/${b.store}/\`), in ${wingOf(b).name.replace(/^The /, 'the ')}.
 
 - \`index.html\` is built by \`scripts/build-brand-stores.mjs\` from \`data/brands.json\`. Don't hand-edit it.
 - \`products.json\` is the stock. Merch Bot owns it. The page reads it live, no build step.

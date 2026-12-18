@@ -10,6 +10,8 @@ Every Fruity Puppy brand has its own merch store. The rooms are built. The racks
 | Desert Squirt | `/units/desert-squirt-merch/` | `units/desert-squirt-merch/products.json` |
 | Lava-Guava Bomb Balm | `/units/lava-guava-merch/` | `units/lava-guava-merch/products.json` |
 | FPX | `/units/fpx-merch/` | `units/fpx-merch/products.json` |
+| Monkey Jockey | `/units/monkey-jockey-merch/` | `units/monkey-jockey-merch/products.json` |
+| Fly Hawaiʻi | `/units/fly-hawaii-merch/` | `units/fly-hawaii-merch/products.json` |
 
 ## Adding a product
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Monkey Jockey Merch">
+  <rect width="600" height="800" fill="#DDEFD9"/>
+  <rect x="0" y="0" width="600" height="130" fill="#1F5634"/>
+  <text x="300" y="82" text-anchor="middle" font-family="ui-rounded,'Nunito','Varela Round',system-ui,sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">Monkey Jockey Merch</text>
+  <rect x="0" y="120" width="75" height="70" fill="#2F7A4B"/><rect x="75" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="150" y="120" width="75" height="70" fill="#2F7A4B"/><rect x="225" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="300" y="120" width="75" height="70" fill="#2F7A4B"/><rect x="375" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="450" y="120" width="75" height="70" fill="#2F7A4B"/><rect x="525" y="120" width="75" height="70" fill="#FFFFFF"/><circle cx="37.5" cy="190" r="37.5" fill="#2F7A4B"/><circle cx="112.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="187.5" cy="190" r="37.5" fill="#2F7A4B"/><circle cx="262.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="337.5" cy="190" r="37.5" fill="#2F7A4B"/><circle cx="412.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="487.5" cy="190" r="37.5" fill="#2F7A4B"/><circle cx="562.5" cy="190" r="37.5" fill="#FFFFFF"/>
+  <rect x="50" y="290" width="500" height="290" rx="34" fill="#FFF8EC" stroke="#1F5634" stroke-width="10"/>
+  <rect x="70" y="330" width="460" height="10" rx="5" fill="#1F5634"/>
+      <rect x="100" y="345" width="80" height="150" rx="22" fill="#F4B942"/>
+      <rect x="210" y="345" width="80" height="190" rx="22" fill="#2F7A4B"/>
+      <rect x="320" y="345" width="80" height="170" rx="22" fill="#1F5634"/>
+      <rect x="430" y="345" width="70" height="80" rx="35" fill="#F4B942"/>
+  <rect x="190" y="600" width="220" height="200" rx="18" fill="#1F5634"/>
+  <circle cx="380" cy="700" r="9" fill="#F4B942"/>
+  <text x="300" y="660" text-anchor="middle" font-family="ui-rounded,'Nunito',system-ui,sans-serif" font-size="26" font-weight="700" fill="#DDEFD9">MERCH</text>
+</svg>

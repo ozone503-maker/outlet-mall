@@ -110,7 +110,7 @@ body.bk{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,
 .bk-gallery{columns:3 260px;column-gap:16px}
 .bk-gallery figure{break-inside:avoid;margin:0 0 16px;border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 2px 0 var(--cream-2)}
 .bk-gallery .pic{position:relative;background:var(--soft)}
-.bk-gallery img{display:block;width:100%;height:auto}
+.bk-gallery img,.bk-gallery video{display:block;width:100%;height:auto}
 .bk-gallery .pic .ph{position:relative;min-height:220px}
 .bk-gallery figcaption{padding:10px 16px 14px;font-size:.9rem;color:var(--ink-2)}
 
