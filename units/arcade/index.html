@@ -6,6 +6,7 @@
 <title>The Arcade</title>
 <link rel="stylesheet" href="/mall.css">
 <link rel="stylesheet" href="/units/arcade/arcade.css">
+<link rel="stylesheet" href="/units/arcade/reels.css">
 </head>
 <body class="arcade">
 
@@ -39,6 +40,24 @@
 
 <div class="floor">
   <div class="wrap">
+    <div class="label"><h2>Kudoken Reels</h2><span>Fruity Puppy &middot; free to play</span></div>
+    <div class="reels" id="reels">
+      <div class="reels__cab">
+        <p class="reels__marquee">Spin to win</p>
+        <div class="reels__screen" id="reels-screen">
+          <button class="reels__face" id="reels-face" type="button" aria-label="Play Kudoken Reels">
+            <span class="reels__row" id="reels-row"></span>
+            <span class="reels__go">Tap to play</span>
+          </button>
+        </div>
+      </div>
+      <div class="reels__say">
+        <p>Wins pay out in KDU. Land a Fruity Puppy jar on all five reels and win a free jar.</p>
+        <p>Every spin is free.</p>
+        <a class="reels__full" id="reels-full" href="#">Play full screen</a>
+      </div>
+    </div>
+
     <div class="label"><h2>The claw</h2><span>5 tokens</span></div>
     <div class="claw">
       <div id="grab-mov"></div>
@@ -118,6 +137,7 @@
 <script src="/mall.js" defer></script>
 <script src="/mall-tickets.js" defer></script>
 <script src="/units/arcade/arcade.js" defer></script>
+<script src="/units/arcade/reels.js" defer></script>
 <script src="/video-governor.js" defer></script>
 <script>
 document.addEventListener('DOMContentLoaded', () => {

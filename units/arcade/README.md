@@ -7,6 +7,9 @@ phone held sideways) get the full-bleed treatment, portrait gets a single column
 - `index.html` — the room
 - `arcade.css` — unit styling, inherits tokens from `/outletmall/mall.css`
 - `arcade.js` — behaviour
+- `reels.js` / `reels.css` — the Kudoken Reels cabinet. Plays the live Fruity Puppy reel game
+  (repo `ozone503-maker/reel-engine`) in a frame on the floor. Its address is `GAME_URL` at the
+  top of `reels.js`; the game loads only when someone taps to play.
 - `assets/` — 20 video, 2 audio, 20 image
 
 ## Swapping a shot
