@@ -1,0 +1,126 @@
+/* Town rooms: one door in the mall for every place on the town map.
+   Colors come from each building on the map (set per page as --c and --d). */
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+
+.townroom{
+ --pad:clamp(18px,4vw,64px);
+ --cream:#FFF6E6;
+ --ink:#1C1712;
+ --ink-2:#5A5046;
+ --ink-3:#8A7E70;
+ --road:#5B3F8C;
+ --ease:cubic-bezier(.22,1,.36,1);
+}
+body.townroom{
+ margin:0;background:var(--cream);color:var(--ink);
+ font-family:system-ui,-apple-system,sans-serif;line-height:1.5;
+ overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+.townroom a{color:inherit}
+
+/* awning stripes, like the buildings on the town map */
+.awning{
+ height:clamp(26px,4vw,40px);border-radius:10px 10px 0 0;
+ background:repeating-linear-gradient(90deg,var(--d) 0 22px,#fff 22px 44px);
+ border:3px solid var(--d);border-bottom:0;
+}
+
+/* ---------- picture slot: his map building first, the real photo covers it ---------- */
+.slot{position:relative;overflow:hidden;background:var(--cream)}
+.slot>img.slot__stand{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:4%}
+.slot>img.slot__real{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.slot__tag{
+ position:absolute;left:10px;bottom:10px;z-index:2;max-width:min(86%,340px);
+ display:flex;flex-direction:column;gap:2px;padding:7px 10px;
+ border:1px dashed var(--d);background:rgba(255,246,230,.9);
+ font-size:.66rem;line-height:1.35;color:var(--ink-2);
+}
+.slot__tag b{color:var(--d);font-size:.56rem;letter-spacing:.22em;text-transform:uppercase}
+.slot__tag i{font-style:normal;color:var(--ink);font-family:ui-monospace,Menlo,monospace}
+.slot--filled .slot__tag{display:none}
+
+/* ---------- the building ---------- */
+.front{max-width:1200px;margin:0 auto;padding:clamp(28px,6vh,64px) var(--pad) 0}
+.front__body{
+ display:grid;grid-template-columns:1.1fr 1fr;gap:0;
+ background:var(--c);border:3px solid var(--d);border-top:0;border-radius:0 0 14px 14px;
+ box-shadow:10px 12px 0 var(--d);overflow:hidden;
+}
+.front__art{min-height:clamp(240px,42vh,440px);border-right:3px solid var(--d)}
+.front__text{padding:clamp(22px,4vw,48px);display:flex;flex-direction:column;justify-content:center}
+.eyebrow{margin:0;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--ink-2)}
+.title{margin:.3em 0 0;font-weight:800;letter-spacing:-.02em;line-height:1;font-size:clamp(2rem,6vmin,3.6rem)}
+.tag{margin:.35em 0 0;font-weight:600;color:var(--ink-2)}
+.sub{margin:1em 0 0;max-width:46ch;font-size:clamp(.95rem,1.8vmin,1.08rem)}
+.go{
+ display:inline-flex;align-items:center;gap:.6em;align-self:flex-start;margin-top:1.5em;
+ padding:.95em 1.5em;border-radius:999px;background:var(--ink);color:#fff !important;
+ text-decoration:none;font-weight:700;letter-spacing:.04em;
+ transition:transform 180ms var(--ease),box-shadow 180ms var(--ease);
+}
+.go::after{content:"\2197"}
+.go:hover,.go:focus-visible{transform:translateY(-2px);box-shadow:0 6px 0 var(--d)}
+.go__note{margin:.7em 0 0;font-size:.8rem;color:var(--ink-2)}
+.needsite{
+ margin-top:1.5em;padding:12px 14px;border:2px dashed var(--d);border-radius:10px;
+ background:rgba(255,255,255,.5);font-size:.86rem;color:var(--ink-2);max-width:44ch;
+}
+.needsite b{display:block;color:var(--ink);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;margin-bottom:3px}
+
+/* ---------- blocks ---------- */
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.block{padding:clamp(40px,7vh,80px) 0 0}
+.label{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+ padding-bottom:10px;margin-bottom:18px;border-bottom:2px solid var(--d)}
+.label h2{margin:0;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase}
+.label span{font-size:.78rem;color:var(--ink-3)}
+
+.exhibits{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.exhibit{
+ display:block;text-decoration:none;padding:18px 18px 20px;border-radius:12px;
+ background:#fff;border:2px solid var(--d);box-shadow:5px 6px 0 var(--d);
+ transition:transform 180ms var(--ease),box-shadow 180ms var(--ease);
+}
+a.exhibit:hover,a.exhibit:focus-visible{transform:translate(-2px,-2px);box-shadow:7px 8px 0 var(--d)}
+.exhibit b{display:block;font-size:1.05rem}
+.exhibit span{display:block;margin-top:5px;font-size:.88rem;color:var(--ink-2)}
+.exhibit small{display:block;margin-top:10px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--d)}
+
+/* ---------- teller window (Credit Union) ---------- */
+.teller{
+ border:3px solid var(--d);border-radius:14px;background:#fff;overflow:hidden;box-shadow:8px 10px 0 var(--d);
+}
+.teller__glass{
+ margin:18px;min-height:220px;border:3px dashed var(--d);border-radius:10px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+ padding:24px;background:repeating-linear-gradient(135deg,rgba(127,226,214,.18) 0 14px,transparent 14px 28px);
+}
+.teller__glass b{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--d)}
+.teller__glass strong{display:block;margin-top:.4em;font-size:1.3rem}
+.teller__glass p{margin:.5em 0 0;max-width:46ch;color:var(--ink-2);font-size:.92rem}
+.teller__pays{display:flex;gap:10px;margin-top:14px}
+.teller__pays span{padding:.4em .9em;border-radius:999px;border:2px solid var(--d);font-weight:700;font-size:.85rem}
+
+/* ---------- roads ---------- */
+.roads{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.roads a{
+ display:inline-flex;align-items:center;gap:.55em;padding:.6em 1em;border-radius:10px;
+ text-decoration:none;font-weight:600;font-size:.9rem;
+ background:var(--rc);border:2px solid var(--rd);box-shadow:3px 4px 0 var(--rd);
+ transition:transform 160ms var(--ease);
+}
+.roads a:hover,.roads a:focus-visible{transform:translateY(-2px)}
+.roads small{font-weight:500;color:var(--ink-2);font-size:.74rem}
+.roads__map{margin-top:14px;font-size:.88rem}
+.roads__map a{color:var(--road);font-weight:600}
+
+.fine{padding:clamp(40px,7vh,80px) var(--pad) clamp(60px,10vh,100px);text-align:center;font-size:.76rem;color:var(--ink-3)}
+
+@media (max-width:820px){
+ .front__body{grid-template-columns:1fr}
+ .front__art{border-right:0;border-bottom:3px solid var(--d);min-height:220px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+a:focus-visible{outline:3px solid var(--road);outline-offset:3px}

@@ -70,6 +70,15 @@
       "heading": 180,
       "districts": ["meadows"],
       "color": "#7BC86C"
+    },
+    {
+      "id": "town-row",
+      "name": "Town Row",
+      "kind": "corridor",
+      "heading": 90,
+      "districts": ["town"],
+      "color": "#5B3F8C",
+      "bench_every": 4
     }
   ],
   "stores": {
@@ -79,7 +88,11 @@
     { "name": "BroBots Space Factory", "href": "https://brobots.space" },
     { "name": "Fruity Puppy Shop", "href": "https://www.fruitypuppy.com/store" },
     { "name": "FruityPuppy.com", "href": "https://fruitypuppy.com" },
-    { "name": "I Ship My Plants", "href": "https://ishipmyplants.shop" },
+    { "name": "I Ship My Plants", "href": "https://ishipmyplants.space" },
+    { "name": "Biorama", "href": "https://biorama.space" },
+    { "name": "Kudoken", "href": "https://kudoken.space" },
+    { "name": "Monkey Jockey", "href": "https://monkeyjockey.space" },
+    { "name": "Fly Hawaiʻi", "href": "https://flyhawaii.space" },
     { "name": "Town map", "href": "/map/" }
   ]
 }
