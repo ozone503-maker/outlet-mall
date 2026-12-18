@@ -1,0 +1,152 @@
+{
+  "_read_me": "Merch Bot: add products to \"products\". Each one hangs on the rack named in its \"rack\". Open hangers show for every slot a rack still has free. Full guide: /docs/MERCH-BOT.md",
+  "_product_shape": {
+    "id": "unique-slug-for-this-piece",
+    "name": "Name exactly as it is sold",
+    "rack": "hoodies",
+    "image": "assets/your-photo.jpg  (or a full https URL)",
+    "price": "$00.00 as shown on the real store",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "status": "available  or  coming-soon",
+    "buy_url": "https://www.fruitypuppy.com/store/product/...",
+    "blurb": "One short line"
+  },
+  "store": "lava-guava-merch",
+  "brand": "lava-guava",
+  "racks": [
+    {
+      "id": "tees",
+      "name": "Tees",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "hoodies",
+      "name": "Hoodies",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "sweatshirts",
+      "name": "Crewnecks",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "hats",
+      "name": "Hats",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "jackets",
+      "name": "Jackets",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "sweatsuits",
+      "name": "Sweatsuits",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "jerseys",
+      "name": "Jerseys",
+      "slots": 3,
+      "wall": "right"
+    }
+  ],
+  "products": [
+    {
+      "id": "mall-lava-guava-tee",
+      "name": "Lava-Guava Brand Tee",
+      "rack": "tees",
+      "image": "assets/mall-lava-guava-tee.jpg",
+      "price": "$17.99",
+      "colors": [
+        "Black",
+        "Dark Grey Heather"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-lava-guava-tee",
+      "blurb": "Heat happens."
+    },
+    {
+      "id": "mall-lava-guava-hoodie",
+      "name": "Lava-Guava Pullover Hoodie",
+      "rack": "hoodies",
+      "image": "assets/mall-lava-guava-hoodie.jpg",
+      "price": "$29.99",
+      "colors": [
+        "Black",
+        "Charcoal"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-lava-guava-hoodie",
+      "blurb": "Heat happens."
+    },
+    {
+      "id": "mall-lava-guava-crewneck",
+      "name": "Lava-Guava Crewneck Sweatshirt",
+      "rack": "sweatshirts",
+      "image": "assets/mall-lava-guava-crewneck.jpg",
+      "price": "$25.99",
+      "colors": [
+        "Black",
+        "Charcoal"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-lava-guava-crewneck",
+      "blurb": "Heat happens."
+    },
+    {
+      "id": "mall-lava-guava-beanie",
+      "name": "Lava-Guava Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/mall-lava-guava-beanie.jpg",
+      "price": "$19.99",
+      "colors": [
+        "Black",
+        "Dark Grey"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-lava-guava-beanie",
+      "blurb": "Heat happens."
+    }
+  ]
+}

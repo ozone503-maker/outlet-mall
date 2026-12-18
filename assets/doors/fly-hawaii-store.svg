@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Fly Hawaiʻi">
+  <rect width="600" height="800" fill="#D8ECFF"/>
+  <rect x="0" y="0" width="600" height="130" fill="#0B2545"/>
+  <text x="300" y="82" text-anchor="middle" font-family="ui-rounded,'Nunito','Varela Round',system-ui,sans-serif" font-size="52" font-weight="800" fill="#FFFFFF">Fly Hawaiʻi</text>
+  <rect x="0" y="120" width="75" height="70" fill="#1E88E5"/><rect x="75" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="150" y="120" width="75" height="70" fill="#1E88E5"/><rect x="225" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="300" y="120" width="75" height="70" fill="#1E88E5"/><rect x="375" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="450" y="120" width="75" height="70" fill="#1E88E5"/><rect x="525" y="120" width="75" height="70" fill="#FFFFFF"/><circle cx="37.5" cy="190" r="37.5" fill="#1E88E5"/><circle cx="112.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="187.5" cy="190" r="37.5" fill="#1E88E5"/><circle cx="262.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="337.5" cy="190" r="37.5" fill="#1E88E5"/><circle cx="412.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="487.5" cy="190" r="37.5" fill="#1E88E5"/><circle cx="562.5" cy="190" r="37.5" fill="#FFFFFF"/>
+  <rect x="50" y="290" width="500" height="290" rx="34" fill="#FFF8EC" stroke="#0B2545" stroke-width="10"/>
+  <g transform="translate(225 330) scale(6.2)" fill="#1E88E5"><path d="M8 10a4 4 0 0 1 8 0z"/><ellipse cx="12" cy="13" rx="10" ry="3.5"/><path d="M7 17l-1.5 4M17 17l1.5 4M12 17.5V21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></g>
+  <rect x="190" y="600" width="220" height="200" rx="18" fill="#0B2545"/>
+  <circle cx="380" cy="700" r="9" fill="#FFC93C"/>
+  <text x="300" y="660" text-anchor="middle" font-family="ui-rounded,'Nunito',system-ui,sans-serif" font-size="26" font-weight="700" fill="#D8ECFF">FLIGHT</text>
+</svg>

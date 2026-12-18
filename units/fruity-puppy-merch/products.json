@@ -1,0 +1,174 @@
+{
+  "_read_me": "Merch Bot: add products to \"products\". Each one hangs on the rack named in its \"rack\". Open hangers show for every slot a rack still has free. \"wall\" is design art pinned up, not products. Full guide: /docs/MERCH-BOT.md",
+  "_product_shape": {
+    "id": "unique-slug-for-this-piece",
+    "name": "Name exactly as it is sold",
+    "rack": "hoodies",
+    "image": "assets/your-photo.jpg  (or a full https URL)",
+    "price": "$00.00 as shown on the real store",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "status": "available  or  coming-soon",
+    "buy_url": "https://www.fruitypuppy.com/store/product/...",
+    "blurb": "One short line"
+  },
+  "store": "fruity-puppy-merch",
+  "brand": "fruity-puppy",
+  "racks": [
+    {
+      "id": "tees",
+      "name": "Tees",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "hoodies",
+      "name": "Hoodies",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "sweatshirts",
+      "name": "Crewnecks",
+      "slots": 3,
+      "wall": "back"
+    },
+    {
+      "id": "hats",
+      "name": "Hats",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "jackets",
+      "name": "Jackets",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "sweatsuits",
+      "name": "Sweatsuits",
+      "slots": 3,
+      "wall": "left"
+    },
+    {
+      "id": "jerseys",
+      "name": "Jerseys",
+      "slots": 3,
+      "wall": "right"
+    }
+  ],
+  "products": [
+    {
+      "id": "mall-fruity-puppy-tee",
+      "name": "Fruity Puppy Brand Tee",
+      "rack": "tees",
+      "image": "assets/mall-fruity-puppy-tee.jpg",
+      "price": "$17.99",
+      "colors": [
+        "Black",
+        "Dark Grey Heather"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-tee",
+      "blurb": "Skin eats. Feed it well."
+    },
+    {
+      "id": "mall-fruity-puppy-hoodie",
+      "name": "Fruity Puppy Pullover Hoodie",
+      "rack": "hoodies",
+      "image": "assets/mall-fruity-puppy-hoodie.jpg",
+      "price": "$29.99",
+      "colors": [
+        "Black",
+        "Dark Heather"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-hoodie",
+      "blurb": "Skin eats. Feed it well."
+    },
+    {
+      "id": "mall-fruity-puppy-crewneck",
+      "name": "Fruity Puppy Crewneck Sweatshirt",
+      "rack": "sweatshirts",
+      "image": "assets/mall-fruity-puppy-crewneck.jpg",
+      "price": "$25.99",
+      "colors": [
+        "Black",
+        "Dark Heather"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-crewneck",
+      "blurb": "Skin eats. Feed it well."
+    },
+    {
+      "id": "mall-fruity-puppy-beanie",
+      "name": "Fruity Puppy Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/mall-fruity-puppy-beanie.jpg",
+      "price": "$19.99",
+      "colors": [
+        "Black",
+        "Dark Grey"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "status": "available",
+      "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-beanie",
+      "blurb": "Skin eats. Feed it well."
+    }
+  ],
+  "wall": [
+    {
+      "image": "assets/tee-lava-piranhas.jpg",
+      "name": "Lava Piranhas",
+      "caption": "Beware of the lava piranhas. Chicks eat tomatoes on cooled lava. Flashtown, Hawaii."
+    },
+    {
+      "image": "assets/tee-cat-pee.jpg",
+      "name": "Cat Pee",
+      "caption": "Do I smell like cat pee a little bit? Asked by a cat, in front of a volcano."
+    },
+    {
+      "image": "assets/tee-people-food.jpg",
+      "name": "People Food",
+      "caption": "I feed animals people food. The animals have accepted this arrangement."
+    },
+    {
+      "image": "assets/tee-hot-dog-party.jpg",
+      "name": "Hot Dog Party",
+      "caption": "So is this your first hot dog party? Six cats, one dog, three hot dogs."
+    }
+  ]
+}

@@ -67,7 +67,7 @@
     "name": "Fruity Puppy Merch",
     "path": "/units/fruity-puppy-merch/",
     "image": "/assets/fruity-puppy-merch.jpg",
-    "description": "Tees, hats, and everything else.",
+    "description": "Next door to the flagship. Racks for jackets, sweatsuits, hats, hoodies and jerseys, plus four tee designs on the wall.",
     "district": "main",
     "status": "open"
   },
@@ -108,11 +108,65 @@
     "status": "open"
   },
   {
+    "id": "thorny-toad-merch",
+    "name": "Thorny Toad Merch",
+    "path": "/units/thorny-toad-merch/",
+    "image": "/assets/doors/thorny-toad-merch.svg",
+    "description": "Next door to the toner warehouse. Racks for jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "main",
+    "status": "open"
+  },
+  {
+    "id": "moon-tea",
+    "name": "Moon Tea",
+    "path": "/units/moon-tea/",
+    "image": "/assets/doors/moon-tea.svg",
+    "description": "Evening botanical toner. Six plants, misted on after the night wash. Face Juice's evening twin.",
+    "district": "main",
+    "status": "open"
+  },
+  {
+    "id": "moon-tea-merch",
+    "name": "Moon Tea Merch",
+    "path": "/units/moon-tea-merch/",
+    "image": "/assets/doors/moon-tea-merch.svg",
+    "description": "Moon Tea colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "main",
+    "status": "open"
+  },
+  {
+    "id": "desert-squirt",
+    "name": "Desert Squirt",
+    "path": "/units/desert-squirt/",
+    "image": "/assets/doors/desert-squirt.svg",
+    "description": "For skin that's been parched. The dry-climate toner, on its way back to the fridge.",
+    "district": "main",
+    "status": "open"
+  },
+  {
+    "id": "desert-squirt-merch",
+    "name": "Desert Squirt Merch",
+    "path": "/units/desert-squirt-merch/",
+    "image": "/assets/doors/desert-squirt-merch.svg",
+    "description": "Southwest colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "main",
+    "status": "open"
+  },
+  {
     "id": "lava-guava",
-    "name": "LavaGuava Bomb Balm",
+    "name": "Lava-Guava Bomb Balm",
     "path": "/units/lava-guava/",
     "image": "/assets/lava-guava.jpg",
-    "description": "Lava meets guava. Heat meets fruit.",
+    "description": "Heat happens. A firm, shea-free balm for the places that sweat and rub.",
+    "district": "main",
+    "status": "open"
+  },
+  {
+    "id": "lava-guava-merch",
+    "name": "Lava-Guava Merch",
+    "path": "/units/lava-guava-merch/",
+    "image": "/assets/doors/lava-guava-merch.svg",
+    "description": "Bomb Balm colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "main",
     "status": "open"
   },
@@ -121,8 +175,53 @@
     "name": "FPX Boutique",
     "path": "/units/fpx-boutique/",
     "image": "/assets/fpx-boutique.jpg",
-    "description": "Fruity Puppy Extended armor and exclusive gear.",
+    "description": "FPX: Fruity Puppy Original, amplified. More papaya, added starfruit. Not for sensitive skin.",
     "district": "main",
+    "status": "open"
+  },
+  {
+    "id": "fpx-merch",
+    "name": "FPX Merch",
+    "path": "/units/fpx-merch/",
+    "image": "/assets/doors/fpx-merch.svg",
+    "description": "Starfruit gold on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "main",
+    "status": "open"
+  },
+  {
+    "id": "monkey-jockey-store",
+    "name": "Monkey Jockey",
+    "path": "/units/monkey-jockey-store/",
+    "image": "/assets/doors/monkey-jockey-store.svg",
+    "description": "Digital rescue dog racing on a volcano. Eight rescue dogs, eight riders, Kudoken prizes.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "monkey-jockey-merch",
+    "name": "Monkey Jockey Merch",
+    "path": "/units/monkey-jockey-merch/",
+    "image": "/assets/doors/monkey-jockey-merch.svg",
+    "description": "Monkey Jockey colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "fly-hawaii-store",
+    "name": "Fly Hawaiʻi",
+    "path": "/units/fly-hawaii-store/",
+    "image": "/assets/doors/fly-hawaii-store.svg",
+    "description": "Pilot a delivery saucer over the real Big Island. Starring Mystery Drone Pilot.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "fly-hawaii-merch",
+    "name": "Fly Hawaiʻi Merch",
+    "path": "/units/fly-hawaii-merch/",
+    "image": "/assets/doors/fly-hawaii-merch.svg",
+    "description": "Fly Hawaiʻi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "district": "entertainment",
     "status": "open"
   },
   {
