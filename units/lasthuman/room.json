@@ -1,0 +1,18 @@
+{
+  "id": "lasthuman",
+  "name": "LASTHUMAN",
+  "units": "metres",
+  "note": "The room in walking order, front door first. depth_m is how far in from the door each section stands, so a VR build can place it on the floor. The page renders the sections in this order.",
+  "width_m": 8,
+  "sections": [
+    { "id": "intro",    "depth_m": 0,  "wall": "front",  "source": "store.name" },
+    { "id": "featured", "depth_m": 2,  "wall": "center", "source": "store.page.featured" },
+    { "id": "line-1",   "depth_m": 3,  "wall": "center", "source": "store.page.words[0]" },
+    { "id": "merch-1",  "depth_m": 4,  "wall": "left",   "source": "store.page.between[0]" },
+    { "id": "line-2",   "depth_m": 5,  "wall": "center", "source": "store.page.words[1]" },
+    { "id": "merch-2",  "depth_m": 6,  "wall": "right",  "source": "store.page.between[1]" },
+    { "id": "shop",     "depth_m": 8,  "wall": "both",   "source": "every product, one shelf per category" },
+    { "id": "line-3",   "depth_m": 14, "wall": "center", "source": "store.page.words[2]" },
+    { "id": "news",     "depth_m": 16, "wall": "back",   "source": "lasthuman.shop/api/news" }
+  ]
+}

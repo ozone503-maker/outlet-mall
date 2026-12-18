@@ -1,0 +1,17 @@
+/* LASTHUMAN room: lasthuman.css is a copy of lasthuman.shop's own store.css. This file only fits it into the mall. */
+body.lasthuman { max-width: none; margin: 0; padding: 0 0 70px; background: #c0c0c0; color: #000;
+  font-family: "Times New Roman", Times, serif; font-size: 17px; line-height: 1.35; overflow-x: hidden; }
+body.lasthuman a { color: #0000ee; }
+body.lasthuman a:visited { color: #551a8b; }
+.lh-page { margin: 0 auto; max-width: 760px; padding: 8px 10px 30px; }
+body.lasthuman .unit-nav a { color: #EFEAE0; }
+body.lasthuman .unit-nav .unit-nav__back { color: #8C826C; }
+table.shelf td a.lh-open { cursor: pointer; }
+.lh-item { position: fixed; inset: 0; z-index: 1000; background: rgba(0, 0, 0, .55); overflow: auto; padding: 12px 10px 80px; }
+.lh-item[hidden] { display: none; }
+.lh-item__box { max-width: 620px; margin: 0 auto; background: #c0c0c0; border: 2px outset #ddd; padding: 8px 12px 12px; }
+.lh-item__box h3 { font-size: 22px; margin: 6px 0; }
+.lh-item__close { text-align: right; margin: 0; }
+.lh-item .pics { display: flex; gap: 6px; overflow-x: auto; justify-content: flex-start; }
+.lh-item .pics img { flex: 0 0 auto; max-height: 300px; margin: 4px 0; }
+@media (max-width: 480px) { .lh-item .pics img { max-height: 220px; } }

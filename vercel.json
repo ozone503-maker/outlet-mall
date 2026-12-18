@@ -140,6 +140,10 @@
         }
       ],
       "dest": "/meadows/index.html"
+    },
+    {
+      "src": "^/lh/(.*)$",
+      "dest": "https://lasthuman.shop/$1"
     }
   ]
 }
