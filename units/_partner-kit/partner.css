@@ -54,3 +54,6 @@
 .pk--dark .slot{background:#1E1E24}
 .pk--dark .slot__meta .price{background:#2A2A31;color:var(--main)}
 .pk--dark .pk-item .pic .ph{color:var(--main)}
+.pk--dark .unit-nav{background:rgba(20,20,24,.96)}
+.pk--dark .unit-nav__prev,.pk--dark .unit-nav__next{background:#1E1E24}
+.pk--dark .unit-nav__prev:hover,.pk--dark .unit-nav__next:hover{background:#2A2A31}
