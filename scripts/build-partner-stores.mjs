@@ -81,7 +81,7 @@ function shelves(b) {
   } else groups.push({ name: null, items: b.products });
   const multi = groups.length > 1;
   return groups.map((g) => `  <section class="bk-sec" id="${multi ? 'shelf-' + g.name.toLowerCase().replace(/[^a-z0-9]+/g, '-') : 'shelf'}">
-    <div class="bk-h"><h2>${esc(multi ? g.name : b.shelf_title)}</h2><span>${g.items.length} ${multi ? '' : 'on the shelf'}</span></div>
+    <div class="bk-h"><h2>${esc(multi ? g.name : b.shelf_title)}</h2><span>${g.items.length} ${g.items.length === 1 ? 'item' : 'items'}</span></div>
       <div class="pk-grid">
 ${g.items.map((p) => product(p, b.shop)).join('\n')}
       </div>
@@ -181,7 +181,7 @@ ${b.aisles.map(([n, u]) => `      <li><a href="${esc(u)}">${esc(n)} &#8599;</a><
     ${chips ? `<ul class="bk-chips">${chips}</ul>` : ''}
     <div class="bk-btns">
       <a class="bk-btn" href="${esc(b.shop)}">${esc(b.shop_label)} &#8599;</a>
-      <a class="bk-btn bk-btn--ghost" href="#${b.grouped ? 'shelves' : 'shelf'}">${esc(b.shelf_title)} &darr;</a>
+      <a class="bk-btn bk-btn--ghost" href="#shelves">${esc(b.shelf_title)} &darr;</a>
     </div>
   </div>
 </header>

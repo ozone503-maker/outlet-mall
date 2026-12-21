@@ -40,3 +40,17 @@
 .pk--dark .pk-meta .badge{background:#2A2A31;color:var(--main)}
 .pk--dark .bk-counter,.pk--dark .bk-door{background:#1E1E24;color:var(--ink)}
 .pk--dark .bk-h h2,.pk--dark .bk-rack .bk-h h3{color:var(--main)}
+
+/* Buttons: keep the kit's white-on-colour text (the kit's ".bk a" rule would otherwise win). */
+.pk .bk-btn{color:#fff}
+.pk .bk-btn--ghost{color:var(--deep)}
+.pk--dark .bk-btn{color:#0D0D10}
+.pk--dark .bk-btn--ghost{background:#1E1E24;color:var(--main);border-color:#2A2A31;box-shadow:0 6px 0 #000}
+.pk--dark .bk-card{background:rgba(20,20,24,.9);color:var(--ink)}
+.pk--dark .bk-top{background:rgba(20,20,24,.92)}
+.pk--dark .bk-title,.pk--dark .bk-door h2,.pk--dark .slot--open b,.pk--dark .bk-wall figcaption b{color:var(--main)}
+.pk--dark .bk-chips li{background:#2A2A31;color:var(--ink)}
+.pk--dark .bk-counter{background:#000}
+.pk--dark .slot{background:#1E1E24}
+.pk--dark .slot__meta .price{background:#2A2A31;color:var(--main)}
+.pk--dark .pk-item .pic .ph{color:var(--main)}
