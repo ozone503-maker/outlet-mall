@@ -84,7 +84,7 @@
       "id": "partner-row",
       "name": "Partner Row",
       "kind": "corridor",
-      "heading": 0,
+      "heading": 90,
       "districts": ["partners"],
       "color": "#3E8E41",
       "bench_every": 4
