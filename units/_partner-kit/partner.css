@@ -1,0 +1,42 @@
+/* Partner Row: shops that live on their own websites.
+   Sits on top of /units/_brand-kit/brand-kit.css and merch.css, so the rooms
+   feel like the rest of the mall. Each store sets --main/--soft/--deep/--sun
+   on <body> from data/partners.json. */
+
+.pk .bk-hero__media img{object-fit:cover}
+.pk-hero--paint{min-height:64svh}
+.pk-logo{display:block;max-height:56px;max-width:180px;margin:0 0 10px;border-radius:10px}
+
+.pk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.pk-item{display:flex;flex-direction:column;border-radius:var(--r);overflow:hidden;background:#fff;
+  box-shadow:0 2px 0 var(--cream-2),0 10px 30px rgba(42,35,32,.07);transition:transform .35s var(--bounce)}
+.pk-item:hover{transform:translateY(-3px)}
+.pk-item__link{display:flex;flex-direction:column;flex:1;text-decoration:none;color:inherit}
+.pk-item .pic{position:relative;aspect-ratio:1/1;background:var(--soft);overflow:hidden}
+.pk-item .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pk-item .pic .ph{background:linear-gradient(160deg,var(--soft),color-mix(in srgb,var(--main) 30%,var(--soft)));color:var(--deep);
+  padding:14px;text-align:center}
+.pk-item__body{padding:12px 16px 6px;flex:1}
+.pk-item__body b{display:block;font:800 1rem/1.25 var(--round);color:var(--ink)}
+.pk-item__body span{display:block;margin-top:3px;font-size:.85rem;color:var(--ink-2)}
+.pk-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-top:8px}
+.pk-meta .price{font:800 .95rem/1 var(--round);font-style:normal;color:var(--deep)}
+.pk-meta .was{font-size:.82rem;color:var(--ink-3)}
+.pk-meta .badge{font:700 .72rem/1 var(--round);font-style:normal;padding:5px 9px;border-radius:999px;background:var(--soft);color:var(--deep)}
+.pk-item audio{width:calc(100% - 24px);margin:4px 12px 0;height:36px}
+.pk-go{display:block;padding:8px 16px 14px;font:700 .78rem/1.2 var(--round);color:var(--main);text-decoration:none}
+.pk-go:hover,.pk-go:focus-visible{text-decoration:underline}
+
+.pk-aisles{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.pk-aisles a{display:inline-block;padding:11px 16px;border-radius:999px;background:#fff;text-decoration:none;
+  font:700 .9rem/1 var(--round);color:var(--deep);box-shadow:0 2px 0 var(--cream-2)}
+.pk-aisles a:hover,.pk-aisles a:focus-visible{background:var(--main);color:#fff}
+.pk-notice{margin-top:8px}
+
+/* Dark rooms (Straightlace Beats): the shop itself is night-time. */
+.pk--dark{--cream:#141418;--cream-2:#24242B;--ink:#F4EBD8;--ink-2:#CFC4AE;--ink-3:#9A907E}
+.pk--dark .pk-item{background:#1E1E24;box-shadow:0 2px 0 #000,0 10px 30px rgba(0,0,0,.4)}
+.pk--dark .pk-meta .price{color:var(--main)}
+.pk--dark .pk-meta .badge{background:#2A2A31;color:var(--main)}
+.pk--dark .bk-counter,.pk--dark .bk-door{background:#1E1E24;color:var(--ink)}
+.pk--dark .bk-h h2,.pk--dark .bk-rack .bk-h h3{color:var(--main)}

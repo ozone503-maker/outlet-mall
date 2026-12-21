@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Rhodes Herbs">
+  <rect width="600" height="800" fill="#F6F1E4"/>
+  <rect x="0" y="0" width="600" height="130" fill="#1C2E1B"/>
+  <text x="300" y="82" text-anchor="middle" font-family="ui-rounded,'Nunito','Varela Round',system-ui,sans-serif" font-size="52" font-weight="800" fill="#FFFFFF">Rhodes Herbs</text>
+  <rect x="0" y="120" width="75" height="70" fill="#2C4A2B"/><rect x="75" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="150" y="120" width="75" height="70" fill="#2C4A2B"/><rect x="225" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="300" y="120" width="75" height="70" fill="#2C4A2B"/><rect x="375" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="450" y="120" width="75" height="70" fill="#2C4A2B"/><rect x="525" y="120" width="75" height="70" fill="#FFFFFF"/><circle cx="37.5" cy="190" r="37.5" fill="#2C4A2B"/><circle cx="112.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="187.5" cy="190" r="37.5" fill="#2C4A2B"/><circle cx="262.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="337.5" cy="190" r="37.5" fill="#2C4A2B"/><circle cx="412.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="487.5" cy="190" r="37.5" fill="#2C4A2B"/><circle cx="562.5" cy="190" r="37.5" fill="#FFFFFF"/>
+  <rect x="50" y="290" width="500" height="290" rx="34" fill="#FFF8EC" stroke="#1C2E1B" stroke-width="10"/>
+  <g transform="translate(225 330) scale(6.2)" fill="#2C4A2B"><path d="M20 3C9 3 4 9 4 15c0 2 .6 3.6 1.5 5l1.6-1.6C9 14 12 11 16 9c-3.5 2.6-6.3 5.8-8 9.6 1.2.6 2.6.9 4 .9 6 0 9-6 8-16.5z"/></g>
+  <rect x="190" y="600" width="220" height="200" rx="18" fill="#1C2E1B"/>
+  <circle cx="380" cy="700" r="9" fill="#C9A13B"/>
+  <text x="300" y="660" text-anchor="middle" font-family="ui-rounded,'Nunito',system-ui,sans-serif" font-size="26" font-weight="700" fill="#F6F1E4">HERBS</text>
+</svg>

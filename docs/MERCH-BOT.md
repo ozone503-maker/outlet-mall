@@ -12,6 +12,14 @@ Every Fruity Puppy brand has its own merch store. The rooms are built. The racks
 | FPX | `/units/fpx-merch/` | `units/fpx-merch/products.json` |
 | Monkey Jockey | `/units/monkey-jockey-merch/` | `units/monkey-jockey-merch/products.json` |
 | Fly Hawaiʻi | `/units/fly-hawaii-merch/` | `units/fly-hawaii-merch/products.json` |
+| Rhodes Herbs (Partner Row, rack inside the store) | `/units/rhodes-herbs/#racks` | `units/rhodes-herbs/products.json` |
+| Straightlace Beats (Partner Row, rack inside the store) | `/units/straightlace-beats/#racks` | `units/straightlace-beats/products.json` |
+| ShopFireSale (Partner Row, rack inside the store) | `/units/shopfiresale/#racks` | `units/shopfiresale/products.json` |
+| FireSale Auction (Partner Row, rack inside the store) | `/units/firesale-auction/#racks` | `units/firesale-auction/products.json` |
+| Safecore Defense (Partner Row, rack inside the store) | `/units/safecore-defense/#racks` | `units/safecore-defense/products.json` |
+| Beaverton Garden Starts (Partner Row, rack inside the store) | `/units/beaverton-garden-starts/#racks` | `units/beaverton-garden-starts/products.json` |
+
+Partner Row stores (shops on their own websites) carry their merch rack inside the store page itself, with Tees, Hoodies and Hats racks. Straightlace Productions has no rack: its whole store is already apparel.
 
 ## Adding a product
 

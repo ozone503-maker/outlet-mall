@@ -367,5 +367,68 @@
     "description": "Out the arcade's back door, past the paddock, to the Monkey Jockey track.",
     "district": "meadows",
     "status": "open"
+  },
+  {
+    "id": "rhodes-herbs",
+    "name": "Rhodes Herbs",
+    "path": "/units/rhodes-herbs/",
+    "image": "/assets/doors/rhodes-herbs.svg",
+    "description": "Shop Herbal Tinctures. 14 items from rhodesherbs.com.",
+    "district": "partners",
+    "status": "open"
+  },
+  {
+    "id": "straightlace-beats",
+    "name": "Straightlace Beats",
+    "path": "/units/straightlace-beats/",
+    "image": "/assets/doors/straightlace-beats.svg",
+    "description": "WEST COAST HEAT FOR THE NEXT RIDE. 13 items from straightlacebeats.shop.",
+    "district": "partners",
+    "status": "open"
+  },
+  {
+    "id": "shopfiresale",
+    "name": "ShopFireSale",
+    "path": "/units/shopfiresale/",
+    "image": "/assets/doors/shopfiresale.svg",
+    "description": "Trending Gadgets, Home & Lifestyle Deals. 19 items from shopfiresale.com.",
+    "district": "partners",
+    "status": "open"
+  },
+  {
+    "id": "firesale-auction",
+    "name": "FireSale Auction",
+    "path": "/units/firesale-auction/",
+    "image": "/assets/doors/firesale-auction.svg",
+    "description": "5 items from firesale-auction.com.",
+    "district": "partners",
+    "status": "open"
+  },
+  {
+    "id": "safecore-defense",
+    "name": "Safecore Defense",
+    "path": "/units/safecore-defense/",
+    "image": "/assets/doors/safecore-defense.svg",
+    "description": "PROTECT YOURSELF. STAY SAFE. 8 items from safecoredefense.com.",
+    "district": "partners",
+    "status": "open"
+  },
+  {
+    "id": "straightlace-productions",
+    "name": "Straightlace Productions",
+    "path": "/units/straightlace-productions/",
+    "image": "/assets/doors/straightlace-productions.svg",
+    "description": "Big Events. Community Projects. 79 items from straightlaceproductions.com.",
+    "district": "partners",
+    "status": "open"
+  },
+  {
+    "id": "beaverton-garden-starts",
+    "name": "Beaverton Garden Starts",
+    "path": "/units/beaverton-garden-starts/",
+    "image": "/assets/doors/beaverton-garden-starts.svg",
+    "description": "Fresh starts for gardens, herbs, education, and local growing. 27 items from beavertongardenstarts.com.",
+    "district": "partners",
+    "status": "open"
   }
 ]

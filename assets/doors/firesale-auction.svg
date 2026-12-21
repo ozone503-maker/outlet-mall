@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="FireSale Auction">
+  <rect width="600" height="800" fill="#FFF4EC"/>
+  <rect x="0" y="0" width="600" height="130" fill="#3A0F06"/>
+  <text x="300" y="82" text-anchor="middle" font-family="ui-rounded,'Nunito','Varela Round',system-ui,sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">FireSale Auction</text>
+  <rect x="0" y="120" width="75" height="70" fill="#C7361B"/><rect x="75" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="150" y="120" width="75" height="70" fill="#C7361B"/><rect x="225" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="300" y="120" width="75" height="70" fill="#C7361B"/><rect x="375" y="120" width="75" height="70" fill="#FFFFFF"/><rect x="450" y="120" width="75" height="70" fill="#C7361B"/><rect x="525" y="120" width="75" height="70" fill="#FFFFFF"/><circle cx="37.5" cy="190" r="37.5" fill="#C7361B"/><circle cx="112.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="187.5" cy="190" r="37.5" fill="#C7361B"/><circle cx="262.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="337.5" cy="190" r="37.5" fill="#C7361B"/><circle cx="412.5" cy="190" r="37.5" fill="#FFFFFF"/><circle cx="487.5" cy="190" r="37.5" fill="#C7361B"/><circle cx="562.5" cy="190" r="37.5" fill="#FFFFFF"/>
+  <rect x="50" y="290" width="500" height="290" rx="34" fill="#FFF8EC" stroke="#3A0F06" stroke-width="10"/>
+  <g transform="translate(225 330) scale(6.2)" fill="#C7361B"><path d="M13.5 2.5l6 6-2.2 2.2-6-6z"/><path d="M9.6 6.4l6 6-2.4 2.4-6-6z"/><path d="M11 12.6L3.4 20.2a1.4 1.4 0 0 0 2 2L13 14.6z"/><rect x="12" y="19.5" width="10" height="2.5" rx="1"/></g>
+  <rect x="190" y="600" width="220" height="200" rx="18" fill="#3A0F06"/>
+  <circle cx="380" cy="700" r="9" fill="#FFC24B"/>
+  <text x="300" y="660" text-anchor="middle" font-family="ui-rounded,'Nunito',system-ui,sans-serif" font-size="26" font-weight="700" fill="#FFF4EC">AUCTION</text>
+</svg>
