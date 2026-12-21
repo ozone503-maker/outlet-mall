@@ -1,0 +1,1417 @@
+{
+  "_schema": "Partner Row of the Outlet Mall: shops that live on their own websites. One record per shop. scripts/build-partner-stores.mjs turns each record into units/<id>/index.html, a painted hallway door at assets/doors/<id>.svg, and (once only, so Merch Bot's edits are never overwritten) units/<id>/products.json for the merch rack. Every product links to its own page on the shop's site; the mall never takes payment.",
+  "_sources": "Read from each shop's live site on Dec 21, 2026. Names, prices, taglines and photos are copied from those pages. A field that's left out means the site didn't show it, and the page leaves it off or paints a card that says the photo is to come.",
+  "_how_to_rebuild": "After editing this file run: node scripts/build-partner-stores.mjs && node scripts/prerender-directory.mjs",
+  "wing": {
+    "name": "Partner Row",
+    "district": "partners"
+  },
+  "partners": [
+    {
+      "id": "rhodes-herbs",
+      "name": "Rhodes Herbs",
+      "site": "https://www.rhodesherbs.com/",
+      "shop": "https://www.rhodesherbs.com/shop/",
+      "shop_label": "Shop Rhodes Herbs",
+      "tag": "Shop Herbal Tinctures",
+      "tag_note": "the shop page's own title",
+      "chips": [
+        [
+          "Tinctures",
+          "1 fl oz (30 mL)"
+        ],
+        [
+          "Shipping",
+          "$10 flat, or free pickup at the next tea party"
+        ],
+        [
+          "Pay",
+          "PayPal and Cash App"
+        ]
+      ],
+      "hero": {
+        "image": "https://www.rhodesherbs.com/wp-content/uploads/2026/11/mullein-scene-branded-v3.png",
+        "alt": "Rhodes Herbs Mullein tincture"
+      },
+      "logo": "https://www.rhodesherbs.com/wp-content/uploads/2026/08/ext-custom-logo-1786526897757.webp",
+      "colors": {
+        "main": "#2C4A2B",
+        "soft": "#F6F1E4",
+        "deep": "#1C2E1B",
+        "sun": "#C9A13B"
+      },
+      "icon": "leaf",
+      "door_sub": "HERBS",
+      "shelf_title": "On the shelf",
+      "products": [
+        {
+          "name": "Burdock, Dandelion, Hawthorn Berry and Purslane",
+          "url": "https://www.rhodesherbs.com/product/burdock-dandelion-hawthorn-purslane/",
+          "price": "$19.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Dandelion Full Spectrum",
+          "url": "https://www.rhodesherbs.com/product/dandelion-full-spectrum/",
+          "price": "$19.99",
+          "was": "$49.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Dandelion Root",
+          "url": "https://www.rhodesherbs.com/product/dandelion-root/",
+          "price": "$19.99",
+          "was": "$49.00",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Dandelion Root and Leaf",
+          "url": "https://www.rhodesherbs.com/product/dandelion-root-leaf/",
+          "price": "$19.99",
+          "was": "$39.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Dandelion, Burdock, Plantain Leaf and Purslane",
+          "url": "https://www.rhodesherbs.com/product/dandelion-burdock-plantain-purslane/",
+          "price": "$19.99",
+          "was": "$59.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Holy Basil",
+          "url": "https://www.rhodesherbs.com/product/holy-basil/",
+          "price": "$19.99",
+          "was": "$49.00",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Milk Thistle & Mullein",
+          "url": "https://www.rhodesherbs.com/product/milk-thistle-mullein/",
+          "price": "$19.99",
+          "was": "$49.00",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Mullein",
+          "url": "https://www.rhodesherbs.com/product/mullein/",
+          "image": "https://www.rhodesherbs.com/wp-content/uploads/2026/11/mullein-scene-branded-v3.png",
+          "price": "$19.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Mullein and Purslane",
+          "url": "https://www.rhodesherbs.com/product/mullein-purslane/",
+          "image": "https://www.rhodesherbs.com/wp-content/uploads/2026/11/mullein-purslane-scene-branded-v3.png",
+          "price": "$19.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Mullein Leaf and Burdock Root",
+          "url": "https://www.rhodesherbs.com/product/mullein-leaf-burdock-root/",
+          "image": "https://www.rhodesherbs.com/wp-content/uploads/2026/11/mullein-leaf-burdock-root-scene-branded-v3.png",
+          "price": "$19.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Plantain Leaf",
+          "url": "https://www.rhodesherbs.com/product/plantain-leaf/",
+          "image": "https://www.rhodesherbs.com/wp-content/uploads/2026/11/plantain-leaf-scene-branded-v3.png",
+          "price": "$19.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Planter Box Pledge",
+          "url": "https://www.rhodesherbs.com/product/planter-box-pledge/",
+          "price": "$10.00",
+          "group": "Garden"
+        },
+        {
+          "name": "Purslane, Burdock Root and Plantain Leaf",
+          "url": "https://www.rhodesherbs.com/product/purslane-burdock-plantain/",
+          "image": "https://www.rhodesherbs.com/wp-content/uploads/2026/11/purslane-burdock-plantain-scene-branded-v3.png",
+          "price": "$19.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        },
+        {
+          "name": "Yellow Dock Root",
+          "url": "https://www.rhodesherbs.com/product/yellow-dock-root/",
+          "image": "https://www.rhodesherbs.com/wp-content/uploads/2026/11/yellow-dock-root-scene-branded-v3.png",
+          "price": "$19.99",
+          "line": "1 fl oz (30 mL)",
+          "group": "Tinctures"
+        }
+      ],
+      "links": [
+        [
+          "Herbal Tea Blends",
+          "https://www.rhodesherbs.com/herbal-tea-blends/"
+        ],
+        [
+          "Rhodes Herbs Music",
+          "https://www.rhodesherbs.com/music/"
+        ],
+        [
+          "Catch the Herbs Game",
+          "https://www.rhodesherbs.com/catch-the-herbs-game/"
+        ]
+      ],
+      "related": [
+        "beaverton-garden-starts"
+      ],
+      "merch": true,
+      "missing": "7 of the 14 tincture photos (the product pages wouldn't load for us), and a photo for the Planter Box Pledge (the site shows a placeholder)."
+    },
+    {
+      "id": "straightlace-beats",
+      "name": "Straightlace Beats",
+      "site": "https://straightlacebeats.shop/",
+      "shop": "https://straightlacebeats.shop/",
+      "shop_label": "Buy beats on straightlacebeats.shop",
+      "tag": "WEST COAST HEAT FOR THE NEXT RIDE",
+      "chips": [
+        [
+          "MP3 lease",
+          "$29.99"
+        ],
+        [
+          "Exclusive",
+          "$200"
+        ],
+        [
+          "Sound",
+          "G-Funk, lowrider, hip hop"
+        ]
+      ],
+      "hero": {
+        "image": "https://straightlacebeats.shop/wchha-banner.png",
+        "alt": "Straightlace Beats awards banner"
+      },
+      "colors": {
+        "main": "#E0A526",
+        "soft": "#1A1A1F",
+        "deep": "#0D0D10",
+        "sun": "#E8463A",
+        "ink": "#F4EBD8"
+      },
+      "dark": true,
+      "icon": "music",
+      "door_sub": "BEATS",
+      "shelf_title": "The crates",
+      "shelf_note": "Tap play to hear a beat. Leasing and buying happen on straightlacebeats.shop.",
+      "products": [
+        {
+          "name": "West Coast Rider",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/westcoastrider.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Featured",
+          "audio": "https://straightlacebeats.shop/westcoastrider.mp3"
+        },
+        {
+          "name": "Lowrider Dreams",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/lowriderdreams.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Featured",
+          "audio": "https://straightlacebeats.shop/lowriderdreams.mp3"
+        },
+        {
+          "name": "Street Legends",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/west%20coast%20street%20legends.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Featured",
+          "audio": "https://straightlacebeats.shop/streetlegends.mp3"
+        },
+        {
+          "name": "01 West Coast Bounce",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/westcoastbounce.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/westcoastbounce.wav"
+        },
+        {
+          "name": "02 G-Funk Nights",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/gfunknights.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/gfunknights.mp3"
+        },
+        {
+          "name": "03 Street Money",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/streetmoney.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/streetmoney.mp3"
+        },
+        {
+          "name": "04 Cali Heat",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/caliheat.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/beat4.mp3"
+        },
+        {
+          "name": "05 Trap Soul Vibes",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/trapsoulvibes.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/trapsoulvibes.wav"
+        },
+        {
+          "name": "06 Late Night Cruisin",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/latenightcruisin.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/beat6.mp3"
+        },
+        {
+          "name": "07 Mobbin Through LA",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/mobbingthroughla.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/beat7.mp3"
+        },
+        {
+          "name": "08 Club Pressure",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/clubpressure.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/beat8.mp3"
+        },
+        {
+          "name": "09 Hustlers Anthem",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/hustlersanthem.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/hustlersanthem.mp3"
+        },
+        {
+          "name": "10 Midnight Rider",
+          "url": "https://straightlacebeats.shop/",
+          "image": "https://straightlacebeats.shop/midnightrider.png",
+          "price": "Lease $29.99 · Exclusive $200",
+          "group": "Catalog",
+          "audio": "https://straightlacebeats.shop/beat10.mp3"
+        }
+      ],
+      "related": [
+        "straightlace-productions"
+      ],
+      "merch": true
+    },
+    {
+      "id": "shopfiresale",
+      "name": "ShopFireSale",
+      "site": "https://www.shopfiresale.com/",
+      "shop": "https://www.shopfiresale.com/",
+      "shop_label": "Shop on shopfiresale.com",
+      "tag": "Trending Gadgets, Home & Lifestyle Deals",
+      "chips": [
+        [
+          "Departments",
+          "7"
+        ]
+      ],
+      "hero": {
+        "image": "https://www.shopfiresale.com/wp-content/uploads/2026/11/galaxy-1024x1024.jpg",
+        "alt": "Galaxy Star Projector Night Light"
+      },
+      "colors": {
+        "main": "#E8461E",
+        "soft": "#FFF1E8",
+        "deep": "#2A1208",
+        "sun": "#FFB627"
+      },
+      "icon": "flame",
+      "door_sub": "DEALS",
+      "shelf_title": "On the shelves",
+      "grouped": true,
+      "products": [
+        {
+          "name": "5-in-1 Magnetic Wireless Charging Station – Purple",
+          "url": "https://www.shopfiresale.com/product/5-in-1-magnetic-wireless-charging-station-purple/",
+          "image": "https://www.shopfiresale.com/wp-content/uploads/2026/11/61X6Y3QXGF82GAWDH4V3MYWCWE-1024x928.jpg",
+          "price": "$24.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Magnetic Wireless Car Charger Mount",
+          "url": "https://www.shopfiresale.com/product/magnetic-wireless-car-charger-mount/",
+          "price": "$59.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Qi Wireless Charger 10400mAh Power Bank",
+          "url": "https://www.shopfiresale.com/product/qi-wireless-charger-10400mah-power-bank/",
+          "price": "$54.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Portable USB Blender — Blend Anywhere",
+          "url": "https://www.shopfiresale.com/product/portable-usb-blender-blend-anywhere/",
+          "price": "$24.99",
+          "was": "$49.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Mini 5-in-1 Cordless Car Vacuum",
+          "url": "https://www.shopfiresale.com/product/mini-5-in-1-cordless-car-vacuum/",
+          "price": "$39.99",
+          "was": "$79.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Rechargeable Neck Reading Light",
+          "url": "https://www.shopfiresale.com/product/rechargeable-neck-reading-light/",
+          "price": "$19.99",
+          "was": "$34.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Rechargeable Hand Warmers — 2 Pack",
+          "url": "https://www.shopfiresale.com/product/rechargeable-hand-warmers-2-pack/",
+          "price": "$24.99",
+          "was": "$49.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Precision Electric Screwdriver Kit — 52-in-1",
+          "url": "https://www.shopfiresale.com/product/precision-electric-screwdriver-kit-52-in-1/",
+          "price": "$39.99",
+          "was": "$69.99",
+          "group": "Gadgets & Tech"
+        },
+        {
+          "name": "Galaxy Star Projector Night Light",
+          "url": "https://www.shopfiresale.com/product/galaxy-star-projector-night-light/",
+          "image": "https://www.shopfiresale.com/wp-content/uploads/2026/11/galaxy-1024x1024.jpg",
+          "price": "$39.99",
+          "was": "$59.99",
+          "group": "Home & Living"
+        },
+        {
+          "name": "Electric Spin Scrubber — Cordless Power Brush",
+          "url": "https://www.shopfiresale.com/product/electric-spin-scrubber-cordless-power-brush/",
+          "price": "$34.99",
+          "was": "$69.99",
+          "group": "Home & Living"
+        },
+        {
+          "name": "Mini Cool Mist Humidifier — USB",
+          "url": "https://www.shopfiresale.com/product/mini-cool-mist-humidifier-usb/",
+          "price": "$22.99",
+          "was": "$39.99",
+          "group": "Home & Living"
+        },
+        {
+          "name": "Electric Gravity Salt & Pepper Grinder Set",
+          "url": "https://www.shopfiresale.com/product/electric-gravity-salt-pepper-grinder-set/",
+          "price": "$29.99",
+          "was": "$59.99",
+          "group": "Home & Living"
+        },
+        {
+          "name": "Motion Sensor LED Cabinet Lights — Rechargeable",
+          "url": "https://www.shopfiresale.com/product/motion-sensor-led-cabinet-lights-rechargeable/",
+          "price": "$29.99",
+          "was": "$54.99",
+          "group": "Home & Living"
+        },
+        {
+          "name": "LED Light Therapy Face Mask — 7 Modes",
+          "url": "https://www.shopfiresale.com/product/led-light-therapy-face-mask-7-modes/",
+          "image": "https://www.shopfiresale.com/wp-content/uploads/2026/11/ledmask.jpg",
+          "price": "$59.99",
+          "was": "$129.99",
+          "group": "Beauty & Care"
+        },
+        {
+          "name": "Cordless Scalp Massager for Hair Growth",
+          "url": "https://www.shopfiresale.com/product/cordless-scalp-massager-for-hair-growth/",
+          "price": "$34.99",
+          "was": "$49.99",
+          "group": "Beauty & Care"
+        },
+        {
+          "name": "Heatless Silk Curling Set — Overnight Curls",
+          "url": "https://www.shopfiresale.com/product/heatless-silk-curling-set-overnight-curls/",
+          "price": "$19.99",
+          "was": "$39.00",
+          "group": "Beauty & Care"
+        },
+        {
+          "name": "Automatic Cat Water Fountain — 2L Stainless",
+          "url": "https://www.shopfiresale.com/product/automatic-cat-water-fountain-2l-stainless/",
+          "image": "https://www.shopfiresale.com/wp-content/uploads/2026/11/fountain-1024x1024.jpg",
+          "price": "$34.99",
+          "was": "$54.99",
+          "group": "Pets"
+        },
+        {
+          "name": "Interactive Dog Ball — Bouncing Treat Toy",
+          "url": "https://www.shopfiresale.com/product/interactive-dog-ball-bouncing-treat-toy/",
+          "price": "$19.99",
+          "was": "$34.99",
+          "group": "Pets"
+        },
+        {
+          "name": "Adjustable Posture Corrector Brace",
+          "url": "https://www.shopfiresale.com/product/adjustable-posture-corrector-brace/",
+          "image": "https://www.shopfiresale.com/wp-content/uploads/2026/11/posture.jpg",
+          "price": "$24.99",
+          "was": "$39.99",
+          "group": "Health & Wellness"
+        }
+      ],
+      "related": [
+        "firesale-auction"
+      ],
+      "merch": true,
+      "missing": "Photos for 14 of the 19 products. The category pages don't show product photos, so only the 5 pictured on the home page have one."
+    },
+    {
+      "id": "firesale-auction",
+      "name": "FireSale Auction",
+      "site": "https://firesale-auction.com/",
+      "shop": "https://www.firesale-auction.com/",
+      "shop_label": "See the auctions on firesale-auction.com",
+      "tag": null,
+      "chips": [
+        [
+          "Lots shown",
+          "5"
+        ],
+        [
+          "Status",
+          "All auctions ended"
+        ]
+      ],
+      "hero": null,
+      "colors": {
+        "main": "#C7361B",
+        "soft": "#FFF4EC",
+        "deep": "#3A0F06",
+        "sun": "#FFC24B"
+      },
+      "icon": "gavel",
+      "door_sub": "AUCTION",
+      "shelf_title": "On the block",
+      "shelf_note": "Every lot on the site right now says the auction ended without bids. New lots show up on firesale-auction.com.",
+      "products": [
+        {
+          "name": "Mini Cool Mist Humidifier USB",
+          "url": "https://www.firesale-auction.com/product/mini-cool-mist-humidifier-usb/",
+          "badge": "Auction ended"
+        },
+        {
+          "name": "Motion Sensor LED Cabinet Lights",
+          "url": "https://www.firesale-auction.com/product/motion-sensor-led-cabinet-lights/",
+          "badge": "Auction ended"
+        },
+        {
+          "name": "Portable USB Blender",
+          "url": "https://www.firesale-auction.com/product/portable-usb-blender/",
+          "badge": "Auction ended"
+        },
+        {
+          "name": "Qi Wireless Charger 10400mAh Power Bank",
+          "url": "https://www.firesale-auction.com/product/qi-wireless-charger-10400mah-power-bank/",
+          "badge": "Auction ended"
+        },
+        {
+          "name": "Rechargeable Hand Warmers 2 Pack",
+          "url": "https://www.firesale-auction.com/product/rechargeable-hand-warmers-2-pack/",
+          "badge": "Auction ended"
+        }
+      ],
+      "related": [
+        "shopfiresale"
+      ],
+      "merch": true,
+      "missing": "Photos, a tagline and any prices. Every lot shows the placeholder picture and ended without bids."
+    },
+    {
+      "id": "safecore-defense",
+      "name": "Safecore Defense",
+      "site": "https://www.safecoredefense.com/",
+      "shop": "https://www.safecoredefense.com/shop/",
+      "shop_label": "Shop all on safecoredefense.com",
+      "tag": "PROTECT YOURSELF. STAY SAFE.",
+      "chips": [
+        [
+          "Shipping",
+          "Flat $10 anywhere in the US"
+        ],
+        [
+          "Warranty",
+          "Lifetime on all products"
+        ],
+        [
+          "Pay",
+          "Cash App checkout"
+        ]
+      ],
+      "hero": null,
+      "logo": "https://www.safecoredefense.com/wp-content/uploads/2026/08/ext-custom-logo-1787651788802.webp",
+      "colors": {
+        "main": "#D62828",
+        "soft": "#F2F2F2",
+        "deep": "#111418",
+        "sun": "#F5C518"
+      },
+      "icon": "shield",
+      "door_sub": "DEFENSE",
+      "shelf_title": "Featured gear",
+      "products": [
+        {
+          "name": "ZAP Blast Knuckles Extreme – 950,000 Volt Stun Gun",
+          "url": "https://www.safecoredefense.com/product/zap-blast-knuckles-extreme-950000-volt-stun-gun/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/ZAP-EXTREME_a.jpg",
+          "price": "$69.95"
+        },
+        {
+          "name": "ZAP Covert Cane Extreme Voltage Concealed Stun Device with Flashlight",
+          "url": "https://www.safecoredefense.com/product/zap-covert-cane-extreme-voltage-concealed-stun-device-with-flashlight/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/ZAPCOVERTCANE_a.jpg",
+          "price": "$109.95",
+          "line": "Adjustable length 30.5″ to 37.5″"
+        },
+        {
+          "name": "Stun Cane with Flashlight 1 Million Volts",
+          "url": "https://www.safecoredefense.com/product/stun-cane-with-flashlight-1-million-volts/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/ZAPCANE_a.jpg",
+          "price": "$109.95",
+          "line": "Adjustable cane length of 32-36″."
+        },
+        {
+          "name": "Wildfire 1.4% MC 1/2 oz with rhinestone leatherette holster purple and quick release keychain",
+          "url": "https://www.safecoredefense.com/product/wildfire-1-4-mc-1-2-oz-with-rhinestone-leatherette-holster-purple-and-quick-release-keychain/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/WF-R-PUR_a.jpg",
+          "price": "$15.00",
+          "line": "4 ¼” x 1 ½”"
+        },
+        {
+          "name": "WildFire 1.4% MC Lipstick Pepper Spray Pink",
+          "url": "https://www.safecoredefense.com/product/wildfire-1-4-mc-lipstick-pepper-spray-pink/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/WF-LS-PINK_a.jpg",
+          "price": "$14.00",
+          "line": "4” x ⅞”"
+        },
+        {
+          "name": "WildFire 1.4% MC Lipstick Pepper Spray Black",
+          "url": "https://www.safecoredefense.com/product/wildfire-1-4-mc-lipstick-pepper-spray-black/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/WF-LS-BLACK_a.jpg",
+          "price": "$14.00",
+          "line": "4” x ⅞”"
+        },
+        {
+          "name": "Wildfire 1.4% MC 1/2 oz pepper spray leatherette holster and quick release keychain red",
+          "url": "https://www.safecoredefense.com/product/wildfire-1-4-mc-1-2-oz-pepper-spray-leatherette-holster-and-quick-release-keychain-red/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/WF-LH-RED_a.jpg",
+          "price": "$14.00",
+          "line": "4 ¼” x 1 ½”"
+        },
+        {
+          "name": "Wildfire 1.4% MC 1/2 oz pepper spray fashion leatherette holster and quick release keychain cheetah black/yellow",
+          "url": "https://www.safecoredefense.com/product/wildfire-1-4-mc-1-2-oz-pepper-spray-fashion-leatherette-holster-and-quick-release-keychain-cheetah-black-yellow/",
+          "image": "https://www.safecoredefense.com/wp-content/uploads/2026/10/WF-LH-CBY_a.jpg",
+          "price": "$14.00",
+          "line": "4 ¼” x 1 ½”"
+        }
+      ],
+      "aisles": [
+        [
+          "Pepper Spray",
+          "https://www.safecoredefense.com/product-category/pepper-spray-2/"
+        ],
+        [
+          "Stun Guns",
+          "https://www.safecoredefense.com/product-category/stun-guns/"
+        ],
+        [
+          "Personal Safety",
+          "https://www.safecoredefense.com/product-category/personal-safety/"
+        ],
+        [
+          "Home Protection",
+          "https://www.safecoredefense.com/product-category/home-protection/"
+        ],
+        [
+          "Knives",
+          "https://www.safecoredefense.com/product-category/knives/"
+        ],
+        [
+          "Surveillance",
+          "https://www.safecoredefense.com/product-category/surveillance/"
+        ],
+        [
+          "Taser",
+          "https://www.safecoredefense.com/product-category/taser/"
+        ],
+        [
+          "Mace Pepper Spray",
+          "https://www.safecoredefense.com/product-category/mace-pepper-spray/"
+        ]
+      ],
+      "notice": "Pepper spray, stun guns, and Tasers are restricted in some states and cities. Please check your local laws before ordering.",
+      "related": [],
+      "merch": true
+    },
+    {
+      "id": "straightlace-productions",
+      "name": "Straightlace Productions",
+      "site": "https://www.straightlaceproductions.com/",
+      "shop": "https://www.straightlaceproductions.com/shop/",
+      "shop_label": "Shop on straightlaceproductions.com",
+      "tag": "Big Events. Community Projects.",
+      "chips": [
+        [
+          "Products",
+          "79"
+        ]
+      ],
+      "hero": {
+        "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/media-generation-straightlace-hero-concert-0-3c48f0c0-fcf1-4c24-97fc-87e43bd23d10.webp",
+        "alt": "Straightlace Productions concert"
+      },
+      "colors": {
+        "main": "#7A3CE0",
+        "soft": "#F3EEFF",
+        "deep": "#170B2E",
+        "sun": "#FFCE3A"
+      },
+      "icon": "star",
+      "door_sub": "SHOP",
+      "shelf_title": "The racks",
+      "products": [
+        {
+          "name": "Backpack – Rhodes Family Design",
+          "url": "https://www.straightlaceproductions.com/product/backpack-rhodes-family-design/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-backpack-white-front-6af5b7ba9d448-300x300.jpg",
+          "price": "$49.50"
+        },
+        {
+          "name": "Black Glossy Mug – Ice Wear",
+          "url": "https://www.straightlaceproductions.com/product/black-glossy-mug-ice-wear/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/black-glossy-mug-black-11-oz-handle-on-right-6af5b62b874b2-300x300.jpg",
+          "price": "$9.50 – $12.50"
+        },
+        {
+          "name": "Coastal Washed Cap – Brotherly Love Since Time",
+          "url": "https://www.straightlaceproductions.com/product/coastal-washed-cap-brotherly-love-since-time/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/coastal-washed-cap-black-front-6af5ad86baa86-300x300.jpg",
+          "price": "$19.50"
+        },
+        {
+          "name": "Cuffed Beanie – Moorish American",
+          "url": "https://www.straightlaceproductions.com/product/cuffed-beanie-moorish-american/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/cuffed-beanie-black-front-6af5b442c2539-300x300.jpg",
+          "price": "$19.50"
+        },
+        {
+          "name": "Enamel Mug – Coffee Lovers",
+          "url": "https://www.straightlaceproductions.com/product/enamel-mug-coffee-lovers/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/enamel-mug-white-12-oz-front-6af5b5dc8c450-300x300.jpg",
+          "price": "$16.50"
+        },
+        {
+          "name": "Happy 4th of July – Ball cap",
+          "url": "https://www.straightlaceproductions.com/product/happy-4th-of-july-ball-cap/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/classic-dad-hat-white-front-6ae7059d46eb6-300x300.jpg",
+          "price": "$19.50"
+        },
+        {
+          "name": "iPhone Case",
+          "url": "https://www.straightlaceproductions.com/product/iphone-case/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/clear-case-for-iphone-iphone-7-8-case-on-phone-6ae7079e06705-300x300.jpg",
+          "price": "$15.50"
+        },
+        {
+          "name": "iPhone Case Skull with candle",
+          "url": "https://www.straightlaceproductions.com/product/iphone-case-skull-with-candle/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/clear-case-for-iphone-iphone-7-8-case-on-phone-6ae707db3dbe6-300x300.jpg",
+          "price": "$15.50"
+        },
+        {
+          "name": "Management",
+          "url": "https://www.straightlaceproductions.com/product/management/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/snapback-white-front-6ae706d5daaf7-300x300.jpg",
+          "price": "$23.00"
+        },
+        {
+          "name": "Men’s Garment-Dyed Heavyweight T-Shirt – Purple Poker Skull",
+          "url": "https://www.straightlaceproductions.com/product/mens-garment-dyed-heavyweight-t-shirt-purple-poker-skull/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-garment-dyed-heavyweight-t-shirt-black-front-6af5b0a7c35db-300x300.jpg",
+          "price": "$20.50 – $23.00"
+        },
+        {
+          "name": "Men’s heavyweight tee",
+          "url": "https://www.straightlaceproductions.com/product/mens-heavyweight-tee/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-classic-tee-maroon-front-6ae7069d85578-300x300.jpg",
+          "price": "$12.50 – $15.00"
+        },
+        {
+          "name": "Men’s Joggers – Moorish Americans",
+          "url": "https://www.straightlaceproductions.com/product/mens-joggers-moorish-americans/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-recycled-mens-joggers-white-front-6af5b71fa113d-300x300.jpg",
+          "price": "$51.50 – $57.00"
+        },
+        {
+          "name": "Men’s Premium Tank Top – LadyX",
+          "url": "https://www.straightlaceproductions.com/product/mens-premium-tank-top-ladyx/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mens-premium-tank-top-black-front-6af5b31769dbf-300x300.jpg",
+          "price": "$22.00 – $27.00"
+        },
+        {
+          "name": "Men’s Premium Tank Top – Let’s go Brandon",
+          "url": "https://www.straightlaceproductions.com/product/mens-premium-tank-top-lets-go-brandon/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mens-premium-tank-top-black-front-6af5b267ba29e-300x300.jpg",
+          "price": "$22.00 – $27.00"
+        },
+        {
+          "name": "Men’s swim trunks",
+          "url": "https://www.straightlaceproductions.com/product/mens-swim-trunks/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-recycled-swim-trunks-white-front-6ae70553c15d0-300x300.jpg",
+          "price": "$51.50 – $64.50"
+        },
+        {
+          "name": "Men’s Swim Trunks – Fire up",
+          "url": "https://www.straightlaceproductions.com/product/mens-swim-trunks-fire-up/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-recycled-swim-trunks-white-front-6af5b803ac26c-300x300.jpg",
+          "price": "$51.50"
+        },
+        {
+          "name": "Men’s t-shirt -you never fail",
+          "url": "https://www.straightlaceproductions.com/product/mens-t-shirt-you-never-fail/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-mens-crew-neck-t-shirt-white-front-6ae70297b6231-300x300.jpg",
+          "price": "$30.00 – $32.50"
+        },
+        {
+          "name": "Men’s premium tank top (fishibng adventure)",
+          "url": "https://www.straightlaceproductions.com/product/mens-premium-tank-top-fishibng-adventure/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mens-premium-tank-top-black-front-6ae705252e05a-300x300.jpg",
+          "price": "$22.00 – $24.50"
+        },
+        {
+          "name": "Men’s premium tank top (grand fathers are hero’s)",
+          "url": "https://www.straightlaceproductions.com/product/mens-premium-tank-top-grand-fathers-are-heros/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mens-premium-tank-top-black-front-6ae7049abfad7-300x300.jpg",
+          "price": "$22.00 – $24.50"
+        },
+        {
+          "name": "Men’s premium tank top (skater Wear)",
+          "url": "https://www.straightlaceproductions.com/product/mens-premium-tank-top-skater-wear/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mens-premium-tank-top-black-front-6ae702c40618e-300x300.jpg",
+          "price": "$22.00 – $24.50"
+        },
+        {
+          "name": "Minimalist Backpack",
+          "url": "https://www.straightlaceproductions.com/product/minimalist-backpack/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-minimalist-backpack-white-front-6ae705d7b38a0-300x300.jpg",
+          "price": "$49.50"
+        },
+        {
+          "name": "Money Flag – Wave of Friendship",
+          "url": "https://www.straightlaceproductions.com/product/money-flag-wave-of-friendship/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-flag-white-front-6ae7272c69995-300x300.jpg",
+          "price": "$30.50"
+        },
+        {
+          "name": "Mouse Pad – Ed",
+          "url": "https://www.straightlaceproductions.com/product/mouse-pad-ed/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mouse-pad-white-front-6af5b69df023d-300x300.jpg",
+          "price": "$12.50"
+        },
+        {
+          "name": "Mouse Pad – For James",
+          "url": "https://www.straightlaceproductions.com/product/mouse-pad-for-james/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mouse-pad-white-front-6af5b66bb9e41-300x300.jpg",
+          "price": "$12.50"
+        },
+        {
+          "name": "Mouse Pad – GREEN MONSTER",
+          "url": "https://www.straightlaceproductions.com/product/mouse-pad-green-monster/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mouse-pad-white-front-6af5b6da9bfef-300x300.jpg",
+          "price": "$12.50"
+        },
+        {
+          "name": "Mouse pad (i’m a gamer)",
+          "url": "https://www.straightlaceproductions.com/product/mouse-pad-im-a-gamer/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mouse-pad-white-front-6ae7234f12c3e-300x300.jpg",
+          "price": "$12.50"
+        },
+        {
+          "name": "Mouse pad made of money images.",
+          "url": "https://www.straightlaceproductions.com/product/mouse-pad-made-of-money-images/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mouse-pad-white-front-6ae726be2c27d-300x300.jpg",
+          "price": "$12.50"
+        },
+        {
+          "name": "Mug with Color Inside",
+          "url": "https://www.straightlaceproductions.com/product/mug-with-color-inside/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/white-ceramic-mug-with-color-inside-orange-11-oz-front-6ae70437a037d-300x300.jpg",
+          "price": "$11.00"
+        },
+        {
+          "name": "Organic Bucket Hat – LadyX",
+          "url": "https://www.straightlaceproductions.com/product/organic-bucket-hat-ladyx/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/organic-bucket-hat-dill-front-6af5b3d545d6b-300x300.jpg",
+          "price": "$23.00"
+        },
+        {
+          "name": "Samsung Case",
+          "url": "https://www.straightlaceproductions.com/product/samsung-case/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/clear-case-for-samsung-samsung-galaxy-s20-case-on-phone-6ae706136395f-300x300.jpg",
+          "price": "$15.50"
+        },
+        {
+          "name": "Samsung Case – MetaTron",
+          "url": "https://www.straightlaceproductions.com/product/samsung-case-metatron/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/clear-case-for-samsung-samsung-galaxy-s20-case-on-phone-6af5b4e7e0a52-300x300.jpg",
+          "price": "$15.50"
+        },
+        {
+          "name": "Shonti",
+          "url": "https://www.straightlaceproductions.com/product/shonti/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae724d054330-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Short Sleeve T-shirt – Fire Head",
+          "url": "https://www.straightlaceproductions.com/product/short-sleeve-t-shirt-fire-head/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/mens-fitted-t-shirt-white-front-6af5b0539789c-300x300.jpg",
+          "price": "$22.00 – $27.50"
+        },
+        {
+          "name": "Short-Sleeve Unisex T-Shirt – octavius",
+          "url": "https://www.straightlaceproductions.com/product/short-sleeve-unisex-t-shirt-octavius/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-basic-softstyle-t-shirt-black-front-6ae72b44407b1-300x300.jpg",
+          "price": "$13.00 – $18.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae7046bc8d74-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – girls night out",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-girls-night-out/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae72983a3f74-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Hart Road Pizza",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-hart-road-pizza/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae725c11d1a2-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Hui$ache",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-huiache/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6af5b5a43e9fa-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – i am a mermaid",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-i-am-a-mermaid/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae723f8a4214-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Kitty Bottle",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-kitty-bottle/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae728b8d4c71-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Lady X Bottle",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-lady-x-bottle/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae72b0d45f59-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Moorish American –",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-moorish-american/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae727c7309a0-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Moorish American Consulate",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-moorish-american-consulate/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae728531fcf2-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Moorish American,",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-moorish-american-2/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae72a1a6e6be-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Morrish American",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-morrish-american/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae729f38ac3f-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Promo",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-promo/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6af5b53e9a103-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle – Vigilante",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-vigilante/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae729506d201-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle fam",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-fam/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae72ade6a4e6-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle Rare Find)",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-rare-find/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae70667d52ae-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle Skull Speed Demon",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-skull-speed-demon/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae728fa96b4b-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Stainless Steel Water Bottle( Purple People Eater)",
+          "url": "https://www.straightlaceproductions.com/product/stainless-steel-water-bottle-purple-people-eater/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/stainless-steel-water-bottle-white-17-oz-front-6ae70378d057f-300x300.jpg",
+          "price": "$32.00"
+        },
+        {
+          "name": "Sublimation Cut & Sew Tank Top – The Gang",
+          "url": "https://www.straightlaceproductions.com/product/sublimation-cut-sew-tank-top-the-gang/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-womens-tank-top-white-back-6ae729b00da21-300x300.jpg",
+          "price": "$27.00"
+        },
+        {
+          "name": "Sweet Land of Liberty – Ball Cap",
+          "url": "https://www.straightlaceproductions.com/product/sweet-land-of-liberty-ball-cap/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/classic-dad-hat-white-front-6ae702710f028-300x300.jpg",
+          "price": "$19.50"
+        },
+        {
+          "name": "Tough iPhone Case – LadyX",
+          "url": "https://www.straightlaceproductions.com/product/tough-iphone-case-ladyx/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/tough-case-for-iphone-glossy-iphone-11-front-6af5b36cf0a97-300x300.jpg",
+          "price": "$24.00"
+        },
+        {
+          "name": "Tough iPhone Case – Metatron",
+          "url": "https://www.straightlaceproductions.com/product/tough-iphone-case-metatron/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/tough-case-for-iphone-glossy-iphone-11-front-6af5b49d004ef-300x300.jpg",
+          "price": "$24.00"
+        },
+        {
+          "name": "Tough iPhone Case – Skate Gear",
+          "url": "https://www.straightlaceproductions.com/product/tough-iphone-case-skate-gear/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/tough-case-for-iphone-glossy-iphone-11-front-6af5b2259184f-300x300.jpg",
+          "price": "$24.00"
+        },
+        {
+          "name": "Trucker Cap – Straightlace Productions Hat",
+          "url": "https://www.straightlaceproductions.com/product/trucker-cap-straightlace-productions-hat/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/retro-trucker-hat-black-front-6af5b415b2309-300x300.jpg",
+          "price": "$19.50"
+        },
+        {
+          "name": "Unisex Fleece Zip Up Hoodie – Straightlace",
+          "url": "https://www.straightlaceproductions.com/product/unisex-fleece-zip-up-hoodie-straightlace/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-fleece-zip-up-hoodie-black-back-6af5b0f819ddf-300x300.jpg",
+          "price": "$44.50 – $47.50"
+        },
+        {
+          "name": "Unisex Heavyweight Garment Dye Tee – It’s ok to say",
+          "url": "https://www.straightlaceproductions.com/product/unisex-heavyweight-garment-dye-tee-its-ok-to-say/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-heavyweight-garment-dye-tee-white-front-6af5abe70c586-300x300.jpg",
+          "price": "$22.00 – $24.50"
+        },
+        {
+          "name": "Unisex Hoodie – Tough Love",
+          "url": "https://www.straightlaceproductions.com/product/unisex-hoodie-tough-love/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-premium-pullover-hoodie-black-front-6ae72636500b8-300x300.jpg",
+          "price": "$39.00 – $44.50"
+        },
+        {
+          "name": "Unisex Hoodie Dragon",
+          "url": "https://www.straightlaceproductions.com/product/unisex-hoodie-dragon/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-heavy-blend-hoodie-black-front-6ae7034e18ebb-300x300.jpg",
+          "price": "$29.50"
+        },
+        {
+          "name": "Unisex Long Sleeve Tee – Don’t Wake The Bear",
+          "url": "https://www.straightlaceproductions.com/product/unisex-long-sleeve-tee-dont-wake-the-bear/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-long-sleeve-tee-black-heather-front-6af5affb4dcf5-300x300.jpg",
+          "price": "$23.00 – $25.50"
+        },
+        {
+          "name": "Unisex Midweight Hoodie – Deontae and Homies",
+          "url": "https://www.straightlaceproductions.com/product/unisex-midweight-hoodie-deontae-and-homies/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-midweight-hoodie-white-back-6af5b14b1a234-300x300.jpg",
+          "price": "$42.00 – $44.50"
+        },
+        {
+          "name": "Unisex Midweight Hoodie – Skate Gear",
+          "url": "https://www.straightlaceproductions.com/product/unisex-midweight-hoodie-skate-gear/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-midweight-hoodie-black-front-6af5b1a452b09-300x300.jpg",
+          "price": "$42.00 – $44.50"
+        },
+        {
+          "name": "Unisex Premium Sweatshirt – American Custome Motorcycle",
+          "url": "https://www.straightlaceproductions.com/product/unisex-premium-sweatshirt-american-custome-motorcycle/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-premium-sweatshirt-black-front-6af5b860f20cc-300x300.jpg",
+          "price": "$32.00 – $37.50"
+        },
+        {
+          "name": "Unisex Premium Sweatshirt – Rhodes Family Design",
+          "url": "https://www.straightlaceproductions.com/product/unisex-premium-sweatshirt-rhodes-family-design/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-premium-sweatshirt-black-front-6af5b8da21c44-300x300.jpg",
+          "price": "$34.50"
+        },
+        {
+          "name": "Unisex Short Sleeve V-Neck T-Shirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-short-sleeve-v-neck-t-shirt/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-v-neck-tee-white-front-6ae7070b59f06-300x300.jpg",
+          "price": "$23.00"
+        },
+        {
+          "name": "Unisex Short Sleeve V-Neck T-Shirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-short-sleeve-v-neck-t-shirt-2/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-v-neck-tee-black-front-6ae7253bc3744-300x300.jpg",
+          "price": "$23.00"
+        },
+        {
+          "name": "Unisex Sweatshirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-sweatshirt/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-recycled-unisex-sweatshirt-white-front-6ae704d03d0a2-300x300.jpg",
+          "price": "$46.00 – $51.50"
+        },
+        {
+          "name": "Unisex t-shirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-t-shirt-4/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-staple-t-shirt-black-heather-front-6ae7075c1ea6f-300x300.jpg",
+          "price": "$15.50 – $18.50"
+        },
+        {
+          "name": "Unisex t-shirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-t-shirt-3/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-staple-t-shirt-black-heather-front-6ae703e64532d-300x300.jpg",
+          "price": "$15.50 – $18.50"
+        },
+        {
+          "name": "Unisex t-shirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-t-shirt-2/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-staple-t-shirt-white-front-6ae703ac9439b-300x300.jpg",
+          "price": "$15.50 – $18.50"
+        },
+        {
+          "name": "Unisex t-shirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-t-shirt/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-staple-t-shirt-white-front-6ae70301ae219-300x300.jpg",
+          "price": "$15.50 – $18.50"
+        },
+        {
+          "name": "Unisex t-shirt",
+          "url": "https://www.straightlaceproductions.com/product/unisex-t-shirt-5/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-staple-t-shirt-black-heather-front-6ae72ab169ac4-300x300.jpg",
+          "price": "$15.50"
+        },
+        {
+          "name": "Unisex t-shirt – I love fast Cars",
+          "url": "https://www.straightlaceproductions.com/product/unisex-t-shirt-i-love-fast-cars/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/unisex-staple-t-shirt-black-heather-front-6ae7086a15f7a-300x300.jpg",
+          "price": "$15.50 – $26.00"
+        },
+        {
+          "name": "White Glossy Mug – Moorish American",
+          "url": "https://www.straightlaceproductions.com/product/white-glossy-mug-moorish-american/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/white-glossy-mug-white-11-oz-woman-6af5ae1d27374-300x300.jpg",
+          "price": "$9.50 – $14.50"
+        },
+        {
+          "name": "Women’s Cotton Tank Top – Moorish American",
+          "url": "https://www.straightlaceproductions.com/product/womens-cotton-tank-top-moorish-american/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-womens-cotton-tank-top-white-back-6af5add3cb3cd-300x300.jpg",
+          "price": "$22.00"
+        },
+        {
+          "name": "Women’s Joggers – sorry im late I didn’t want to come",
+          "url": "https://www.straightlaceproductions.com/product/womens-joggers-sorry-im-late-i-didnt-want-to-come/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-recycled-womens-joggers-white-front-6ae729277997d-300x300.jpg",
+          "price": "$51.50 – $57.00"
+        },
+        {
+          "name": "Women’s Joggers – Tattoo Sweat Paints",
+          "url": "https://www.straightlaceproductions.com/product/womens-joggers-tattoo-sweat-paints/",
+          "image": "https://www.straightlaceproductions.com/wp-content/uploads/2026/11/all-over-print-recycled-womens-joggers-white-front-6af5b75fbb414-300x300.jpg",
+          "price": "$51.50 – $57.00"
+        }
+      ],
+      "related": [
+        "straightlace-beats",
+        "rhodes-herbs"
+      ],
+      "merch": false,
+      "missing": "Bigger product photos. The shop lists small thumbnails only."
+    },
+    {
+      "id": "beaverton-garden-starts",
+      "name": "Beaverton Garden Starts",
+      "site": "https://beavertongardenstarts.com/",
+      "shop": "https://beavertongardenstarts.com/",
+      "shop_label": "Shop on beavertongardenstarts.com",
+      "tag": "Fresh starts for gardens, herbs, education, and local growing.",
+      "chips": [
+        [
+          "Starts",
+          "$5 to $6 a pack"
+        ]
+      ],
+      "hero": {
+        "image": "https://beavertongardenstarts.com/garden-mix.png",
+        "alt": "Mixed garden starts"
+      },
+      "colors": {
+        "main": "#3E8E41",
+        "soft": "#F1F8EC",
+        "deep": "#1B3A1C",
+        "sun": "#F2C14E"
+      },
+      "icon": "sprout",
+      "door_sub": "STARTS",
+      "shelf_title": "On the tables",
+      "grouped": true,
+      "products": [
+        {
+          "name": "Kale Starts",
+          "url": "https://beavertongardenstarts.com/kale.html",
+          "image": "https://beavertongardenstarts.com/kale.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Walla Walla Onion Starts",
+          "url": "https://beavertongardenstarts.com/onions.html",
+          "image": "https://beavertongardenstarts.com/onions.png",
+          "price": "$6 bundle",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Cabbage Starts",
+          "url": "https://beavertongardenstarts.com/cabbage.html",
+          "image": "https://beavertongardenstarts.com/cabbage.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Zucchini Starts",
+          "url": "https://beavertongardenstarts.com/zucchini.html",
+          "image": "https://beavertongardenstarts.com/zucchini.png",
+          "price": "$6 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Bok Choy Starts",
+          "url": "https://beavertongardenstarts.com/bokchoy.html",
+          "image": "https://beavertongardenstarts.com/bokchoy.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Green Bean Starts",
+          "url": "https://beavertongardenstarts.com/greenbeans.html",
+          "image": "https://beavertongardenstarts.com/greenbean.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Spinach Starts",
+          "url": "https://beavertongardenstarts.com/spinach.html",
+          "image": "https://beavertongardenstarts.com/spinach.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Collard Greens",
+          "url": "https://beavertongardenstarts.com/collards.html",
+          "image": "https://beavertongardenstarts.com/collards.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Chives",
+          "url": "https://beavertongardenstarts.com/chives.html",
+          "image": "https://beavertongardenstarts.com/chives.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Lettuce Starts",
+          "url": "https://beavertongardenstarts.com/lettuce.html",
+          "image": "https://beavertongardenstarts.com/lettuce.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Cucumber Starts",
+          "url": "https://beavertongardenstarts.com/cucumbers.html",
+          "image": "https://beavertongardenstarts.com/cucumbers.png",
+          "price": "$6 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Arugula Starts",
+          "url": "https://beavertongardenstarts.com/arugula.html",
+          "image": "https://beavertongardenstarts.com/arugula.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Beet Starts",
+          "url": "https://beavertongardenstarts.com/beets.html",
+          "image": "https://beavertongardenstarts.com/beets.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Cauliflower Starts",
+          "url": "https://beavertongardenstarts.com/cauliflower.html",
+          "image": "https://beavertongardenstarts.com/cauliflower.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Cantaloupe Starts",
+          "url": "https://beavertongardenstarts.com/cantaloupe.html",
+          "image": "https://beavertongardenstarts.com/cantaloupe.png",
+          "price": "$6 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Basil Starts",
+          "url": "https://beavertongardenstarts.com/basil.html",
+          "image": "https://beavertongardenstarts.com/basil.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Brussels Sprouts",
+          "url": "https://beavertongardenstarts.com/brussels.html",
+          "image": "https://beavertongardenstarts.com/brussels.png",
+          "price": "$5 pack",
+          "group": "Garden starts"
+        },
+        {
+          "name": "Dandelion",
+          "url": "https://beavertongardenstarts.com/herbs/dandelion.html",
+          "image": "https://beavertongardenstarts.com/dandelion.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Burdock",
+          "url": "https://beavertongardenstarts.com/herbs/burdock.html",
+          "image": "https://beavertongardenstarts.com/burdock.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Milk Thistle",
+          "url": "https://beavertongardenstarts.com/herbs/milk-thistle.html",
+          "image": "https://beavertongardenstarts.com/milkthistle.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Plantain",
+          "url": "https://beavertongardenstarts.com/herbs/plantain.html",
+          "image": "https://beavertongardenstarts.com/plantain.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Purslane",
+          "url": "https://beavertongardenstarts.com/herbs/purslane.html",
+          "image": "https://beavertongardenstarts.com/purslane.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Mullein",
+          "url": "https://beavertongardenstarts.com/herbs/mullein.html",
+          "image": "https://beavertongardenstarts.com/mullein.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Yellow Dock",
+          "url": "https://beavertongardenstarts.com/herbs/yellow-dock.html",
+          "image": "https://beavertongardenstarts.com/yellowdock.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Oregano",
+          "url": "https://beavertongardenstarts.com/herbs/oregano.html",
+          "image": "https://beavertongardenstarts.com/oregano.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Wormwood",
+          "url": "https://beavertongardenstarts.com/herbs/wormwood.html",
+          "image": "https://beavertongardenstarts.com/wormwood.png",
+          "price": "$5 pack",
+          "group": "Herb starts"
+        },
+        {
+          "name": "Herbal Planter Box",
+          "url": "https://beavertongardenstarts.com/",
+          "price": "$300",
+          "line": "Order by phone or text (number on their site)",
+          "group": "Planter boxes"
+        }
+      ],
+      "related": [
+        "rhodes-herbs"
+      ],
+      "merch": true,
+      "missing": "A photo for the Herbal Planter Box (none on the site)."
+    }
+  ]
+}

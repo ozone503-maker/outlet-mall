@@ -79,6 +79,15 @@
       "districts": ["town"],
       "color": "#5B3F8C",
       "bench_every": 4
+    },
+    {
+      "id": "partner-row",
+      "name": "Partner Row",
+      "kind": "corridor",
+      "heading": 90,
+      "districts": ["partners"],
+      "color": "#3E8E41",
+      "bench_every": 4
     }
   ],
   "stores": {
