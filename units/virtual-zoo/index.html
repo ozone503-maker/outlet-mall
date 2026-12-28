@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Virtual Zoo — Fruity Puppy Outlet Mall</title>
+<meta name="description" content="Quiet windows into ethical zoos and sanctuaries worldwide. Beautiful art, short notes, and live links. No animals travel here.">
+<link rel="stylesheet" href="/mall.css">
+<style>
+:root{--pad:clamp(18px,4vw,64px)}
+body{background:#0B0A08;color:#EFEAE0;font-family:system-ui,-apple-system,sans-serif}
+.zoo-hero{text-align:center;padding:clamp(56px,12vh,120px) var(--pad) 48px;max-width:800px;margin:0 auto}
+.zoo-hero p:first-child{margin:0;font-size:.6rem;letter-spacing:.32em;text-transform:uppercase;color:#8C826C}
+.zoo-hero h1{margin:.4em 0 0;font-weight:600;letter-spacing:-.025em;font-size:clamp(2.4rem,7vmin,4.2rem);line-height:1}
+.zoo-hero p{margin:1em 0 0;color:#9A9184;font-size:1.05rem;line-height:1.5}
+.exhibits{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:clamp(24px,4vw,40px);padding:0 var(--pad) 120px;max-width:1400px;margin:0 auto}
+.exhibit{background:#0F0D0A;border:1px solid #241F18;border-radius:4px;overflow:hidden;transition:background 180ms cubic-bezier(.22,1,.36,1)}
+.exhibit:hover{background:#16130E}
+.exhibit__art{aspect-ratio:16/10;background:#161310;overflow:hidden}
+.exhibit__art img{width:100%;height:100%;object-fit:cover;display:block}
+.exhibit__body{padding:20px 22px 24px}
+.exhibit__body h2{margin:0 0 .35em;font-size:1.35rem;font-weight:600;line-height:1.15}
+.exhibit__body p{margin:0 0 1em;color:#9A9184;font-size:.95rem;line-height:1.5}
+.exhibit__links{display:flex;flex-wrap:wrap;gap:10px;margin-top:.5em}
+.exhibit__links a{display:inline-flex;align-items:center;gap:.4em;padding:.55em 1em;border:1px solid #2A251D;border-radius:2px;background:#0B0A08;color:#EFEAE0;text-decoration:none;font-size:.85rem;transition:background 180ms cubic-bezier(.22,1,.36,1),border-color 180ms}
+.exhibit__links a:hover{background:#16130E;border-color:#4A4233}
+.exhibit__links a.primary{background:#1F1A14;border-color:#3A3228}
+.note{text-align:center;padding:0 var(--pad) 40px;color:#8C826C;font-size:.85rem;max-width:760px;margin:0 auto;line-height:1.5}
+.unit-nav{position:fixed;bottom:0;left:0;right:0;background:#0B0A08;border-top:1px solid #241F18;padding:12px clamp(16px,4vw,48px);display:flex;align-items:center;justify-content:space-between;z-index:999}
+.unit-nav a{text-decoration:none;color:#EFEAE0}
+.unit-nav__back{color:#8C826C}
+.unit-nav__back:hover{color:#EFEAE0}
+@media (max-width:680px){
+  .exhibits{grid-template-columns:1fr;padding-bottom:100px}
+  .unit-nav{flex-direction:column;gap:6px;padding:10px 12px;font-size:.85rem}
+}
+</style>
+</head>
+<body>
+  <div class="zoo-hero">
+    <p>Windows, not cages</p>
+    <h1>Virtual Zoo</h1>
+    <p>Quiet views into habitats that stay where they are. Live streams from ethical zoos and sanctuaries around the world. The only thing that travels is the light.</p>
+  </div>
+
+  <div class="exhibits">
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/tembe-elephants.svg" alt="Elephants at a watering hole in Tembe Elephant Park" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>Tembe Elephants</h2>
+        <p>Tembe Elephant Park, South Africa. Home to some of the largest elephants on Earth. A 24-hour watering-hole cam from the Explore.org / Africam network.</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://www.youtube.com/watch?v=0P_LBKqVbfs" target="_blank" rel="noopener">Watch live →</a>
+          <a href="https://explore.org/livecams/african-wildlife/tembe-elephant-park" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/melbourne-penguins.svg" alt="Little penguins swimming at Melbourne Zoo" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>Melbourne Penguins</h2>
+        <p>Zoos Victoria, Melbourne Zoo. Little penguins going about their day in the outdoor pool. A conservation organisation that runs live streams for the public.</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://www.youtube.com/watch?v=3CAU9Ex_GKk" target="_blank" rel="noopener">Watch live →</a>
+          <a href="https://www.zoo.org.au/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/melbourne-snow-leopard.svg" alt="Snow leopard resting on rocks" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>Snow Leopards</h2>
+        <p>Melbourne Zoo outdoor cam. A rare high-altitude cat in a carefully designed habitat. Zoos Victoria focuses on conservation breeding and education.</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://www.youtube.com/watch?v=4wb6o3QvrxY" target="_blank" rel="noopener">Watch live →</a>
+          <a href="https://www.zoo.org.au/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/grace-gorillas.svg" alt="Grauer's gorillas in forest habitat at GRACE" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>GRACE Gorillas</h2>
+        <p>Gorilla Rehabilitation and Conservation Education Center, Democratic Republic of Congo. Rescued Grauer’s gorillas in a forest corridor. Explore.org partnership.</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://www.youtube.com/watch?v=YaDkA5CkFXk" target="_blank" rel="noopener">Watch live →</a>
+          <a href="https://explore.org/livecams/gorilla-forest-corridor" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/cheyenne-giraffes.svg" alt="Reticulated giraffes in an open yard" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>Cheyenne Giraffes</h2>
+        <p>Cheyenne Mountain Zoo, Colorado. One of the larger reticulated giraffe herds in North America. AZA-accredited. Outdoor cam during daylight hours.</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://www.youtube.com/watch?v=UXxV6-m0-fA" target="_blank" rel="noopener">Watch live →</a>
+          <a href="https://www.cmzoo.org/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/lone-pine-koalas.svg" alt="Koalas in eucalyptus trees" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>Lone Pine Koalas</h2>
+        <p>Lone Pine Koala Sanctuary, Brisbane. The world’s first and largest koala sanctuary. Interactive 24/7 cams via Zoolife (free tier available).</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://zoolife.tv/lpks" target="_blank" rel="noopener">Watch on Zoolife →</a>
+          <a href="https://www.koala.net/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/edinburgh-penguins.svg" alt="Penguins in a large outdoor pool at Edinburgh Zoo" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>Edinburgh Penguins</h2>
+        <p>Royal Zoological Society of Scotland. Europe’s largest outdoor penguin pool, plus tigers and lions. Conservation charity with official webcams.</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://www.edinburghzoo.org.uk/animals/webcams" target="_blank" rel="noopener">Official cams →</a>
+          <a href="https://www.edinburghzoo.org.uk/" target="_blank" rel="noopener">Learn more</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="exhibit">
+      <div class="exhibit__art">
+        <img src="art/tembe-elephants.svg" alt="African wildlife at a waterhole" loading="lazy" decoding="async">
+      </div>
+      <div class="exhibit__body">
+        <h2>More of the world</h2>
+        <p>Explore.org runs dozens of philanthropic live nature cams across Africa, Asia (pandas), and beyond. Digital Live Zoo aggregates every free animal cam on YouTube by continent and local time.</p>
+        <div class="exhibit__links">
+          <a class="primary" href="https://explore.org/livecams" target="_blank" rel="noopener">Explore.org →</a>
+          <a href="https://digitallivezoo.com/" target="_blank" rel="noopener">Digital Live Zoo</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <p class="note">Streams come from the institutions themselves or their official partners. Many go quiet outside operating hours. Institutions include AZA-accredited zoos, Zoos Victoria, EAZA-aligned organisations, and conservation sanctuaries. No animal is moved for this mall.</p>
+
+  <nav class="unit-nav">
+    <a class="unit-nav__back" href="/">← Hallway</a>
+    <span>Virtual Zoo</span>
+  </nav>
+</body>
+</html>

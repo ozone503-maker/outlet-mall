@@ -529,5 +529,14 @@
     "description": "The shinobi reels. Ninjas, glowing blue tokens, no mercy on the payline.",
     "district": "entertainment",
     "status": "open"
+  },
+  {
+    "id": "virtual-zoo",
+    "name": "Virtual Zoo",
+    "path": "/units/virtual-zoo/",
+    "image": "/assets/doors/virtual-zoo.svg",
+    "description": "Quiet windows into ethical zoos and sanctuaries worldwide. Art, notes, and live links. No cages.",
+    "district": "entertainment",
+    "status": "open"
   }
 ]
