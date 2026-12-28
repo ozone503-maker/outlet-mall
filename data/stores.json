@@ -103,7 +103,7 @@
     "name": "Thorny Toad Toner Warehouse",
     "path": "/units/thorny-toad/",
     "image": "/assets/thorny-toad.jpg",
-    "description": "Face Juice: Hawai\u02bbi small-batch botanical facial toner. Five plants, four principles.",
+    "description": "Face Juice: Hawaiʻi small-batch botanical facial toner. Five plants, four principles.",
     "district": "main",
     "status": "open"
   },
@@ -208,7 +208,7 @@
   },
   {
     "id": "fly-hawaii-store",
-    "name": "Fly Hawai\u02bbi",
+    "name": "Fly Hawaiʻi",
     "path": "/units/fly-hawaii-store/",
     "image": "/assets/doors/fly-hawaii-store.svg",
     "description": "Pilot a delivery saucer over the real Big Island. Starring Mystery Drone Pilot.",
@@ -217,10 +217,10 @@
   },
   {
     "id": "fly-hawaii-merch",
-    "name": "Fly Hawai\u02bbi Merch",
+    "name": "Fly Hawaiʻi Merch",
     "path": "/units/fly-hawaii-merch/",
     "image": "/assets/doors/fly-hawaii-merch.svg",
-    "description": "Fly Hawai\u02bbi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "description": "Fly Hawaiʻi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "entertainment",
     "status": "open"
   },
@@ -432,8 +432,35 @@
     "status": "open"
   },
   {
+    "id": "rosemary-tarot",
+    "name": "Rosemary Tarot",
+    "path": "https://ozone503-maker.github.io/rosemary-tarot/",
+    "image": "/assets/doors/rosemary-tarot.svg",
+    "description": "Shuffle your own cards. First reading free, then 25 Kudoken. The Fruity Puppy Tarot, read by Rosemary.",
+    "district": "retail",
+    "status": "open"
+  },
+  {
+    "id": "future-ancients",
+    "name": "Future Ancients",
+    "path": "https://ozone503-maker.github.io/future-ancients/",
+    "image": "/assets/doors/future-ancients.svg",
+    "description": "Metaphysical gear and Official Witch Gear. Almost a head shop, right next door to Rosemary.",
+    "district": "retail",
+    "status": "open"
+  },
+  {
+    "id": "singularity-shops",
+    "name": "The Singularity Shops",
+    "path": "https://ozone503-maker.github.io/singularity-shops/",
+    "image": "/assets/doors/singularity-shops.svg",
+    "description": "Branded physics. A Twilight Zone cosmic bazaar, open across all timelines.",
+    "district": "retail",
+    "status": "open"
+  },
+  {
     "id": "fish-hawaii-store",
-    "name": "Fish Hawai\u02bbi Store",
+    "name": "Fish Hawaiʻi Store",
     "path": "/units/fish-hawaii-store/",
     "image": "/units/arcade/assets/logos/fish-hawaii.webp",
     "description": "Gear for the ledge at Ka Lae. Cast, set the hook, fight it in, then wear the story home.",
