@@ -51,3 +51,9 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", wire); else wire();
 })();
+
+(function () {
+  // Store host card (spokesperson + welcome video). See /host.js.
+  if (document.querySelector("script[src='/host.js']")) return;
+  var s = document.createElement("script"); s.src = "/host.js"; s.defer = true; document.head.appendChild(s);
+})();

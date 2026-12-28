@@ -1,0 +1,197 @@
+{
+ "_read_me": "Store hosts. host.js shows a host card on a store page once units/<store>/assets/spokesperson.webp is there (welcome.mp4 + welcome-poster.jpg add a Watch hello button). Meadows uses /meadows/assets/. No file, no card.",
+ "hosts": {
+  "arcade": {
+   "name": "Dirty Blakk",
+   "greeting": "Grab some Kudoken and pick a cabinet. The claw's been hungry all day."
+  },
+  "fruity-puppy-skincare": {
+   "name": "Ipo",
+   "greeting": "Aloha! Everything in here is fresh, so it lives in the fridge. Grab a jar."
+  },
+  "fish-store": {
+   "name": "Dinny",
+   "greeting": "(Holds up a sign: WELCOME. DON'T TAP THE GLASS.)"
+  },
+  "burger-shack": {
+   "name": "Jimmy",
+   "greeting": "Welcome to Burger Shack. I'm Jimmy. Order fast, I'm almost off shift."
+  },
+  "fitting-room": {
+   "name": "Jay",
+   "greeting": "Racks got no order. That's the fun part. Five of the rooms latch."
+  },
+  "restaurant": {
+   "name": "Spaghetti Nonna",
+   "greeting": "Sit, sit. You look hungry. The back table is always set."
+  },
+  "comic-shop": {
+   "name": "Dru",
+   "greeting": "Every comic on that wall is free to read. Point at one and I'll show you where."
+  },
+  "fruity-puppy-merch": {
+   "name": "Ipo",
+   "greeting": "Same colors as the jar. Now you can wear them."
+  },
+  "brobots-retail": {
+   "name": "Tank",
+   "greeting": "Imagination builds better humans. Tell me what you want built."
+  },
+  "brobots-multimedia": {
+   "name": "ShockBot",
+   "greeting": "Robots on the mic, bass on the track. Welcome to the studio."
+  },
+  "metal-dicks-robot-lounge": {
+   "name": "Dick",
+   "greeting": "No humans allowed. Fine. You can watch from the back."
+  },
+  "thorny-toad-merch": {
+   "name": "Erv",
+   "greeting": "I make the Face Juice next door. This is what you wear while it works."
+  },
+  "moon-tea": {
+   "name": "Vidu",
+   "greeting": "Moon Tea is Face Juice's evening twin. Mist it on after the night wash."
+  },
+  "moon-tea-merch": {
+   "name": "Vidu",
+   "greeting": "Moon Tea colors, painted for night owls. Pick your size."
+  },
+  "desert-squirt": {
+   "name": "Gavin",
+   "greeting": "Skin feeling parched? Desert Squirt is on its way back to the fridge."
+  },
+  "desert-squirt-merch": {
+   "name": "Gavin",
+   "greeting": "Southwest colors, built for the heat. Grab a hat."
+  },
+  "lava-guava": {
+   "name": "Fonk",
+   "greeting": "Heat happens. Bomb Balm handles the rest."
+  },
+  "lava-guava-merch": {
+   "name": "Fonk",
+   "greeting": "Bomb Balm colors. Wear them loud."
+  },
+  "fpx-boutique": {
+   "name": "Ipo",
+   "greeting": "FPX is the Original turned up. More papaya, starfruit. Not for sensitive skin."
+  },
+  "fpx-merch": {
+   "name": "Ipo",
+   "greeting": "Starfruit gold, head to toe. This is the loud stuff."
+  },
+  "monkey-jockey-store": {
+   "name": "Monkey Jockey and Penny",
+   "greeting": "ALOHA, let's race. Pick a dog, pick a rider."
+  },
+  "monkey-jockey-merch": {
+   "name": "Monkey Jockey and Penny",
+   "greeting": "Wear your dog's colors. Penny picked the jersey."
+  },
+  "fly-hawaii-store": {
+   "name": "Mystery Drone Pilot",
+   "greeting": "Packages to deliver, whole island to cover. Climb in."
+  },
+  "fly-hawaii-merch": {
+   "name": "Mystery Drone Pilot",
+   "greeting": "Flight crew gear. You don't have to fly to wear it."
+  },
+  "museum": {
+   "name": "Mantis",
+   "greeting": "I saw most of this happen. Go look anyway."
+  },
+  "fly-hawaii-hangar": {
+   "name": "Mystery Drone Pilot",
+   "greeting": "Ship's fueled, dome's up. Take her over the island."
+  },
+  "theater": {
+   "name": "ShockBot",
+   "greeting": "Lights are going down. Grab a snack and find a seat."
+  },
+  "shoe-store": {
+   "name": "Jessie",
+   "greeting": "Good shoes, brighter days. Mine are light blue, yours can be anything."
+  },
+  "fruity-puppy-front-door": {
+   "name": "Ipo",
+   "greeting": "Welcome to town. Everything starts right through this door."
+  },
+  "biorama": {
+   "name": "Rich",
+   "greeting": "Everyone here owns their own room. Come find yours."
+  },
+  "kudoken-credit-union": {
+   "name": "Dave and Skippy",
+   "greeting": "Brah, earn your Kudoken in the games, spend 'em in town."
+  },
+  "monkey-jockey": {
+   "name": "Monkey Jockey and Penny",
+   "greeting": "The race is right through here. ALOHA, let's go."
+  },
+  "ishipmyplants": {
+   "name": "Jessie",
+   "greeting": "Plants from the farms, packed by hand, shipped to you."
+  },
+  "flashtown": {
+   "name": "Jessie",
+   "greeting": "This is FlashTown. Where Fruity Puppy is made. Mind the cats."
+  },
+  "rooster-island": {
+   "name": "Ryan",
+   "greeting": "Rooster Island, right across the road from FlashTown. Try an ice cream bean."
+  },
+  "meadows": {
+   "name": "Monkey Jockey and Penny",
+   "greeting": "Out the arcade's back door, past the paddock. The track's this way."
+  },
+  "fish-hawaii-store": {
+   "name": "Dave",
+   "greeting": "Eh, you like catch ulua? Grab bait, grab one rod. Ka Lae waiting."
+  },
+  "cliff-jumpah-store": {
+   "name": "Jessie",
+   "greeting": "Fifty feet of basalt, one green river. Run, leap, flip, stick it."
+  },
+  "night-driver-store": {
+   "name": "Rich",
+   "greeting": "Deliveries first, derby after. Smooth until it isn't."
+  },
+  "jungle-runnahs-store": {
+   "name": "Jay",
+   "greeting": "Jungle roads, red dirt, full send. Nobody walks out here."
+  },
+  "ipos-big-trip-store": {
+   "name": "Ipo",
+   "greeting": "Aloha from the Big Island! I brought souvenirs. No plan, all fun."
+  },
+  "moon-tea-drip-drop-store": {
+   "name": "Vidu",
+   "greeting": "Catch the drip, ride the moon. One drop at a time."
+  },
+  "fruity-puppy-racing-store": {
+   "name": "Ipo",
+   "greeting": "Bright, fast, and somebody's getting juiced. Let's race!"
+  },
+  "kudoken-contraption-store": {
+   "name": "Buffbot Bro",
+   "greeting": "It should not work. It works. Kudoken out the other side."
+  },
+  "brobots-vs-humans-vs-aliens-store": {
+   "name": "4Waze",
+   "greeting": "Robots, humans, aliens. One ring. Pick your side, wear your side."
+  },
+  "kudoken-reels-store": {
+   "name": "Ipo",
+   "greeting": "Every spin is free. Line up the fruit and take home the glow."
+  },
+  "kudoken-shinobi-store": {
+   "name": "Ipo",
+   "greeting": "Ninjas on the reels, no mercy on the payline. Spin if you dare."
+  },
+  "virtual-zoo": {
+   "name": "Ryan",
+   "greeting": "Windows, not cages. Every animal here lives somewhere good."
+  }
+ }
+}

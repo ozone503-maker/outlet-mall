@@ -39,4 +39,4 @@ fetch('products.json').then(r=>r.json()).then(cat=>{
   <button class="${p.checkout_link?'live':''}" ${p.checkout_link?`onclick="location.href='${p.checkout_link}'"`:'disabled'}>
   ${p.checkout_link?'Buy now':'Opening soon'}</button></div>`).join('');
 }).catch(()=>{});
-</script></body></html>
+</script><script src="/host.js" defer></script></body></html>
