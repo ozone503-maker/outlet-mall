@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<rect width="800" height="520" fill="#071a10"/>
+<rect x="26" y="26" width="748" height="468" rx="26" fill="none" stroke="#5BE37A" stroke-width="7"/>
+<rect x="48" y="48" width="704" height="424" rx="18" fill="none" stroke="#5BE37A" stroke-width="2" opacity="0.55"/>
+<circle cx="400" cy="118" r="34" fill="none" stroke="#5BE37A" stroke-width="6"/>
+<circle cx="400" cy="118" r="12" fill="#5BE37A"/>
+<text x="400" y="248" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="64" fill="#5BE37A">CLIFF</text>
+<text x="400" y="322" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="64" fill="#ffffff">JUMPAH</text>
+<text x="400" y="392" text-anchor="middle" font-family="Verdana,sans-serif" font-size="25" letter-spacing="5" fill="#5BE37A">SEND IT</text>
+<text x="400" y="442" text-anchor="middle" font-family="Verdana,sans-serif" font-size="19" letter-spacing="7" fill="#ffffff" opacity="0.8">OUTLET MALL ARCADE</text>
+</svg>
