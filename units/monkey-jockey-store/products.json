@@ -1,0 +1,61 @@
+{
+  "note": "Monkey Jockey store catalog. Merch bot: Printify drafts from exact game art, fill checkout_link (Stripe). Prices follow Jessie's approved merch pattern, final word his.",
+  "products": [
+    {
+      "slot": "flagship-tee",
+      "title": "Monkey Jockey Tee",
+      "price": "$17.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "hoodie",
+      "title": "Rescue Dog Hoodie",
+      "price": "$29.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "race-tee",
+      "title": "900m Lava Trail Tee",
+      "price": "$17.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "crewneck",
+      "title": "Kennel Crewneck",
+      "price": "$25.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "tote",
+      "title": "Track Tote",
+      "price": "$12.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "beanie",
+      "title": "Rider Beanie",
+      "price": "$19.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "poster",
+      "title": "Volcano Race Poster 8x10",
+      "price": "$10.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "sticker",
+      "title": "Penny Holo Sticker",
+      "price": "$8.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "note": "Ipo's Big Trip store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "products": [
+    {
+      "slot": "flagship-tee",
+      "title": "Ipo's Big Trip Tee",
+      "price": "$17.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "hoodie",
+      "title": "Aloha Hoodie",
+      "price": "$29.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "fruit-tee",
+      "title": "Fruit Expert Tee",
+      "price": "$17.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "crewneck",
+      "title": "Pink Crewneck",
+      "price": "$25.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "tote",
+      "title": "Souvenir Tote",
+      "price": "$12.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "beanie",
+      "title": "Travel Beanie",
+      "price": "$19.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "poster",
+      "title": "Big Trip Poster 8x10",
+      "price": "$10.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "sticker",
+      "title": "Ipo Holo Sticker",
+      "price": "$8.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    }
+  ]
+}

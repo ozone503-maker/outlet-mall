@@ -103,7 +103,7 @@
     "name": "Thorny Toad Toner Warehouse",
     "path": "/units/thorny-toad/",
     "image": "/assets/thorny-toad.jpg",
-    "description": "Face Juice: Hawaiʻi small-batch botanical facial toner. Five plants, four principles.",
+    "description": "Face Juice: Hawai\u02bbi small-batch botanical facial toner. Five plants, four principles.",
     "district": "main",
     "status": "open"
   },
@@ -208,7 +208,7 @@
   },
   {
     "id": "fly-hawaii-store",
-    "name": "Fly Hawaiʻi",
+    "name": "Fly Hawai\u02bbi",
     "path": "/units/fly-hawaii-store/",
     "image": "/assets/doors/fly-hawaii-store.svg",
     "description": "Pilot a delivery saucer over the real Big Island. Starring Mystery Drone Pilot.",
@@ -217,10 +217,10 @@
   },
   {
     "id": "fly-hawaii-merch",
-    "name": "Fly Hawaiʻi Merch",
+    "name": "Fly Hawai\u02bbi Merch",
     "path": "/units/fly-hawaii-merch/",
     "image": "/assets/doors/fly-hawaii-merch.svg",
-    "description": "Fly Hawaiʻi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "description": "Fly Hawai\u02bbi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "entertainment",
     "status": "open"
   },
@@ -429,6 +429,105 @@
     "image": "/assets/doors/beaverton-garden-starts.svg",
     "description": "Fresh starts for gardens, herbs, education, and local growing. 27 items from beavertongardenstarts.com.",
     "district": "partners",
+    "status": "open"
+  },
+  {
+    "id": "fish-hawaii-store",
+    "name": "Fish Hawai\u02bbi Store",
+    "path": "/units/fish-hawaii-store/",
+    "image": "/units/arcade/assets/logos/fish-hawaii.webp",
+    "description": "Gear for the ledge at Ka Lae. Cast, set the hook, fight it in, then wear the story home.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "cliff-jumpah-store",
+    "name": "Big Ass Cliff Jumpah Store",
+    "path": "/units/cliff-jumpah-store/",
+    "image": "/units/arcade/assets/logos/big-ass-cliff-jumpah.webp",
+    "description": "50 feet of basalt into the green Wailuku River. Run, leap, flip, stick it, wear it.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "night-driver-store",
+    "name": "Night Driver Store",
+    "path": "/units/night-driver-store/",
+    "image": "/units/arcade/assets/logos/night-driver.webp",
+    "description": "Rebella Night Driver. Rain-slick streets, black Escalade, smooth until it is not.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "jungle-runnahs-store",
+    "name": "Jungle Runnahs Store",
+    "path": "/units/jungle-runnahs-store/",
+    "image": "/units/arcade/assets/logos/jungle-runnahs.webp",
+    "description": "Jungle roads, red dirt, full send. The Runnahs do not slow down for weather.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "ipos-big-trip-store",
+    "name": "Ipo's Big Trip Store",
+    "path": "/units/ipos-big-trip-store/",
+    "image": "/units/arcade/assets/logos/ipos-big-trip.webp",
+    "description": "Aloha from the Big Island. Ipo takes the big trip and brings back souvenirs.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "moon-tea-drip-drop-store",
+    "name": "Moon Tea Drip Drop Store",
+    "path": "/units/moon-tea-drip-drop-store/",
+    "image": "/units/arcade/assets/logos/moon-tea-drip-drop.webp",
+    "description": "The evening twin goes arcade. Catch the drip, ride the moon.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "fruity-puppy-racing-store",
+    "name": "Fruity Puppy Racing Store",
+    "path": "/units/fruity-puppy-racing-store/",
+    "image": "/units/arcade/assets/logos/fruity-puppy-racing.webp",
+    "description": "Kart racing, Fruity Puppy style. Bright, fast, and somebody is getting juiced.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "kudoken-contraption-store",
+    "name": "Kudoken Contraption Store",
+    "path": "/units/kudoken-contraption-store/",
+    "image": "/units/arcade/assets/logos/kudoken-contraption.webp",
+    "description": "A machine that should not work, spinning Kudoken out the other side.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "brobots-vs-humans-vs-aliens-store",
+    "name": "Brobots vs Humans vs Aliens Store",
+    "path": "/units/brobots-vs-humans-vs-aliens-store/",
+    "image": "/units/arcade/assets/logos/brobots-vs-humans-vs-aliens.webp",
+    "description": "The battle for Big Island. Robots, humans, aliens, one ring.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "kudoken-reels-store",
+    "name": "Kudoken Reels Store",
+    "path": "/units/kudoken-reels-store/",
+    "image": "/units/arcade/assets/logos/kudoken-reels.webp",
+    "description": "Fruity Puppy spin to win. Line up the fruit, take home the glow.",
+    "district": "entertainment",
+    "status": "open"
+  },
+  {
+    "id": "kudoken-shinobi-store",
+    "name": "Kudoken Shinobi Store",
+    "path": "/units/kudoken-shinobi-store/",
+    "image": "/units/arcade/assets/logos/kudoken-shinobi.webp",
+    "description": "The shinobi reels. Ninjas, glowing blue tokens, no mercy on the payline.",
+    "district": "entertainment",
     "status": "open"
   }
 ]

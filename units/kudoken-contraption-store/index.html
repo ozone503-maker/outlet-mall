@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kudoken Contraption Store | Outlet Mall Arcade</title>
+<meta name="description" content="A machine that should not work, spinning Kudoken out the other side.">
+<style>
+:root{--accent:#3D8BFF;--bg:#050f22;--ink:#eaf3ff}
+*{box-sizing:border-box}body{margin:0;font-family:'Courier New',monospace;color:var(--ink);
+background:radial-gradient(1100px 650px at 50% -10%,color-mix(in srgb,var(--accent) 32%,var(--bg)) 0%,var(--bg) 68%);min-height:100vh}
+main{max-width:920px;margin:0 auto;padding:26px 18px 60px;text-align:center}
+.logo{width:min(420px,88vw);border-radius:20px;border:3px solid var(--accent);box-shadow:0 0 44px color-mix(in srgb,var(--accent) 55%,transparent)}
+h1{font-size:clamp(32px,7vw,52px);margin:16px 0 6px;color:var(--accent)}
+.sub{font-size:19px;line-height:1.55;max-width:660px;margin:0 auto}
+.staff{opacity:.92;font-size:17px;margin:14px auto 0;max-width:620px;line-height:1.5}
+.play{display:inline-block;margin-top:20px;padding:15px 30px;border-radius:14px;background:var(--accent);
+color:#111;font-weight:bold;font-size:19px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:32px;text-align:center}
+.card{background:rgba(0,0,0,.38);border:2px solid var(--accent);border-radius:16px;padding:20px}
+.card h3{color:var(--accent);margin:0 0 8px;font-size:18px}
+.card p{margin:4px 0 14px;font-size:18px}
+button{font-family:inherit;font-weight:bold;font-size:16px;border-radius:12px;padding:12px;width:100%;
+border:2px solid var(--accent);background:transparent;color:var(--ink)}
+button.live{background:var(--accent);color:#111;cursor:pointer}
+.note{opacity:.85;margin-top:30px;line-height:1.6}a{color:var(--accent)}
+</style></head><body><main>
+<p><a href="/units/arcade/">Back to the Arcade</a> &middot; <a href="/">Outlet Mall</a></p>
+<img class="logo" src="/units/arcade/assets/logos/kudoken-contraption.webp" alt="Kudoken Contraption logo">
+<h1>Kudoken Contraption Store</h1>
+<p class="sub">A machine that should not work, spinning Kudoken out the other side.</p>
+<p class="staff">Built by bots, held together by glowing blue K tokens and confidence.</p>
+<p class="staff"><b>Cabinet arriving soon. The store opens first.</b></p>
+<div class="grid" id="grid"></div>
+<p class="note">Prices follow the approved merch pattern, final word is Jessie's. Checkout opens as Stripe links land.<br>
+<a href="/units/arcade/">Play in the Arcade</a> &middot; <a href="/">outletmall.space</a></p>
+</main><script>
+fetch('products.json').then(r=>r.json()).then(cat=>{
+ document.getElementById('grid').innerHTML=cat.products.map(p=>`
+  <div class="card"><h3>${p.title}</h3><p>${p.price||'Opening soon'}</p>
+  <button class="${p.checkout_link?'live':''}" ${p.checkout_link?`onclick="location.href='${p.checkout_link}'"`:'disabled'}>
+  ${p.checkout_link?'Buy now':'Opening soon'}</button></div>`).join('');
+}).catch(()=>{});
+</script></body></html>

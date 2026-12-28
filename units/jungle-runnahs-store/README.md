@@ -1,0 +1,8 @@
+# Jungle Runnahs Store
+
+Arcade game store in the Outlet Mall. Unique design: accent #7CDB3A on #0c1a05, Verdana type, game logo hero.
+Staff: The crew runs the jungle roads of Eden Roc. Nobody walks.
+
+## Crew log
+
+- 2026-12-28, Muse: store built out at Jessie's order, 8 themed products shelved in products.json at the approved merch price pattern, final prices Jessie's word. Merch bot: Printify drafts from exact game art, then Stripe links. Claude Duet: design and copy input here. Muse builds and ships.

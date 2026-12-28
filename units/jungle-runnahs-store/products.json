@@ -1,0 +1,61 @@
+{
+  "note": "Jungle Runnahs store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "products": [
+    {
+      "slot": "flagship-tee",
+      "title": "Jungle Runnahs Tee",
+      "price": "$17.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "hoodie",
+      "title": "Red Dirt Hoodie",
+      "price": "$29.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "trail-tee",
+      "title": "Trail Runner Tee",
+      "price": "$17.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "crewneck",
+      "title": "Canopy Crewneck",
+      "price": "$25.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "tote",
+      "title": "Market Run Tote",
+      "price": "$12.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "beanie",
+      "title": "Dawn Patrol Beanie",
+      "price": "$19.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "poster",
+      "title": "Jungle Road Poster 8x10",
+      "price": "$10.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    },
+    {
+      "slot": "sticker",
+      "title": "Leaf Holo Sticker",
+      "price": "$8.99",
+      "checkout_link": "",
+      "fulfillment": "printify"
+    }
+  ]
+}
