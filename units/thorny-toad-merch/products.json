@@ -65,6 +65,42 @@
       "name": "Jerseys",
       "slots": 3,
       "wall": "right"
+    },
+    {
+      "id": "totes",
+      "name": "Totes",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "mugs",
+      "name": "Mugs",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "stickers",
+      "name": "Stickers",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "posters",
+      "name": "Posters",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "pouches",
+      "name": "Pouches",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "journals",
+      "name": "Journals",
+      "slots": 3,
+      "wall": "right"
     }
   ],
   "products": [
@@ -147,6 +183,742 @@
       "status": "available",
       "buy_url": "https://www.fruitypuppy.com/store/product/mall-thorny-toad-beanie",
       "blurb": "Five volcano plants. Four functions."
+    },
+    {
+      "id": "badge-tee",
+      "name": "Thorny Toad Face Juice Badge Tee",
+      "title": "Thorny Toad Face Juice Badge Tee",
+      "rack": "tees",
+      "image": "assets/badge-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299712d7dc8fcef0519f3",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice crowned toad badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice crowned toad badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "five-plants-tee",
+      "name": "Five Volcano Plants Tee",
+      "title": "Five Volcano Plants Tee",
+      "rack": "tees",
+      "image": "assets/five-plants-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "Soft Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Soft Cream",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299854638a86b7a098606",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Five volcano plants. Four functions. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with Five volcano plants. Four functions. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "simple-plants-tee",
+      "name": "Simple Plants Real Results Tee",
+      "title": "Simple Plants Real Results Tee",
+      "rack": "tees",
+      "image": "assets/simple-plants-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Ivory",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32998f2d7dc8fcef0519ff",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Simple plants. Real results. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with Simple plants. Real results. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL."
+    },
+    {
+      "id": "brighter-you-tee",
+      "name": "Same Plants A Brighter You Tee",
+      "title": "Same Plants A Brighter You Tee",
+      "rack": "tees",
+      "image": "assets/brighter-you-tee.jpg",
+      "price": "$14.99",
+      "proposed_price": "$14.99",
+      "base_cost": "$11.77",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32999870fd2aa5c7084bfe",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Same plants. A brighter you. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with Same plants. A brighter you. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL."
+    },
+    {
+      "id": "botanicals-tee",
+      "name": "Five Botanicals Tee",
+      "title": "Five Botanicals Tee",
+      "rack": "tees",
+      "image": "assets/botanicals-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299a0b9b7b5d2d3031854",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with the five botanicals: stickerbush cane, green tea, guava leaf, lemon peel, jungle mint printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with the five botanicals: stickerbush cane, green tea, guava leaf, lemon peel, jungle mint printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "functions-long-sleeve",
+      "name": "Thorny Toad Four Functions Long Sleeve Tee",
+      "title": "Thorny Toad Four Functions Long Sleeve Tee",
+      "rack": "tees",
+      "image": "assets/functions-long-sleeve.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.25",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299a716062447b0050c55",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Thorny Toad Face Juice with Mucilage, Acid, Tannins, Catalyst and Five volcano plants. Four functions. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL.",
+      "description": "Thorny Toad Face Juice with Mucilage, Acid, Tannins, Catalyst and Five volcano plants. Four functions. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-tank",
+      "name": "Thorny Toad Wordmark Tank",
+      "title": "Thorny Toad Wordmark Tank",
+      "rack": "tees",
+      "image": "assets/wordmark-tank.jpg",
+      "price": "$21.99",
+      "proposed_price": "$21.99",
+      "base_cost": "$16.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299ad16062447b0050c5e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad wordmark with Face Juice, Small batch, Product of Hawaiʻi, and Five volcano plants. Four functions. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL.",
+      "description": "The Thorny Toad wordmark with Face Juice, Small batch, Product of Hawaiʻi, and Five volcano plants. Four functions. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL."
+    },
+    {
+      "id": "five-plants-hoodie",
+      "name": "Five Volcano Plants Hoodie",
+      "title": "Five Volcano Plants Hoodie",
+      "rack": "hoodies",
+      "image": "assets/five-plants-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299b067a290d24f01c5cd",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Five volcano plants. Four functions. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with Five volcano plants. Four functions. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "simple-plants-hoodie",
+      "name": "Simple Plants Real Results Hoodie",
+      "title": "Simple Plants Real Results Hoodie",
+      "rack": "hoodies",
+      "image": "assets/simple-plants-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299b4382225d45209b26d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Simple plants. Real results. printed on the back of Sand Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with Simple plants. Real results. printed on the back of Sand Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "brighter-you-crewneck",
+      "name": "Same Plants A Brighter You Crewneck",
+      "title": "Same Plants A Brighter You Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/brighter-you-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.61",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299b8742fb9ead3025612",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Same plants. A brighter you. printed on the back of Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with Same plants. A brighter you. printed on the back of Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "botanicals-crewneck",
+      "name": "Five Botanicals Crewneck",
+      "title": "Five Botanicals Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/botanicals-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.63",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299bc16062447b0050c74",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with the five botanicals: stickerbush cane, green tea, guava leaf, lemon peel, jungle mint on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with the five botanicals: stickerbush cane, green tea, guava leaf, lemon peel, jungle mint on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-zip-hoodie",
+      "name": "Thorny Toad Wordmark Zip Hoodie",
+      "title": "Thorny Toad Wordmark Zip Hoodie",
+      "rack": "jackets",
+      "image": "assets/wordmark-zip-hoodie.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.27",
+      "colors": [
+        "Sport Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sport Grey",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299bf742fb9ead3025617",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad wordmark with Face Juice and Five volcano plants. Four functions. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL.",
+      "description": "The Thorny Toad wordmark with Face Juice and Five volcano plants. Four functions. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-windbreaker",
+      "name": "Thorny Toad Face Juice Badge Windbreaker",
+      "title": "Thorny Toad Face Juice Badge Windbreaker",
+      "rack": "jackets",
+      "image": "assets/badge-windbreaker.jpg",
+      "price": "$45.99",
+      "proposed_price": "$45.99",
+      "base_cost": "$36.58",
+      "colors": [
+        "White Camo"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White Camo",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299c3c2845773da0315c2",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice crowned toad badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice crowned toad badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-sweatpants",
+      "name": "Thorny Toad Face Juice Sweatpants",
+      "title": "Thorny Toad Face Juice Sweatpants",
+      "rack": "sweatsuits",
+      "image": "assets/badge-sweatpants.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.63",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299c92d7dc8fcef051a2e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Thorny Toad Face Juice and Five volcano plants. Four functions. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL.",
+      "description": "The Thorny Toad Face Juice badge with Thorny Toad Face Juice and Five volcano plants. Four functions. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL."
+    },
+    {
+      "id": "lockup-dad-cap",
+      "name": "Thorny Toad Face Juice Dad Cap",
+      "title": "Thorny Toad Face Juice Dad Cap",
+      "rack": "hats",
+      "image": "assets/lockup-dad-cap.jpg",
+      "price": "$20.99",
+      "proposed_price": "$20.99",
+      "base_cost": "$16.12",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299d14638a86b7a098622",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with the Thorny Toad wordmark and Hawaiian botanical toner printed on the front of a White dad cap.",
+      "description": "The Thorny Toad Face Juice badge with the Thorny Toad wordmark and Hawaiian botanical toner printed on the front of a White dad cap."
+    },
+    {
+      "id": "wordmark-bucket-hat",
+      "name": "Thorny Toad Wordmark Bucket Hat",
+      "title": "Thorny Toad Wordmark Bucket Hat",
+      "rack": "hats",
+      "image": "assets/wordmark-bucket-hat.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.05",
+      "colors": [
+        "Bone"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "Bone",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299d4043220c0bc011e4c",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad wordmark with Face Juice and Five volcano plants. Four functions. printed on the front of a Bone bucket hat.",
+      "description": "The Thorny Toad wordmark with Face Juice and Five volcano plants. Four functions. printed on the front of a Bone bucket hat."
+    },
+    {
+      "id": "wordmark-beanie",
+      "name": "Thorny Toad Face Juice Cuffed Beanie",
+      "title": "Thorny Toad Face Juice Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/wordmark-beanie.jpg",
+      "price": "$19.99",
+      "proposed_price": "$19.99",
+      "base_cost": "$15.26",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299dac5175dd283093213",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Thorny Toad Face Juice in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie.",
+      "description": "Thorny Toad Face Juice in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie."
+    },
+    {
+      "id": "five-plants-tote",
+      "name": "Five Volcano Plants Tote Bag",
+      "title": "Five Volcano Plants Tote Bag",
+      "rack": "totes",
+      "image": "assets/five-plants-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299ddb9b7b5d2d303188a",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Five volcano plants. Four functions. on a Natural cotton tote bag.",
+      "description": "The Thorny Toad Face Juice badge with Five volcano plants. Four functions. on a Natural cotton tote bag."
+    },
+    {
+      "id": "no-aloe-tote",
+      "name": "No Aloe Filler Tote Bag",
+      "title": "No Aloe Filler Tote Bag",
+      "rack": "totes",
+      "image": "assets/no-aloe-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299e5043220c0bc011e6a",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with No aloe filler. Plants, people, brighter skin. on a Natural cotton tote bag.",
+      "description": "The Thorny Toad Face Juice badge with No aloe filler. Plants, people, brighter skin. on a Natural cotton tote bag."
+    },
+    {
+      "id": "lockup-mug",
+      "name": "Thorny Toad Face Juice Mug",
+      "title": "Thorny Toad Face Juice Mug",
+      "rack": "mugs",
+      "image": "assets/lockup-mug.jpg",
+      "price": "$6.99",
+      "proposed_price": "$6.99",
+      "base_cost": "$5.03",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "11oz"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299e816062447b0050ca9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with the Thorny Toad wordmark and Hawaiian botanical toner on an 11oz ceramic mug.",
+      "description": "The Thorny Toad Face Juice badge with the Thorny Toad wordmark and Hawaiian botanical toner on an 11oz ceramic mug."
+    },
+    {
+      "id": "badge-sticker",
+      "name": "Thorny Toad Face Juice Holographic Sticker",
+      "title": "Thorny Toad Face Juice Holographic Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-sticker.jpg",
+      "price": "$7.99",
+      "proposed_price": "$7.99",
+      "base_cost": "$6.13",
+      "colors": [
+        "Holographic"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "5\" x 5\""
+      ],
+      "blank": "Holographic",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299eb16062447b0050cad",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice crowned toad badge as a holographic die cut sticker. 3, 4 and 5 inch.",
+      "description": "The Thorny Toad Face Juice crowned toad badge as a holographic die cut sticker. 3, 4 and 5 inch."
+    },
+    {
+      "id": "badge-kiss-sticker",
+      "name": "Thorny Toad Face Juice Sticker",
+      "title": "Thorny Toad Face Juice Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-kiss-sticker.jpg",
+      "price": "$2.99",
+      "proposed_price": "$2.99",
+      "base_cost": "$2.32",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "6\" x 6\""
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299ee70fd2aa5c7084c35",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice crowned toad badge as a kiss cut sticker. 3, 4 and 6 inch.",
+      "description": "The Thorny Toad Face Juice crowned toad badge as a kiss cut sticker. 3, 4 and 6 inch."
+    },
+    {
+      "id": "botanicals-poster",
+      "name": "Five Botanicals Poster",
+      "title": "Five Botanicals Poster",
+      "rack": "posters",
+      "image": "assets/botanicals-poster.jpg",
+      "price": "$13.99",
+      "proposed_price": "$13.99",
+      "base_cost": "$10.62",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 18\"",
+        "18\" x 24\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299f52d7dc8fcef051a6f",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with the five botanicals and Simple plants. Real results. as a matte poster. 12 x 18 and 18 x 24 inch.",
+      "description": "The Thorny Toad Face Juice badge with the five botanicals and Simple plants. Real results. as a matte poster. 12 x 18 and 18 x 24 inch."
+    },
+    {
+      "id": "functions-poster",
+      "name": "Four Functions Poster",
+      "title": "Four Functions Poster",
+      "rack": "posters",
+      "image": "assets/functions-poster.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.97",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 16\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3299fd043220c0bc011e85",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with Mucilage, Acid, Tannins, Catalyst and Five volcano plants. Four functions. as a matte poster. 12 x 16 inch.",
+      "description": "The Thorny Toad Face Juice badge with Mucilage, Acid, Tannins, Catalyst and Five volcano plants. Four functions. as a matte poster. 12 x 16 inch."
+    },
+    {
+      "id": "no-aloe-pouch",
+      "name": "No Aloe Filler Zipper Pouch",
+      "title": "No Aloe Filler Zipper Pouch",
+      "rack": "pouches",
+      "image": "assets/no-aloe-pouch.jpg",
+      "price": "$8.99",
+      "proposed_price": "$8.99",
+      "base_cost": "$6.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "8.3\" x 7.8\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329a00b9b7b5d2d30318b8",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad Face Juice badge with No aloe filler. Plants, people, brighter skin. on a zipper accessory pouch.",
+      "description": "The Thorny Toad Face Juice badge with No aloe filler. Plants, people, brighter skin. on a zipper accessory pouch."
+    },
+    {
+      "id": "wordmark-journal",
+      "name": "Thorny Toad Wordmark Journal",
+      "title": "Thorny Toad Wordmark Journal",
+      "rack": "journals",
+      "image": "assets/wordmark-journal.jpg",
+      "price": "$11.99",
+      "proposed_price": "$11.99",
+      "base_cost": "$9.52",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329a04c2845773da0315f4",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Thorny Toad wordmark with Face Juice and Five volcano plants. Four functions. on a hardcover blank journal.",
+      "description": "The Thorny Toad wordmark with Face Juice and Five volcano plants. Four functions. on a hardcover blank journal."
     }
   ]
 }
