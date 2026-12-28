@@ -232,3 +232,51 @@ body.cab-wide-open{overflow:hidden}
 .nojs-games a{color:var(--cool)}
 
 @media (prefers-reduced-motion:reduce){.mcab__go,.mcab__darklamp{animation:none}}
+
+/* ---------- Kudoken Arcade logo on the entrance ---------- */
+.panel__band--brand{display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding-bottom:clamp(16px,3.5vh,36px)}
+.brand-logo{display:block;width:clamp(150px,30vmin,300px);height:auto;
+  filter:drop-shadow(0 0 18px rgba(53,140,255,.55)) drop-shadow(0 10px 24px rgba(0,0,0,.7))}
+.brand-title{margin:clamp(4px,1vh,10px) 0 0;font-weight:300;line-height:1;letter-spacing:.18em;
+  text-transform:uppercase;color:#fff;font-size:clamp(1.3rem,4.2vmin,2.6rem);
+  text-shadow:0 0 5px #fff,0 0 26px rgba(34,211,238,.75),0 0 70px rgba(255,45,111,.45)}
+
+/* ---------- game logos on the cabinet screens ---------- */
+.mcab__face--logo{background:radial-gradient(ellipse at 50% 42%,#141a2c 0%,#070912 70%,#03040a 100%)}
+.mcab__art--logo{object-fit:contain;padding:7% 8% 17%;}
+.mcab__art--logo.mcab__art--fill{object-fit:cover;padding:0}
+.mcab--slot .mcab__art--logo{padding:6% 6% 16%}
+
+/* unfinished games: real logo, dimmed, bold Coming soon badge */
+.mcab__plate{position:absolute;inset:0;display:block;
+  background:radial-gradient(ellipse at 50% 42%,#141a2c 0%,#070912 70%,#03040a 100%)}
+.mcab__plate .mcab__art--logo{padding:8% 9% 20%;filter:saturate(.7) brightness(.72)}
+.mcab__soon{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);z-index:2;
+  padding:.55em 1.3em;border-radius:10px;white-space:nowrap;
+  background:linear-gradient(180deg,#ffe27a,#ffb020);color:#1a0f00;
+  font-weight:900;font-size:clamp(.95rem,2.2vmin,1.35rem);letter-spacing:.08em;text-transform:uppercase;
+  border:2px solid #fff3c4;box-shadow:0 0 0 2px rgba(0,0,0,.55),0 0 26px rgba(255,176,32,.75)}
+.mcab--logo-soon::before{opacity:.2}
+.mcab--logo-soon .mcab__info{display:none}
+.mcab--logo-soon .mcab__marquee{filter:saturate(.8)}
+
+/* ---------- the claw machine ---------- */
+.floor-head--claw{--hg:rgba(255,79,184,.8);--hg2:rgba(34,211,238,.35)}
+.floor--claw{padding-top:0}
+.claw-panel{margin-bottom:clamp(18px,4vh,40px)}
+
+/* bigger logos: less padding, and keep the badges off the artwork */
+.mcab__art--logo{padding:4% 5% 15%}
+.mcab--slot .mcab__art--logo{padding:5% 5% 15%}
+.mcab__plate .mcab__art--logo{padding:5% 6% 22%}
+.mcab__go{bottom:4%}
+
+/* logo screens are taller (4:3) so each game's logo shows big, with the
+   Tap to play or Coming soon badge in a strip under the logo */
+.mcab--modern .mcab__screen{aspect-ratio:4/3}
+.mcab--modern .mcab__art--logo{object-fit:contain;padding:5% 6% 20%}
+.mcab--modern .mcab__art--logo.mcab__art--fill{object-fit:cover;padding:0}
+.mcab--modern .mcab__plate .mcab__art--logo{padding:6% 7% 24%}
+.mcab--modern .mcab__go{bottom:5%}
+.mcab--modern .mcab__soon{bottom:6%}
