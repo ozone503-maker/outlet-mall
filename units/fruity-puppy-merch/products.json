@@ -65,6 +65,42 @@
       "name": "Jerseys",
       "slots": 3,
       "wall": "right"
+    },
+    {
+      "id": "totes",
+      "name": "Totes",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "mugs",
+      "name": "Mugs",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "stickers",
+      "name": "Stickers",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "posters",
+      "name": "Posters",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "pouches",
+      "name": "Pouches",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "journals",
+      "name": "Journals",
+      "slots": 3,
+      "wall": "right"
     }
   ],
   "products": [
@@ -147,6 +183,742 @@
       "status": "available",
       "buy_url": "https://www.fruitypuppy.com/store/product/mall-fruity-puppy-beanie",
       "blurb": "Skin eats. Feed it well."
+    },
+    {
+      "id": "test-lava-tee",
+      "name": "Beware of the Lava Piranhas Tee",
+      "title": "Beware of the Lava Piranhas Tee",
+      "rack": "tees",
+      "image": "assets/test-lava-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3290e6310cbddca40a86d5",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a white Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a white Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "people-food-tee",
+      "name": "I Feed Animals People Food Tee",
+      "title": "I Feed Animals People Food Tee",
+      "rack": "tees",
+      "image": "assets/people-food-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Ivory",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32913b96851f37390dcec9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL."
+    },
+    {
+      "id": "hot-dog-party-tee",
+      "name": "Hot Dog Party Tee",
+      "title": "Hot Dog Party Tee",
+      "rack": "tees",
+      "image": "assets/hot-dog-party-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Soft Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Soft Cream",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329141043220c0bc0118e2",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "skin-eats-tee",
+      "name": "Skin Eats Feed It Well Tee",
+      "title": "Skin Eats Feed It Well Tee",
+      "rack": "tees",
+      "image": "assets/skin-eats-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329149851102949b015462",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original label with Skin eats. Feed it well. in crisp type, on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "Fruity Puppy Original label with Skin eats. Feed it well. in crisp type, on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "real-fruit-tee",
+      "name": "Made With Real Fruit Tee",
+      "title": "Made With Real Fruit Tee",
+      "rack": "tees",
+      "image": "assets/real-fruit-tee.jpg",
+      "price": "$14.99",
+      "proposed_price": "$14.99",
+      "base_cost": "$11.77",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329154b3bbd5a2a9072b25",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original label with Made with real fruit, Fruity Puppy, Product of Hawai'i, on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL.",
+      "description": "Fruity Puppy Original label with Made with real fruit, Fruity Puppy, Product of Hawai'i, on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL."
+    },
+    {
+      "id": "label-long-sleeve",
+      "name": "Fruity Puppy Label Long Sleeve Tee",
+      "title": "Fruity Puppy Label Long Sleeve Tee",
+      "rack": "tees",
+      "image": "assets/label-long-sleeve.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.25",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329161382225d45209ad09",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original skin cream label on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL.",
+      "description": "Fruity Puppy Original skin cream label on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-tank",
+      "name": "Fruity Puppy Wordmark Tank",
+      "title": "Fruity Puppy Wordmark Tank",
+      "rack": "tees",
+      "image": "assets/wordmark-tank.jpg",
+      "price": "$21.99",
+      "proposed_price": "$21.99",
+      "base_cost": "$16.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329167742fb9ead3025121",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy wordmark with Small batch, Product of Hawai'i, and Skin eats. Feed it well. on a White Bella+Canvas 3480 jersey tank. Sizes S to 2XL.",
+      "description": "Fruity Puppy wordmark with Small batch, Product of Hawai'i, and Skin eats. Feed it well. on a White Bella+Canvas 3480 jersey tank. Sizes S to 2XL."
+    },
+    {
+      "id": "lava-piranhas-hoodie",
+      "name": "Beware of the Lava Piranhas Hoodie",
+      "title": "Beware of the Lava Piranhas Hoodie",
+      "rack": "hoodies",
+      "image": "assets/lava-piranhas-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32916b382225d45209ad1b",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "hot-dog-party-hoodie",
+      "name": "Hot Dog Party Hoodie",
+      "title": "Hot Dog Party Hoodie",
+      "rack": "hoodies",
+      "image": "assets/hot-dog-party-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32916e851102949b01548a",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "people-food-crewneck",
+      "name": "I Feed Animals People Food Crewneck",
+      "title": "I Feed Animals People Food Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/people-food-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.61",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32917367a290d24f01c11e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "skin-eats-crewneck",
+      "name": "Skin Eats Feed It Well Crewneck",
+      "title": "Skin Eats Feed It Well Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/skin-eats-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.63",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329177b3bbd5a2a9072b4a",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original label with Skin eats. Feed it well. in crisp type, on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "Fruity Puppy Original label with Skin eats. Feed it well. in crisp type, on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-zip-hoodie",
+      "name": "Fruity Puppy Wordmark Zip Hoodie",
+      "title": "Fruity Puppy Wordmark Zip Hoodie",
+      "rack": "jackets",
+      "image": "assets/wordmark-zip-hoodie.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.27",
+      "colors": [
+        "Sport Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sport Grey",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32917ab549b6123b0f8a06",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy wordmark with Skin eats. Feed it well. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL.",
+      "description": "Fruity Puppy wordmark with Skin eats. Feed it well. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "label-windbreaker",
+      "name": "Fruity Puppy Label Windbreaker",
+      "title": "Fruity Puppy Label Windbreaker",
+      "rack": "jackets",
+      "image": "assets/label-windbreaker.jpg",
+      "price": "$45.99",
+      "proposed_price": "$45.99",
+      "base_cost": "$36.58",
+      "colors": [
+        "White Camo"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White Camo",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32917e2dfa42346205d40d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original skin cream label printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL.",
+      "description": "Fruity Puppy Original skin cream label printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL."
+    },
+    {
+      "id": "label-sweatpants",
+      "name": "Fruity Puppy Label Sweatpants",
+      "title": "Fruity Puppy Label Sweatpants",
+      "rack": "sweatsuits",
+      "image": "assets/label-sweatpants.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.63",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291862dfa42346205d412",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original label with Fruity Puppy and Skin eats. Feed it well. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL.",
+      "description": "Fruity Puppy Original label with Fruity Puppy and Skin eats. Feed it well. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-dad-cap",
+      "name": "Fruity Puppy Label Dad Cap",
+      "title": "Fruity Puppy Label Dad Cap",
+      "rack": "hats",
+      "image": "assets/wordmark-dad-cap.jpg",
+      "price": "$20.99",
+      "proposed_price": "$20.99",
+      "base_cost": "$16.12",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32918d2d7dc8fcef0514be",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original label with the Fruity Puppy wordmark and Skin eats. Feed it well. printed on the front of a White dad cap.",
+      "description": "Fruity Puppy Original label with the Fruity Puppy wordmark and Skin eats. Feed it well. printed on the front of a White dad cap."
+    },
+    {
+      "id": "wordmark-bucket-hat",
+      "name": "Fruity Puppy Wordmark Bucket Hat",
+      "title": "Fruity Puppy Wordmark Bucket Hat",
+      "rack": "hats",
+      "image": "assets/wordmark-bucket-hat.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.05",
+      "colors": [
+        "Bone"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "Bone",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291912d7dc8fcef0514c0",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy wordmark with Skin eats. Feed it well. printed on the front of a Bone bucket hat.",
+      "description": "Fruity Puppy wordmark with Skin eats. Feed it well. printed on the front of a Bone bucket hat."
+    },
+    {
+      "id": "skin-eats-beanie",
+      "name": "Skin Eats Cuffed Beanie",
+      "title": "Skin Eats Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/skin-eats-beanie.jpg",
+      "price": "$19.99",
+      "proposed_price": "$19.99",
+      "base_cost": "$15.26",
+      "colors": [
+        "Baby Pink"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "Baby Pink",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32919796851f37390dcf20",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Skin eats. Feed it well. in pink on a Baby Pink Yupoong 1501KC classic cuffed beanie.",
+      "description": "Skin eats. Feed it well. in pink on a Baby Pink Yupoong 1501KC classic cuffed beanie."
+    },
+    {
+      "id": "lava-piranhas-tote",
+      "name": "Beware of the Lava Piranhas Tote Bag",
+      "title": "Beware of the Lava Piranhas Tote Bag",
+      "rack": "totes",
+      "image": "assets/lava-piranhas-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32919a742fb9ead3025152",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, on a Natural cotton tote bag.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, on a Natural cotton tote bag."
+    },
+    {
+      "id": "people-food-tote",
+      "name": "I Feed Animals People Food Tote Bag",
+      "title": "I Feed Animals People Food Tote Bag",
+      "rack": "totes",
+      "image": "assets/people-food-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32919d96851f37390dcf22",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, on a Natural cotton tote bag.",
+      "description": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, on a Natural cotton tote bag."
+    },
+    {
+      "id": "lockup-mug",
+      "name": "Fruity Puppy Label Mug",
+      "title": "Fruity Puppy Label Mug",
+      "rack": "mugs",
+      "image": "assets/lockup-mug.jpg",
+      "price": "$6.99",
+      "proposed_price": "$6.99",
+      "base_cost": "$5.03",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "11oz"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291a0310cbddca40a87b1",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original label with the Fruity Puppy wordmark and Skin eats. Feed it well. on an 11oz ceramic mug.",
+      "description": "Fruity Puppy Original label with the Fruity Puppy wordmark and Skin eats. Feed it well. on an 11oz ceramic mug."
+    },
+    {
+      "id": "label-sticker",
+      "name": "Fruity Puppy Label Holographic Sticker",
+      "title": "Fruity Puppy Label Holographic Sticker",
+      "rack": "stickers",
+      "image": "assets/label-sticker.jpg",
+      "price": "$7.99",
+      "proposed_price": "$7.99",
+      "base_cost": "$6.13",
+      "colors": [
+        "Holographic"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "5\" x 5\""
+      ],
+      "blank": "Holographic",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291a3862bb224860fd9cf",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original skin cream label as a holographic die cut sticker. 3, 4 and 5 inch.",
+      "description": "Fruity Puppy Original skin cream label as a holographic die cut sticker. 3, 4 and 5 inch."
+    },
+    {
+      "id": "hot-dog-sticker",
+      "name": "Hot Dog Party Sticker",
+      "title": "Hot Dog Party Sticker",
+      "rack": "stickers",
+      "image": "assets/hot-dog-sticker.jpg",
+      "price": "$2.99",
+      "proposed_price": "$2.99",
+      "base_cost": "$2.32",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "6\" x 6\""
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291a72d7dc8fcef0514cf",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a kiss cut sticker. 3, 4 and 6 inch.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a kiss cut sticker. 3, 4 and 6 inch."
+    },
+    {
+      "id": "lava-piranhas-poster",
+      "name": "Beware of the Lava Piranhas Poster",
+      "title": "Beware of the Lava Piranhas Poster",
+      "rack": "posters",
+      "image": "assets/lava-piranhas-poster.jpg",
+      "price": "$13.99",
+      "proposed_price": "$13.99",
+      "base_cost": "$10.62",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 18\"",
+        "18\" x 24\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291aab549b6123b0f8a29",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, as a matte poster. 12 x 18 and 18 x 24 inch.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, as a matte poster. 12 x 18 and 18 x 24 inch."
+    },
+    {
+      "id": "hot-dog-poster",
+      "name": "Hot Dog Party Poster",
+      "title": "Hot Dog Party Poster",
+      "rack": "posters",
+      "image": "assets/hot-dog-poster.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.97",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 16\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291ae043220c0bc01193f",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a matte poster. 12 x 16 inch.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a matte poster. 12 x 16 inch."
+    },
+    {
+      "id": "skin-eats-pouch",
+      "name": "Skin Eats Zipper Pouch",
+      "title": "Skin Eats Zipper Pouch",
+      "rack": "pouches",
+      "image": "assets/skin-eats-pouch.jpg",
+      "price": "$8.99",
+      "proposed_price": "$8.99",
+      "base_cost": "$6.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "8.3\" x 7.8\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291b167a290d24f01c154",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy Original label with Skin eats. Feed it well. on a zipper accessory pouch.",
+      "description": "Fruity Puppy Original label with Skin eats. Feed it well. on a zipper accessory pouch."
+    },
+    {
+      "id": "wordmark-journal",
+      "name": "Fruity Puppy Wordmark Journal",
+      "title": "Fruity Puppy Wordmark Journal",
+      "rack": "journals",
+      "image": "assets/wordmark-journal.jpg",
+      "price": "$11.99",
+      "proposed_price": "$11.99",
+      "base_cost": "$9.52",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291b596851f37390dcf35",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Fruity Puppy wordmark with Skin eats. Feed it well. on a hardcover blank journal.",
+      "description": "Fruity Puppy wordmark with Skin eats. Feed it well. on a hardcover blank journal."
     }
   ],
   "wall": [
