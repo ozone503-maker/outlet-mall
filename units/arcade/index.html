@@ -10,39 +10,24 @@
 </head>
 <body class="arcade">
 
-<div class="gate" id="gate">
-  <p class="gate__sub">Fruity Puppy Outlet Mall &middot; Unit 07</p>
-  <h1 class="gate__name">The Arcade</h1>
-  <button class="bigred" id="bigred" type="button" aria-label="Enter the arcade">
-    <span>Press to enter</span>
-  </button>
-</div>
-
-<button class="snd" id="snd" type="button" aria-label="Toggle sound">
-  <i></i><span id="snd-label">Sound on</span>
-</button>
-
-<audio id="tone" loop preload="auto"></audio>
-<audio id="game" loop preload="auto"></audio>
-
 <section class="panel" id="approach">
-  <div class="panel__band">
-    <p class="eyebrow">Unit 07 &middot; Fruity Puppy Outlet Mall</p>
-    <h1 class="title">The Arcade</h1>
+  <div class="mov">
+    <img class="poster" alt="" src="/units/arcade/assets/approach-poster.jpg">
+    <video muted loop autoplay playsinline webkit-playsinline preload="auto"
+           poster="/units/arcade/assets/approach-poster.jpg"
+           src="/units/arcade/assets/approach.mp4" aria-label="The arcade entrance from the mall"></video>
+  </div>
+  <div class="panel__band panel__band--brand">
+    <img class="brand-logo" src="/units/arcade/assets/logos/kudoken-arcade.webp" alt="" width="900" height="816" decoding="async">
+    <h1 class="brand-title">The Arcade</h1>
   </div>
 </section>
-
-<section class="panel" id="aisle"></section>
-
-<section class="panel" id="walk"></section>
-
-<section class="panel" id="claw"></section>
 
 <div class="floor">
   <div class="wrap">
     <div class="floor-head floor-head--modern">
       <h2>Modern cabinets</h2>
-      <p>Our own games, running live. Tap a screen to play right here in the cabinet, or open it full screen.</p>
+      <p>Our own games. Tap a screen to play right here in the cabinet, or open it full screen.</p>
     </div>
     <div class="cabs cabs--modern" id="modern-cabs"></div>
 
@@ -70,56 +55,39 @@
           <li><a href="https://monkeyjockey.space/">Monkey Jockey</a></li>
           <li><a href="https://www.fishhawaii.space/">Fish Hawai&#x02BB;i</a></li>
           <li><a href="https://www.flyhawaii.space/">Fly Hawai&#x02BB;i</a></li>
+          <li><a href="https://www.jumphawaii.space/">Big Ass Cliff Jumpah</a></li>
+          <li><a href="https://ozone503-maker.github.io/night-driver/">Night Driver</a></li>
           <li><a href="https://reel-engine-rho.vercel.app/spin_to_win/">Kudoken Reels</a></li>
           <li><a href="https://reel-engine-rho.vercel.app/spin_to_win/?theme=shinobi">Kudoken Shinobi</a></li>
         </ul>
       </div>
     </noscript>
 
-    <div class="floor-head floor-head--vintage">
-      <h2>Vintage corner</h2>
-      <p>The claw, Punch-Out!! and the old machine row.</p>
-    </div>
-
-    <div class="label"><h2>The claw</h2><span>5 tokens</span></div>
-    <div class="claw">
-      <div id="grab-mov"></div>
-    </div>
-
-    <div class="label"><h2>Punch-Out!!</h2><span>Nintendo &middot; 1984</span></div>
-    <div class="featured">
-      <div id="punchout-mov"></div>
-    </div>
-
-    <div class="label"><h2>On the floor</h2><span></span></div>
-    <div class="players" id="players"></div>
-
-    <div class="label"><h2>The old machine row</h2><span id="rail-count"></span></div>
-    <div class="railnav">
-      <div class="railnav__dots" id="rail-dots"></div>
-      <div class="railnav__btns">
-        <button type="button" id="rail-prev" aria-label="Previous machine">&larr;</button>
-        <button type="button" id="rail-next" aria-label="Next machine">&rarr;</button>
-      </div>
-    </div>
-    <div class="rail">
-      <div class="track" id="wall"></div>
+    <div class="floor-head floor-head--claw" id="claw-machine">
+      <h2>The claw machine</h2>
+      <p>The Fruity Puppy claw, full of jars.</p>
     </div>
   </div>
 </div>
 
-<section class="panel" id="pinball"></section>
+<section class="panel claw-panel" id="claw">
+  <div class="mov">
+    <img class="poster" alt="The Fruity Puppy claw machine" src="/units/arcade/assets/claw-poster.jpg" decoding="async">
+    <video muted loop autoplay playsinline webkit-playsinline preload="metadata"
+           poster="/units/arcade/assets/claw-poster.jpg"
+           src="/units/arcade/assets/claw.mp4" aria-label="The Fruity Puppy claw machine"></video>
+  </div>
+</section>
 
-<div class="floor">
+<div class="floor floor--claw">
   <div class="wrap">
-    <div class="card">
-      <div>
-        <h3>Cabinet footage by @brokenarcade</h3>
-        <p>Some of the machine footage here came from Broken Arcade, used with
-          permission.</p>
+    <div class="claw" id="grab-mov">
+      <div class="mov">
+        <img class="poster" alt="The claw lifting a jar" src="/units/arcade/assets/grab-poster.jpg" loading="lazy" decoding="async">
+        <video muted loop autoplay playsinline webkit-playsinline preload="metadata"
+               poster="/units/arcade/assets/grab-poster.jpg"
+               src="/units/arcade/assets/grab.mp4" aria-label="The claw lifting a jar"></video>
       </div>
-      <a class="btn" href="https://www.instagram.com/brokenarcade" target="_blank"
-         rel="noopener">@brokenarcade on Instagram</a>
     </div>
   </div>
 </div>
@@ -129,24 +97,6 @@
   <span class="rear-exit__name">Kudoken Meadows</span>
   <span class="rear-exit__note">Through the service door, out the back of the mall.</span>
 </a>
-
-<div class="focus" id="focus" role="dialog" aria-modal="true" aria-label="Machine">
-  <button class="focus__arrow focus__arrow--prev" id="focus-prev" aria-label="Previous">&larr;</button>
-  <div class="focus__stage" id="focus-stage">
-    <button class="focus__x" id="focus-x" aria-label="Close">&times;</button>
-    <span class="focus__no" id="focus-no"></span>
-  </div>
-  <button class="focus__arrow focus__arrow--next" id="focus-next" aria-label="Next">&rarr;</button>
-</div>
-
-<div class="rotate" id="rotate">
-  <svg viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="3" y="7" width="18" height="10" rx="2"/>
-    <path d="M8 3.5A9 9 0 0 1 20 6"/><path d="M17.5 3v3.5H21"/>
-  </svg>
-  Turn sideways
-  <button type="button" id="rotate-x" aria-label="Dismiss">&times;</button>
-</div>
 
 <div class="unit-nav">
   <a class="unit-nav__back" href="/" aria-label="Back to hallway">← Back to hallway</a>
@@ -169,10 +119,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const unitId = 'arcade';
   const prevUnit = window.mallNav.getPrev(unitId);
   const nextUnit = window.mallNav.getNext(unitId);
-  
+
   if (prevUnit) prev.href = prevUnit.path;
   else prev.style.display = 'none';
-  
+
   if (nextUnit) next.href = nextUnit.path;
   else next.style.display = 'none';
 });

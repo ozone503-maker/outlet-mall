@@ -6,16 +6,22 @@ phone held sideways) get the full-bleed treatment, portrait gets a single column
 ## Files
 - `index.html` - the room
 - `arcade.css` - unit styling, inherits tokens from `/outletmall/mall.css`
-- `arcade.js` - behaviour
+- `arcade.js` - keeps the entrance and claw videos playing while they are on screen.
+  There is no entrance gate and no room music any more.
 - `cabinets.js` / `cabinets.css` - the Modern cabinets and the Slot machine wall. Both are drawn
   from the `MODERN` and `SLOTS` lists at the top of `cabinets.js`. To add a game, copy one entry
   and change its name, live address, attract picture, blurb and glow colour. Each game loads in
   its cabinet only when someone taps the screen. Set `embed: false` if a game ever refuses to
   run inside a frame; the cabinet then opens it full screen instead.
-- `assets/cabinets/` - attract pictures for the cabinets, taken from each game's own screens
+  A game that is not finished gets its own logo and a bold Coming soon badge: set `soon: true`
+  and give it `art`. An entry with `soon: true` and no `art` is an empty bay.
+- `assets/logos/` - the game logos from the kudoken-arcade repo, shrunk to web size, plus the
+  Night Driver title screen (that game has no logo in the repo)
+- `assets/cabinets/` - the Kudoken Credit Union picture for the kiosk
 - `reels.js` / `reels.css` - the earlier single Kudoken Reels cabinet, kept for reference but no
   longer loaded by `index.html`. Kudoken Reels now sits on the Slot machine wall.
-- `assets/` - 20 video, 2 audio, 20 image
+- `assets/` - the entrance and claw videos and their posters. The vintage cabinet clips and the
+  old room music files are still here but no longer used by the page.
 
 ## Swapping a shot
 Drop a replacement into `assets/` under the same filename. No code change.
