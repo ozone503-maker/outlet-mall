@@ -65,6 +65,42 @@
       "name": "Jerseys",
       "slots": 3,
       "wall": "right"
+    },
+    {
+      "id": "totes",
+      "name": "Totes",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "mugs",
+      "name": "Mugs",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "stickers",
+      "name": "Stickers",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "posters",
+      "name": "Posters",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "pouches",
+      "name": "Pouches",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "journals",
+      "name": "Journals",
+      "slots": 3,
+      "wall": "right"
     }
   ],
   "products": [
@@ -147,6 +183,742 @@
       "status": "available",
       "buy_url": "https://www.fruitypuppy.com/store/product/mall-desert-squirt-beanie",
       "blurb": "For skin that's been parched."
+    },
+    {
+      "id": "badge-tee",
+      "name": "Desert Squirt Badge Tee",
+      "title": "Desert Squirt Badge Tee",
+      "rack": "tees",
+      "image": "assets/badge-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a154e5eb192e2b03d38d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "parched-tee",
+      "name": "For Skin That's Been Parched Tee",
+      "title": "For Skin That's Been Parched Tee",
+      "rack": "tees",
+      "image": "assets/parched-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "Soft Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Soft Cream",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a15d310cbddca40a95ba",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with For skin that's been parched. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with For skin that's been parched. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "drought-tee",
+      "name": "Desert Squirt For The Drought Tee",
+      "title": "Desert Squirt For The Drought Tee",
+      "rack": "tees",
+      "image": "assets/drought-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Ivory",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a165c5175dd283093b8b",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Desert Squirt for the drought. Face Juice for the day. Moon Tea for the night. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with Desert Squirt for the drought. Face Juice for the day. Moon Tea for the night. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL."
+    },
+    {
+      "id": "sibling-tee",
+      "name": "Southwest Sibling Of Face Juice Tee",
+      "title": "Southwest Sibling Of Face Juice Tee",
+      "rack": "tees",
+      "image": "assets/sibling-tee.jpg",
+      "price": "$14.99",
+      "proposed_price": "$14.99",
+      "base_cost": "$11.77",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a16cc5175dd283093b90",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with The Southwest sibling of Face Juice. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with The Southwest sibling of Face Juice. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL."
+    },
+    {
+      "id": "four-jobs-tee",
+      "name": "Four Jobs, Four Jars Tee",
+      "title": "Four Jobs, Four Jars Tee",
+      "rack": "tees",
+      "image": "assets/four-jobs-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a17316062447b0051595",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Four jobs, four jars: Hold, Mucilage; pH, Acid; Tannins, Defense; Catalyst, Signal printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with Four jobs, four jars: Hold, Mucilage; pH, Acid; Tannins, Defense; Catalyst, Signal printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "mist-long-sleeve",
+      "name": "Desert Squirt Mist Before Cream Long Sleeve Tee",
+      "title": "Desert Squirt Mist Before Cream Long Sleeve Tee",
+      "rack": "tees",
+      "image": "assets/mist-long-sleeve.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.25",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a17bb3bbd5a2a90737c9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Desert Squirt, Dry-climate botanical toner, with Mist your skin before cream. Let the minerals settle. and For skin that's been parched. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL.",
+      "description": "Desert Squirt, Dry-climate botanical toner, with Mist your skin before cream. Let the minerals settle. and For skin that's been parched. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-tank",
+      "name": "Desert Squirt Wordmark Tank",
+      "title": "Desert Squirt Wordmark Tank",
+      "rack": "tees",
+      "image": "assets/wordmark-tank.jpg",
+      "price": "$21.99",
+      "proposed_price": "$21.99",
+      "base_cost": "$16.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a182382225d45209bb44",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt wordmark with Dry-climate botanical toner, Thorny Toad Southwest, and For skin that's been parched. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL.",
+      "description": "The Desert Squirt wordmark with Dry-climate botanical toner, Thorny Toad Southwest, and For skin that's been parched. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL."
+    },
+    {
+      "id": "parched-hoodie",
+      "name": "For Skin That's Been Parched Hoodie",
+      "title": "For Skin That's Been Parched Hoodie",
+      "rack": "hoodies",
+      "image": "assets/parched-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a18616062447b00515ac",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with For skin that's been parched. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with For skin that's been parched. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "drought-hoodie",
+      "name": "Desert Squirt For The Drought Hoodie",
+      "title": "Desert Squirt For The Drought Hoodie",
+      "rack": "hoodies",
+      "image": "assets/drought-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a18a2d7dc8fcef0522ff",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Desert Squirt for the drought. printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with Desert Squirt for the drought. printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "sibling-crewneck",
+      "name": "Southwest Sibling Of Face Juice Crewneck",
+      "title": "Southwest Sibling Of Face Juice Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/sibling-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.61",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a18db9b7b5d2d303209d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with The Southwest sibling of Face Juice. printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with The Southwest sibling of Face Juice. printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "four-jobs-crewneck",
+      "name": "Four Jobs, Four Jars Crewneck",
+      "title": "Four Jobs, Four Jars Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/four-jobs-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.63",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a191742fb9ead3025e49",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Four jobs, four jars: Hold, Mucilage; pH, Acid; Tannins, Defense; Catalyst, Signal on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with Four jobs, four jars: Hold, Mucilage; pH, Acid; Tannins, Defense; Catalyst, Signal on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-zip-hoodie",
+      "name": "Desert Squirt Wordmark Zip Hoodie",
+      "title": "Desert Squirt Wordmark Zip Hoodie",
+      "rack": "jackets",
+      "image": "assets/wordmark-zip-hoodie.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.27",
+      "colors": [
+        "Sport Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sport Grey",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a194742fb9ead3025e4e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt wordmark with Dry-climate botanical toner and For skin that's been parched. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL.",
+      "description": "The Desert Squirt wordmark with Dry-climate botanical toner and For skin that's been parched. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-windbreaker",
+      "name": "Desert Squirt Badge Windbreaker",
+      "title": "Desert Squirt Badge Windbreaker",
+      "rack": "jackets",
+      "image": "assets/badge-windbreaker.jpg",
+      "price": "$45.99",
+      "proposed_price": "$45.99",
+      "base_cost": "$36.58",
+      "colors": [
+        "White Camo"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White Camo",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a198310cbddca40a95ec",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-sweatpants",
+      "name": "Desert Squirt Badge Sweatpants",
+      "title": "Desert Squirt Badge Sweatpants",
+      "rack": "sweatsuits",
+      "image": "assets/badge-sweatpants.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.63",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a19f16062447b00515c1",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Desert Squirt and For skin that's been parched. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL.",
+      "description": "The Desert Squirt badge with Desert Squirt and For skin that's been parched. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL."
+    },
+    {
+      "id": "lockup-dad-cap",
+      "name": "Desert Squirt Dry-Climate Botanical Toner Dad Cap",
+      "title": "Desert Squirt Dry-Climate Botanical Toner Dad Cap",
+      "rack": "hats",
+      "image": "assets/lockup-dad-cap.jpg",
+      "price": "$20.99",
+      "proposed_price": "$20.99",
+      "base_cost": "$16.12",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1a4742fb9ead3025e61",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with the Desert Squirt wordmark, Dry-climate botanical toner and Thorny Toad Southwest printed on the front of a White dad cap.",
+      "description": "The Desert Squirt badge with the Desert Squirt wordmark, Dry-climate botanical toner and Thorny Toad Southwest printed on the front of a White dad cap."
+    },
+    {
+      "id": "wordmark-bucket-hat",
+      "name": "Desert Squirt Wordmark Bucket Hat",
+      "title": "Desert Squirt Wordmark Bucket Hat",
+      "rack": "hats",
+      "image": "assets/wordmark-bucket-hat.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.05",
+      "colors": [
+        "Bone"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "Bone",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1a82d7dc8fcef052331",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt wordmark with Dry-climate botanical toner and For skin that's been parched. printed on the front of a Bone bucket hat.",
+      "description": "The Desert Squirt wordmark with Dry-climate botanical toner and For skin that's been parched. printed on the front of a Bone bucket hat."
+    },
+    {
+      "id": "wordmark-beanie",
+      "name": "Desert Squirt Dry-Climate Botanical Toner Cuffed Beanie",
+      "title": "Desert Squirt Dry-Climate Botanical Toner Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/wordmark-beanie.jpg",
+      "price": "$19.99",
+      "proposed_price": "$19.99",
+      "base_cost": "$15.26",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1afe5eb192e2b03d3c9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Desert Squirt, Dry-climate botanical toner in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie.",
+      "description": "Desert Squirt, Dry-climate botanical toner in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie."
+    },
+    {
+      "id": "parched-tote",
+      "name": "For Skin That's Been Parched Tote Bag",
+      "title": "For Skin That's Been Parched Tote Bag",
+      "rack": "totes",
+      "image": "assets/parched-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1b22dfa42346205e1a6",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with For skin that's been parched. on a Natural cotton tote bag.",
+      "description": "The Desert Squirt badge with For skin that's been parched. on a Natural cotton tote bag."
+    },
+    {
+      "id": "mist-tote",
+      "name": "Mist Before Cream Tote Bag",
+      "title": "Mist Before Cream Tote Bag",
+      "rack": "totes",
+      "image": "assets/mist-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1b9310cbddca40a9608",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Mist your skin before cream. Let the minerals settle. on a Natural cotton tote bag.",
+      "description": "The Desert Squirt badge with Mist your skin before cream. Let the minerals settle. on a Natural cotton tote bag."
+    },
+    {
+      "id": "lockup-mug",
+      "name": "Desert Squirt Dry-Climate Botanical Toner Mug",
+      "title": "Desert Squirt Dry-Climate Botanical Toner Mug",
+      "rack": "mugs",
+      "image": "assets/lockup-mug.jpg",
+      "price": "$6.99",
+      "proposed_price": "$6.99",
+      "base_cost": "$5.03",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "11oz"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1bc4638a86b7a098ded",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with the Desert Squirt wordmark, Dry-climate botanical toner and Thorny Toad Southwest on an 11oz ceramic mug.",
+      "description": "The Desert Squirt badge with the Desert Squirt wordmark, Dry-climate botanical toner and Thorny Toad Southwest on an 11oz ceramic mug."
+    },
+    {
+      "id": "badge-sticker",
+      "name": "Desert Squirt Badge Holographic Sticker",
+      "title": "Desert Squirt Badge Holographic Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-sticker.jpg",
+      "price": "$7.99",
+      "proposed_price": "$7.99",
+      "base_cost": "$6.13",
+      "colors": [
+        "Holographic"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "5\" x 5\""
+      ],
+      "blank": "Holographic",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1bf862bb224860fe988",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge as a holographic die cut sticker. 3, 4 and 5 inch.",
+      "description": "The Desert Squirt badge as a holographic die cut sticker. 3, 4 and 5 inch."
+    },
+    {
+      "id": "badge-kiss-sticker",
+      "name": "Desert Squirt Badge Sticker",
+      "title": "Desert Squirt Badge Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-kiss-sticker.jpg",
+      "price": "$2.99",
+      "proposed_price": "$2.99",
+      "base_cost": "$2.32",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "6\" x 6\""
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1c2e5eb192e2b03d3d7",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge as a kiss cut sticker. 3, 4 and 6 inch.",
+      "description": "The Desert Squirt badge as a kiss cut sticker. 3, 4 and 6 inch."
+    },
+    {
+      "id": "four-jobs-poster",
+      "name": "Four Jobs, Four Jars Poster",
+      "title": "Four Jobs, Four Jars Poster",
+      "rack": "posters",
+      "image": "assets/four-jobs-poster.jpg",
+      "price": "$13.99",
+      "proposed_price": "$13.99",
+      "base_cost": "$10.62",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 18\"",
+        "18\" x 24\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1c8310cbddca40a961c",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Four jobs, four jars and For skin that's been parched. as a matte poster. 12 x 18 and 18 x 24 inch.",
+      "description": "The Desert Squirt badge with Four jobs, four jars and For skin that's been parched. as a matte poster. 12 x 18 and 18 x 24 inch."
+    },
+    {
+      "id": "drought-poster",
+      "name": "Desert Squirt For The Drought Poster",
+      "title": "Desert Squirt For The Drought Poster",
+      "rack": "posters",
+      "image": "assets/drought-poster.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.97",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 16\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1ceb9b7b5d2d30320cb",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Desert Squirt for the drought. Loved in Texas, Arizona, New Mexico. as a matte poster. 12 x 16 inch.",
+      "description": "The Desert Squirt badge with Desert Squirt for the drought. Loved in Texas, Arizona, New Mexico. as a matte poster. 12 x 16 inch."
+    },
+    {
+      "id": "mist-pouch",
+      "name": "Mist Before Cream Zipper Pouch",
+      "title": "Mist Before Cream Zipper Pouch",
+      "rack": "pouches",
+      "image": "assets/mist-pouch.jpg",
+      "price": "$8.99",
+      "proposed_price": "$8.99",
+      "base_cost": "$6.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "8.3\" x 7.8\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1d170fd2aa5c708549d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt badge with Mist your skin before cream. Let the minerals settle. on a zipper accessory pouch.",
+      "description": "The Desert Squirt badge with Mist your skin before cream. Let the minerals settle. on a zipper accessory pouch."
+    },
+    {
+      "id": "wordmark-journal",
+      "name": "Desert Squirt Wordmark Journal",
+      "title": "Desert Squirt Wordmark Journal",
+      "rack": "journals",
+      "image": "assets/wordmark-journal.jpg",
+      "price": "$11.99",
+      "proposed_price": "$11.99",
+      "base_cost": "$9.52",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a1d516062447b00515eb",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Desert Squirt wordmark with Dry-climate botanical toner and For skin that's been parched. on a hardcover blank journal.",
+      "description": "The Desert Squirt wordmark with Dry-climate botanical toner and For skin that's been parched. on a hardcover blank journal."
     }
   ]
 }
