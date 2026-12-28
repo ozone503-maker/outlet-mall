@@ -103,7 +103,7 @@
     "name": "Thorny Toad Toner Warehouse",
     "path": "/units/thorny-toad/",
     "image": "/assets/thorny-toad.jpg",
-    "description": "Face Juice: Hawaiʻi small-batch botanical facial toner. Five plants, four principles.",
+    "description": "Face Juice: Hawai\u02bbi small-batch botanical facial toner. Five plants, four principles.",
     "district": "main",
     "status": "open"
   },
@@ -111,7 +111,7 @@
     "id": "thorny-toad-merch",
     "name": "Thorny Toad Merch",
     "path": "/units/thorny-toad-merch/",
-    "image": "/assets/doors/thorny-toad-merch.svg",
+    "image": "/assets/doors/thorny-toad-merch.jpg",
     "description": "Next door to the toner warehouse. Racks for jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "main",
     "status": "open"
@@ -120,7 +120,7 @@
     "id": "moon-tea",
     "name": "Moon Tea",
     "path": "/units/moon-tea/",
-    "image": "/assets/doors/moon-tea.svg",
+    "image": "/assets/doors/moon-tea.jpg",
     "description": "Evening botanical toner. Six plants, misted on after the night wash. Face Juice's evening twin.",
     "district": "main",
     "status": "open"
@@ -129,7 +129,7 @@
     "id": "moon-tea-merch",
     "name": "Moon Tea Merch",
     "path": "/units/moon-tea-merch/",
-    "image": "/assets/doors/moon-tea-merch.svg",
+    "image": "/assets/doors/moon-tea-merch.jpg",
     "description": "Moon Tea colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "main",
     "status": "open"
@@ -138,7 +138,7 @@
     "id": "desert-squirt",
     "name": "Desert Squirt",
     "path": "/units/desert-squirt/",
-    "image": "/assets/doors/desert-squirt.svg",
+    "image": "/assets/doors/desert-squirt.jpg",
     "description": "For skin that's been parched. The dry-climate toner, on its way back to the fridge.",
     "district": "main",
     "status": "open"
@@ -147,7 +147,7 @@
     "id": "desert-squirt-merch",
     "name": "Desert Squirt Merch",
     "path": "/units/desert-squirt-merch/",
-    "image": "/assets/doors/desert-squirt-merch.svg",
+    "image": "/assets/doors/desert-squirt-merch.jpg",
     "description": "Southwest colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "main",
     "status": "open"
@@ -165,7 +165,7 @@
     "id": "lava-guava-merch",
     "name": "Lava-Guava Merch",
     "path": "/units/lava-guava-merch/",
-    "image": "/assets/doors/lava-guava-merch.svg",
+    "image": "/assets/doors/lava-guava-merch.jpg",
     "description": "Bomb Balm colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "main",
     "status": "open"
@@ -183,7 +183,7 @@
     "id": "fpx-merch",
     "name": "FPX Merch",
     "path": "/units/fpx-merch/",
-    "image": "/assets/doors/fpx-merch.svg",
+    "image": "/assets/doors/fpx-merch.jpg",
     "description": "Starfruit gold on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "main",
     "status": "open"
@@ -192,7 +192,7 @@
     "id": "monkey-jockey-store",
     "name": "Monkey Jockey",
     "path": "/units/monkey-jockey-store/",
-    "image": "/assets/doors/monkey-jockey-store.svg",
+    "image": "/assets/doors/monkey-jockey-store.jpg",
     "description": "Digital rescue dog racing on a volcano. Eight rescue dogs, eight riders, Kudoken prizes.",
     "district": "entertainment",
     "status": "open"
@@ -201,26 +201,26 @@
     "id": "monkey-jockey-merch",
     "name": "Monkey Jockey Merch",
     "path": "/units/monkey-jockey-merch/",
-    "image": "/assets/doors/monkey-jockey-merch.svg",
+    "image": "/assets/doors/monkey-jockey-merch.jpg",
     "description": "Monkey Jockey colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "entertainment",
     "status": "open"
   },
   {
     "id": "fly-hawaii-store",
-    "name": "Fly Hawaiʻi",
+    "name": "Fly Hawai\u02bbi",
     "path": "/units/fly-hawaii-store/",
-    "image": "/assets/doors/fly-hawaii-store.svg",
+    "image": "/assets/doors/fly-hawaii-store.jpg",
     "description": "Pilot a delivery saucer over the real Big Island. Starring Mystery Drone Pilot.",
     "district": "entertainment",
     "status": "open"
   },
   {
     "id": "fly-hawaii-merch",
-    "name": "Fly Hawaiʻi Merch",
+    "name": "Fly Hawai\u02bbi Merch",
     "path": "/units/fly-hawaii-merch/",
-    "image": "/assets/doors/fly-hawaii-merch.svg",
-    "description": "Fly Hawaiʻi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
+    "image": "/assets/doors/fly-hawaii-merch.jpg",
+    "description": "Fly Hawai\u02bbi colours on jackets, sweatsuits, hats, hoodies and jerseys.",
     "district": "entertainment",
     "status": "open"
   },
@@ -435,7 +435,7 @@
     "id": "rosemary-tarot",
     "name": "Rosemary Tarot",
     "path": "https://ozone503-maker.github.io/rosemary-tarot/",
-    "image": "/assets/doors/rosemary-tarot.svg",
+    "image": "/assets/doors/rosemary-tarot.jpg",
     "description": "Shuffle your own cards. First reading free, then 25 Kudoken. The Fruity Puppy Tarot, read by Rosemary.",
     "district": "retail",
     "status": "open"
@@ -444,7 +444,7 @@
     "id": "future-ancients",
     "name": "Future Ancients",
     "path": "https://ozone503-maker.github.io/future-ancients/",
-    "image": "/assets/doors/future-ancients.svg",
+    "image": "/assets/doors/future-ancients.jpg",
     "description": "Metaphysical gear and Official Witch Gear. Almost a head shop, right next door to Rosemary.",
     "district": "retail",
     "status": "open"
@@ -453,14 +453,14 @@
     "id": "singularity-shops",
     "name": "The Singularity Shops",
     "path": "https://ozone503-maker.github.io/singularity-shops/",
-    "image": "/assets/doors/singularity-shops.svg",
+    "image": "/assets/doors/singularity-shops.jpg",
     "description": "Hard core end of the world. Twilight Zone, branded physics, open across all timelines.",
     "district": "retail",
     "status": "open"
   },
   {
     "id": "fish-hawaii-store",
-    "name": "Fish Hawaiʻi Store",
+    "name": "Fish Hawai\u02bbi Store",
     "path": "/units/fish-hawaii-store/",
     "image": "/units/arcade/assets/logos/fish-hawaii.webp",
     "description": "Gear for the ledge at Ka Lae. Cast, set the hook, fight it in, then wear the story home.",
@@ -561,7 +561,7 @@
     "id": "virtual-zoo",
     "name": "Virtual Zoo",
     "path": "/units/virtual-zoo/",
-    "image": "/assets/doors/virtual-zoo.svg",
+    "image": "/assets/doors/virtual-zoo.jpg",
     "description": "Quiet windows into ethical zoos and sanctuaries worldwide. Art, notes, and live links. No cages.",
     "district": "entertainment",
     "status": "open"
