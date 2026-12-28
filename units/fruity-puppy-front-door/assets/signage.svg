@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<rect width="800" height="520" fill="#0b2021"/>
+<rect x="26" y="26" width="748" height="468" rx="26" fill="none" stroke="#38f8ff" stroke-width="7"/>
+<rect x="48" y="48" width="704" height="424" rx="18" fill="none" stroke="#ff463f" stroke-width="2" opacity="0.55"/>
+<circle cx="400" cy="105" r="30" fill="none" stroke="#38f8ff" stroke-width="6"/>
+<circle cx="400" cy="105" r="11" fill="#38f8ff"/>
+<text x="400" y="189" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="62" fill="#38f8ff"><tspan x="400" dy="0">FRUITY PUPPY FRONT</tspan><tspan x="400" dy="72">DOOR</tspan></text>
+<text x="400" y="392" text-anchor="middle" font-family="Verdana,sans-serif" font-size="21" letter-spacing="3" fill="#ffffff">THE FRONT DOOR TO THE WHOLE TOWN</text>
+<text x="400" y="442" text-anchor="middle" font-family="Verdana,sans-serif" font-size="19" letter-spacing="7" fill="#38f8ff">OUTLET MALL</text>
+</svg>

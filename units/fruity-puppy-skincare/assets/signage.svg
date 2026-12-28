@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+<rect width="800" height="520" fill="#0b1121"/>
+<rect x="26" y="26" width="748" height="468" rx="26" fill="none" stroke="#ff7eb6" stroke-width="7"/>
+<rect x="48" y="48" width="704" height="424" rx="18" fill="none" stroke="#ffcc3f" stroke-width="2" opacity="0.55"/>
+<circle cx="400" cy="105" r="30" fill="none" stroke="#ff7eb6" stroke-width="6"/>
+<circle cx="400" cy="105" r="11" fill="#ff7eb6"/>
+<text x="400" y="189" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" font-size="62" fill="#ff7eb6"><tspan x="400" dy="0">FRUITY PUPPY</tspan><tspan x="400" dy="72">SKINCARE</tspan></text>
+<text x="400" y="392" text-anchor="middle" font-family="Verdana,sans-serif" font-size="21" letter-spacing="3" fill="#ffffff">HANDMADE BIOLOGICAL SKIN CREAM, COLD-EXTRACTED AND REFRIGE</text>
+<text x="400" y="442" text-anchor="middle" font-family="Verdana,sans-serif" font-size="19" letter-spacing="7" fill="#ff7eb6">OUTLET MALL</text>
+</svg>
