@@ -65,6 +65,42 @@
       "name": "Jerseys",
       "slots": 3,
       "wall": "right"
+    },
+    {
+      "id": "totes",
+      "name": "Totes",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "mugs",
+      "name": "Mugs",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "stickers",
+      "name": "Stickers",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "posters",
+      "name": "Posters",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "pouches",
+      "name": "Pouches",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "journals",
+      "name": "Journals",
+      "slots": 3,
+      "wall": "right"
     }
   ],
   "products": [
@@ -147,6 +183,742 @@
       "status": "available",
       "buy_url": "https://www.fruitypuppy.com/store/product/mall-moon-tea-beanie",
       "blurb": "Evening botanical toner."
+    },
+    {
+      "id": "badge-tee",
+      "name": "Moon Tea Polish Potion Badge Tee",
+      "title": "Moon Tea Polish Potion Badge Tee",
+      "rack": "tees",
+      "image": "assets/badge-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329cbb862bb224860fe55d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "six-plants-tee",
+      "name": "Six Plants Brewed Cold Tee",
+      "title": "Six Plants Brewed Cold Tee",
+      "rack": "tees",
+      "image": "assets/six-plants-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "Soft Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Soft Cream",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329cce2dfa42346205de0d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with Six plants, brewed cold. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with Six plants, brewed cold. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "night-shift-tee",
+      "name": "The Night Shift Tee",
+      "title": "The Night Shift Tee",
+      "rack": "tees",
+      "image": "assets/night-shift-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Ivory",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329cd8862bb224860fe573",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with The night shift. Face Juice's evening twin. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with The night shift. Face Juice's evening twin. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL."
+    },
+    {
+      "id": "evening-twin-tee",
+      "name": "Face Juice Evening Twin Tee",
+      "title": "Face Juice Evening Twin Tee",
+      "rack": "tees",
+      "image": "assets/evening-twin-tee.jpg",
+      "price": "$14.99",
+      "proposed_price": "$14.99",
+      "base_cost": "$11.77",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329ce067a290d24f01cb4d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with Face Juice's evening twin. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with Face Juice's evening twin. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL."
+    },
+    {
+      "id": "botanicals-tee",
+      "name": "Six Plants In The Pot Tee",
+      "title": "Six Plants In The Pot Tee",
+      "rack": "tees",
+      "image": "assets/botanicals-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329ce9862bb224860fe58d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with the six plants in the pot: blackberry leaf, orange peel, green tea, spearmint, cranberry hibiscus shoots, filtered aloe pulp printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with the six plants in the pot: blackberry leaf, orange peel, green tea, spearmint, cranberry hibiscus shoots, filtered aloe pulp printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "aftersun-long-sleeve",
+      "name": "Moon Tea After Sun Long Sleeve Tee",
+      "title": "Moon Tea After Sun Long Sleeve Tee",
+      "rack": "tees",
+      "image": "assets/aftersun-long-sleeve.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.25",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329cf0b9b7b5d2d3031db5",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Moon Tea, Evening botanical toner, with After sun, sweat, or a long day. and Six plants, brewed cold. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL.",
+      "description": "Moon Tea, Evening botanical toner, with After sun, sweat, or a long day. and Six plants, brewed cold. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-tank",
+      "name": "Moon Tea Wordmark Tank",
+      "title": "Moon Tea Wordmark Tank",
+      "rack": "tees",
+      "image": "assets/wordmark-tank.jpg",
+      "price": "$21.99",
+      "proposed_price": "$21.99",
+      "base_cost": "$16.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329cf667a290d24f01cb6d",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea wordmark with Evening botanical toner, The night shift, and Six plants, brewed cold. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL.",
+      "description": "The Moon Tea wordmark with Evening botanical toner, The night shift, and Six plants, brewed cold. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL."
+    },
+    {
+      "id": "six-plants-hoodie",
+      "name": "Six Plants Brewed Cold Hoodie",
+      "title": "Six Plants Brewed Cold Hoodie",
+      "rack": "hoodies",
+      "image": "assets/six-plants-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329cf9310cbddca40a92a1",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with Six plants, brewed cold. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with Six plants, brewed cold. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "night-shift-hoodie",
+      "name": "The Night Shift Hoodie",
+      "title": "The Night Shift Hoodie",
+      "rack": "hoodies",
+      "image": "assets/night-shift-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329cfde5eb192e2b03d0b5",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with The night shift. Face Juice's evening twin. printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with The night shift. Face Juice's evening twin. printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "evening-twin-crewneck",
+      "name": "Face Juice Evening Twin Crewneck",
+      "title": "Face Juice Evening Twin Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/evening-twin-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.61",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d00e5eb192e2b03d0b8",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with Face Juice's evening twin. printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with Face Juice's evening twin. printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "botanicals-crewneck",
+      "name": "Six Plants In The Pot Crewneck",
+      "title": "Six Plants In The Pot Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/botanicals-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.63",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d04c2845773da031b53",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with the six plants in the pot: blackberry leaf, orange peel, green tea, spearmint, cranberry hibiscus shoots, filtered aloe pulp on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with the six plants in the pot: blackberry leaf, orange peel, green tea, spearmint, cranberry hibiscus shoots, filtered aloe pulp on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-zip-hoodie",
+      "name": "Moon Tea Wordmark Zip Hoodie",
+      "title": "Moon Tea Wordmark Zip Hoodie",
+      "rack": "jackets",
+      "image": "assets/wordmark-zip-hoodie.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.27",
+      "colors": [
+        "Sport Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sport Grey",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d084638a86b7a098b47",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea wordmark with Evening botanical toner and Six plants, brewed cold. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL.",
+      "description": "The Moon Tea wordmark with Evening botanical toner and Six plants, brewed cold. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-windbreaker",
+      "name": "Moon Tea Polish Potion Badge Windbreaker",
+      "title": "Moon Tea Polish Potion Badge Windbreaker",
+      "rack": "jackets",
+      "image": "assets/badge-windbreaker.jpg",
+      "price": "$45.99",
+      "proposed_price": "$45.99",
+      "base_cost": "$36.58",
+      "colors": [
+        "White Camo"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White Camo",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d0bc2845773da031b5b",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-sweatpants",
+      "name": "Moon Tea Polish Potion Sweatpants",
+      "title": "Moon Tea Polish Potion Sweatpants",
+      "rack": "sweatsuits",
+      "image": "assets/badge-sweatpants.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.63",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d11c2845773da031b65",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with Moon Tea Polish Potion and Six plants, brewed cold. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL.",
+      "description": "The Moon Tea Polish Potion badge with Moon Tea Polish Potion and Six plants, brewed cold. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL."
+    },
+    {
+      "id": "lockup-dad-cap",
+      "name": "Moon Tea Evening Botanical Toner Dad Cap",
+      "title": "Moon Tea Evening Botanical Toner Dad Cap",
+      "rack": "hats",
+      "image": "assets/lockup-dad-cap.jpg",
+      "price": "$20.99",
+      "proposed_price": "$20.99",
+      "base_cost": "$16.12",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d18c2845773da031b6f",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with the Moon Tea wordmark, Evening botanical toner and The night shift printed on the front of a White dad cap.",
+      "description": "The Moon Tea Polish Potion badge with the Moon Tea wordmark, Evening botanical toner and The night shift printed on the front of a White dad cap."
+    },
+    {
+      "id": "wordmark-bucket-hat",
+      "name": "Moon Tea Wordmark Bucket Hat",
+      "title": "Moon Tea Wordmark Bucket Hat",
+      "rack": "hats",
+      "image": "assets/wordmark-bucket-hat.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.05",
+      "colors": [
+        "Bone"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "Bone",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d1bc5175dd28309376c",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea wordmark with Evening botanical toner and Six plants, brewed cold. printed on the front of a Bone bucket hat.",
+      "description": "The Moon Tea wordmark with Evening botanical toner and Six plants, brewed cold. printed on the front of a Bone bucket hat."
+    },
+    {
+      "id": "wordmark-beanie",
+      "name": "Moon Tea Evening Botanical Toner Cuffed Beanie",
+      "title": "Moon Tea Evening Botanical Toner Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/wordmark-beanie.jpg",
+      "price": "$19.99",
+      "proposed_price": "$19.99",
+      "base_cost": "$15.26",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d21310cbddca40a92cf",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Moon Tea, Evening botanical toner in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie.",
+      "description": "Moon Tea, Evening botanical toner in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie."
+    },
+    {
+      "id": "six-plants-tote",
+      "name": "Six Plants Brewed Cold Tote Bag",
+      "title": "Six Plants Brewed Cold Tote Bag",
+      "rack": "totes",
+      "image": "assets/six-plants-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d24c5175dd283093776",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with Six plants, brewed cold. on a Natural cotton tote bag.",
+      "description": "The Moon Tea Polish Potion badge with Six plants, brewed cold. on a Natural cotton tote bag."
+    },
+    {
+      "id": "night-wash-tote",
+      "name": "After The Night Wash Tote Bag",
+      "title": "After The Night Wash Tote Bag",
+      "rack": "totes",
+      "image": "assets/night-wash-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d2d310cbddca40a92d9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with After the night wash. Before cream. on a Natural cotton tote bag.",
+      "description": "The Moon Tea Polish Potion badge with After the night wash. Before cream. on a Natural cotton tote bag."
+    },
+    {
+      "id": "lockup-mug",
+      "name": "Moon Tea Evening Botanical Toner Mug",
+      "title": "Moon Tea Evening Botanical Toner Mug",
+      "rack": "mugs",
+      "image": "assets/lockup-mug.jpg",
+      "price": "$6.99",
+      "proposed_price": "$6.99",
+      "base_cost": "$5.03",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "11oz"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d2f310cbddca40a92df",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with the Moon Tea wordmark, Evening botanical toner and The night shift on an 11oz ceramic mug.",
+      "description": "The Moon Tea Polish Potion badge with the Moon Tea wordmark, Evening botanical toner and The night shift on an 11oz ceramic mug."
+    },
+    {
+      "id": "badge-sticker",
+      "name": "Moon Tea Polish Potion Holographic Sticker",
+      "title": "Moon Tea Polish Potion Holographic Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-sticker.jpg",
+      "price": "$7.99",
+      "proposed_price": "$7.99",
+      "base_cost": "$6.13",
+      "colors": [
+        "Holographic"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "5\" x 5\""
+      ],
+      "blank": "Holographic",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d3316062447b005126e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge as a holographic die cut sticker. 3, 4 and 5 inch.",
+      "description": "The Moon Tea Polish Potion badge as a holographic die cut sticker. 3, 4 and 5 inch."
+    },
+    {
+      "id": "badge-kiss-sticker",
+      "name": "Moon Tea Polish Potion Sticker",
+      "title": "Moon Tea Polish Potion Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-kiss-sticker.jpg",
+      "price": "$2.99",
+      "proposed_price": "$2.99",
+      "base_cost": "$2.32",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "6\" x 6\""
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d36c5175dd283093789",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge as a kiss cut sticker. 3, 4 and 6 inch.",
+      "description": "The Moon Tea Polish Potion badge as a kiss cut sticker. 3, 4 and 6 inch."
+    },
+    {
+      "id": "botanicals-poster",
+      "name": "Six Plants In The Pot Poster",
+      "title": "Six Plants In The Pot Poster",
+      "rack": "posters",
+      "image": "assets/botanicals-poster.jpg",
+      "price": "$13.99",
+      "proposed_price": "$13.99",
+      "base_cost": "$10.62",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 18\"",
+        "18\" x 24\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d3e862bb224860fe5e0",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with the six plants in the pot and Six plants, brewed cold. as a matte poster. 12 x 18 and 18 x 24 inch.",
+      "description": "The Moon Tea Polish Potion badge with the six plants in the pot and Six plants, brewed cold. as a matte poster. 12 x 18 and 18 x 24 inch."
+    },
+    {
+      "id": "night-shift-poster",
+      "name": "The Night Shift Poster",
+      "title": "The Night Shift Poster",
+      "rack": "posters",
+      "image": "assets/night-shift-poster.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.97",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 16\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d45b9b7b5d2d3031de9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with The night shift. Face Juice's evening twin. as a matte poster. 12 x 16 inch.",
+      "description": "The Moon Tea Polish Potion badge with The night shift. Face Juice's evening twin. as a matte poster. 12 x 16 inch."
+    },
+    {
+      "id": "night-wash-pouch",
+      "name": "After The Night Wash Zipper Pouch",
+      "title": "After The Night Wash Zipper Pouch",
+      "rack": "pouches",
+      "image": "assets/night-wash-pouch.jpg",
+      "price": "$8.99",
+      "proposed_price": "$8.99",
+      "base_cost": "$6.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "8.3\" x 7.8\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d492d7dc8fcef051ff5",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea Polish Potion badge with After the night wash. Before cream. on a zipper accessory pouch.",
+      "description": "The Moon Tea Polish Potion badge with After the night wash. Before cream. on a zipper accessory pouch."
+    },
+    {
+      "id": "wordmark-journal",
+      "name": "Moon Tea Wordmark Journal",
+      "title": "Moon Tea Wordmark Journal",
+      "rack": "journals",
+      "image": "assets/wordmark-journal.jpg",
+      "price": "$11.99",
+      "proposed_price": "$11.99",
+      "base_cost": "$9.52",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329d4c2d7dc8fcef051ffb",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Moon Tea wordmark with Evening botanical toner and Six plants, brewed cold. on a hardcover blank journal.",
+      "description": "The Moon Tea wordmark with Evening botanical toner and Six plants, brewed cold. on a hardcover blank journal."
     }
   ]
 }
