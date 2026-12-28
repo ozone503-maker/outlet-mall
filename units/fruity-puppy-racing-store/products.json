@@ -1,12 +1,16 @@
 {
-  "note": "Fruity Puppy Racing store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "note": "Fruity Puppy Racing store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
       "title": "Fruity Puppy Racing Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/fZu7sL4FJ6gN0cNcW2eZ20x",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3239a01f3312e91c0aad3e",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-fruity-puppy-racing-tee",
+      "blank": "Natural"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Checkered Fruit Sticker",
+      "title": "Fruity Puppy Racing Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/5kQ8wPfkn8oV4t3cW2eZ20y",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3239aa14f424a77203468c",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-fruity-puppy-racing-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

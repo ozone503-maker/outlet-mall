@@ -1,12 +1,16 @@
 {
-  "note": "Ipo's Big Trip store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "note": "Ipo's Big Trip store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
       "title": "Ipo's Big Trip Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/6oU5kDc8b8oVaRr09geZ20t",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b32397da2207fd3ec0d608d",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-ipos-big-trip-tee",
+      "blank": "Soft Cream"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Ipo Holo Sticker",
+      "title": "Ipo's Big Trip Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/cNieVd8VZcFbcZz8FMeZ20u",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b323987bcf715149b06eee4",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-ipos-big-trip-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

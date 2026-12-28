@@ -1,12 +1,16 @@
 {
-  "note": "Monkey Jockey store catalog. Merch bot: Printify drafts from exact game art, fill checkout_link (Stripe). Prices follow Jessie's approved merch pattern, final word his.",
+  "note": "Monkey Jockey store catalog. Merch bot: Printify drafts from exact game art, fill checkout_link (Stripe). Prices follow Jessie's approved merch pattern, final word his. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
       "title": "Monkey Jockey Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/14A14n5JN0Wt5x79JQeZ20h",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3238ef254af608fb00be0f",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-monkey-jockey-tee",
+      "blank": "Natural"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Penny Holo Sticker",
+      "title": "Monkey Jockey Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/00wfZhgor7kR5x7g8eeZ20i",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3238f81f3312e91c0aacd0",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-monkey-jockey-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

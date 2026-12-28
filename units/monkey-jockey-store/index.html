@@ -102,6 +102,11 @@
       <span class="hangers" aria-hidden="true"><i></i><i></i><i></i></span>
     </a>
   </div>
+
+  <section class="bk-sec" id="game-merch">
+    <div class="bk-h"><h2>Game merch</h2><span>Tee and holographic sticker</span></div>
+    <div class="bk-grid" id="game-merch-grid"></div>
+  </section>
 </main>
 
 <p class="bk-fine">Facts and art from the game's own site. Made by Kudoken and BROBOTS Space Factory.</p>
@@ -117,5 +122,17 @@
 <script src="/hallway.js" defer></script>
 <script src="/mall.js" defer></script>
 <script src="/units/_brand-kit/brand-kit.js" defer></script>
+
+<script>
+fetch('products.json').then(r=>r.json()).then(cat=>{
+  const grid=document.getElementById('game-merch-grid');
+  if(!grid) return;
+  grid.innerHTML=cat.products.map(p=>{
+    const img=p.image?`<img src="${p.image}" alt="" style="width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px">`:'';
+    const buy=p.checkout_link?`<a class="bk-btn" href="${p.checkout_link}">Buy now</a>`:`<span class="bk-note">Opening soon</span>`;
+    return `<article class="bk-tile">${img}<figcaption style="display:block;padding:10px 4px 4px"><b>${p.title}</b><span style="display:block;margin:4px 0 10px">${p.price||''}</span>${buy}</figcaption></article>`;
+  }).join('');
+}).catch(()=>{});
+</script>
 </body>
 </html>

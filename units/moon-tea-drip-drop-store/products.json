@@ -1,12 +1,16 @@
 {
-  "note": "Moon Tea Drip Drop store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "note": "Moon Tea Drip Drop store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
-      "title": "Drip Drop Tee",
+      "title": "Moon Tea Drip Drop Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/eVq00j1tx34B9Nn7BIeZ20v",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b32398d6c54c3a7b40a2923",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-moon-tea-drip-drop-tee",
+      "blank": "White"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Droplet Holo Sticker",
+      "title": "Moon Tea Drip Drop Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/bJe7sLa03cFb4t39JQeZ20w",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b32399a14f424a772034689",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-moon-tea-drip-drop-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

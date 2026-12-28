@@ -35,7 +35,7 @@ button.live{background:var(--accent);color:#111;cursor:pointer}
 </main><script>
 fetch('products.json').then(r=>r.json()).then(cat=>{
  document.getElementById('grid').innerHTML=cat.products.map(p=>`
-  <div class="card"><h3>${p.title}</h3><p>${p.price||'Opening soon'}</p>
+  <div class="card">${p.image?`<img src="${p.image}" alt="${p.title}" style="width:100%;aspect-ratio:1;object-fit:contain;border-radius:12px;background:#fff;margin:0 0 10px">`:''}<h3>${p.title}</h3><p>${p.price||'Opening soon'}</p>
   <button class="${p.checkout_link?'live':''}" ${p.checkout_link?`onclick="location.href='${p.checkout_link}'"`:'disabled'}>
   ${p.checkout_link?'Buy now':'Opening soon'}</button></div>`).join('');
 }).catch(()=>{});

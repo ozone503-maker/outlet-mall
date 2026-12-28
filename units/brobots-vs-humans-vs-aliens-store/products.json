@@ -1,12 +1,16 @@
 {
-  "note": "Brobots vs Humans vs Aliens store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "note": "Brobots vs Humans vs Aliens store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
-      "title": "Main Event Tee",
+      "title": "Brobots vs Humans vs Aliens Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/3cI00ja03eNj9Nne06eZ20B",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3239c476920774810a710d",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-brobots-vs-humans-vs-aliens-tee",
+      "blank": "White"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Belt Holo Sticker",
+      "title": "Brobots vs Humans vs Aliens Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/14AcN55JN7kR2kV4pweZ20C",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3239ce14f424a7720346b2",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-brobots-vs-humans-vs-aliens-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

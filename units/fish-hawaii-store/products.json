@@ -1,12 +1,16 @@
 {
-  "note": "Fish Hawai\u02bbi store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "note": "Fish Hawaiʻi store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
-      "title": "Ka Lae Ledge Tee",
+      "title": "Fish Hawaiʻi Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/14AdR94FJ8oVe3D8FMeZ20j",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3238ff76920774810a70af",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-fish-hawaii-tee",
+      "blank": "White"
     },
     {
       "slot": "ulua-hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "\u02bb\u014cpae Holo Sticker",
+      "title": "Fish Hawaiʻi Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/8x29AT1txfRnf7He06eZ20k",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b32390b76920774810a70b7",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-fish-hawaii-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

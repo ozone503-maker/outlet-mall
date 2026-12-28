@@ -1,12 +1,16 @@
 {
-  "note": "Fly Hawai\u02bbi store catalog. Merch bot: Printify drafts from exact game art, fill checkout_link (Stripe). Prices follow Jessie's approved merch pattern, final word his.",
+  "note": "Fly Hawaiʻi store catalog. Merch bot: Printify drafts from exact game art, fill checkout_link (Stripe). Prices follow Jessie's approved merch pattern, final word his. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
-      "title": "Fly Hawai\u02bbi Tee",
+      "title": "Fly Hawaiʻi Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/00weVdfkn48Fe3DcW2eZ20l",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b32391014f424a77203464b",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-fly-hawaii-tee",
+      "blank": "White"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Mystery Drone Holo Sticker",
+      "title": "Fly Hawaiʻi Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/9B6dR95JNdJf2kVg8eeZ20m",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b323919bcf715149b06ee90",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-fly-hawaii-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

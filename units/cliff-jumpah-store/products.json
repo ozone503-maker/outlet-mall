@@ -1,12 +1,16 @@
 {
-  "note": "Big Ass Cliff Jumpah store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "note": "Big Ass Cliff Jumpah store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
-      "title": "Send It Tee",
+      "title": "Big Ass Cliff Jumpah Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/7sYbJ10ptdJf4t38FMeZ20n",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b323935507a5f886a04d086",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-cliff-jumpah-tee",
+      "blank": "Soft Cream"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Stick The Landing Sticker",
+      "title": "Big Ass Cliff Jumpah Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/6oUdR9fkn5cJ5x79JQeZ20o",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b32394d70f646c6f80ac05e",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-cliff-jumpah-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }

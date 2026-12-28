@@ -1,12 +1,16 @@
 {
-  "note": "Kudoken Shinobi store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon.",
+  "note": "Kudoken Shinobi store catalog. Merch bot: build Printify drafts from the exact game logo and art, fill checkout_link (Stripe) per product. Prices follow Jessie's approved merch pattern and wait on his final word. Empty checkout_link shows Opening soon. Flagship tee and holographic sticker are wired with live Stripe checkout links and mockups. Other themed slots stay Opening soon until those pieces are built.",
   "products": [
     {
       "slot": "flagship-tee",
-      "title": "Shinobi Reels Tee",
+      "title": "Kudoken Shinobi Tee",
       "price": "$17.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/fZucN5dcfeNj6BbcW2eZ20F",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3239edbcf715149b06ef08",
+      "image": "assets/tee.jpg",
+      "sku": "arcade-kudoken-shinobi-tee",
+      "blank": "White"
     },
     {
       "slot": "hoodie",
@@ -52,10 +56,14 @@
     },
     {
       "slot": "sticker",
-      "title": "Shuriken Holo Sticker",
+      "title": "Kudoken Shinobi Holographic Sticker",
       "price": "$8.99",
-      "checkout_link": "",
-      "fulfillment": "printify"
+      "checkout_link": "https://buy.stripe.com/8x2dR97RV9sZf7Hf4aeZ20G",
+      "fulfillment": "printify",
+      "printify_draft_id": "6b3239f833db0177e10f7e11",
+      "image": "assets/sticker.jpg",
+      "sku": "arcade-kudoken-shinobi-sticker",
+      "blank": "Holographic die cut, 4 / 5 / 6 in"
     }
   ]
 }
