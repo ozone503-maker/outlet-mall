@@ -4,13 +4,18 @@ Image-first unit. Layout keys off aspect ratio: wide viewports (desktop and a
 phone held sideways) get the full-bleed treatment, portrait gets a single column.
 
 ## Files
-- `index.html` — the room
-- `arcade.css` — unit styling, inherits tokens from `/outletmall/mall.css`
-- `arcade.js` — behaviour
-- `reels.js` / `reels.css` — the Kudoken Reels cabinet. Plays the live Fruity Puppy reel game
-  (repo `ozone503-maker/reel-engine`) in a frame on the floor. Its address is `GAME_URL` at the
-  top of `reels.js`; the game loads only when someone taps to play.
-- `assets/` — 20 video, 2 audio, 20 image
+- `index.html` - the room
+- `arcade.css` - unit styling, inherits tokens from `/outletmall/mall.css`
+- `arcade.js` - behaviour
+- `cabinets.js` / `cabinets.css` - the Modern cabinets and the Slot machine wall. Both are drawn
+  from the `MODERN` and `SLOTS` lists at the top of `cabinets.js`. To add a game, copy one entry
+  and change its name, live address, attract picture, blurb and glow colour. Each game loads in
+  its cabinet only when someone taps the screen. Set `embed: false` if a game ever refuses to
+  run inside a frame; the cabinet then opens it full screen instead.
+- `assets/cabinets/` - attract pictures for the cabinets, taken from each game's own screens
+- `reels.js` / `reels.css` - the earlier single Kudoken Reels cabinet, kept for reference but no
+  longer loaded by `index.html`. Kudoken Reels now sits on the Slot machine wall.
+- `assets/` - 20 video, 2 audio, 20 image
 
 ## Swapping a shot
 Drop a replacement into `assets/` under the same filename. No code change.
