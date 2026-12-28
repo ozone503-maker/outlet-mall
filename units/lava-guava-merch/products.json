@@ -65,6 +65,42 @@
       "name": "Jerseys",
       "slots": 3,
       "wall": "right"
+    },
+    {
+      "id": "totes",
+      "name": "Totes",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "mugs",
+      "name": "Mugs",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "stickers",
+      "name": "Stickers",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "posters",
+      "name": "Posters",
+      "slots": 3,
+      "wall": "right"
+    },
+    {
+      "id": "pouches",
+      "name": "Pouches",
+      "slots": 3,
+      "wall": "counter"
+    },
+    {
+      "id": "journals",
+      "name": "Journals",
+      "slots": 3,
+      "wall": "right"
     }
   ],
   "products": [
@@ -147,6 +183,742 @@
       "status": "available",
       "buy_url": "https://www.fruitypuppy.com/store/product/mall-lava-guava-beanie",
       "blurb": "Heat happens."
+    },
+    {
+      "id": "badge-tee",
+      "name": "Lava-Guava Badge Tee",
+      "title": "Lava-Guava Badge Tee",
+      "rack": "tees",
+      "image": "assets/badge-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a782c5175dd2830940da",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava Bomb Balm badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Lava-Guava Bomb Balm badge on a White Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "parched-tee",
+      "name": "Heat Happens Tee",
+      "title": "Heat Happens Tee",
+      "rack": "tees",
+      "image": "assets/parched-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.85",
+      "colors": [
+        "Soft Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Soft Cream",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a794c5175dd2830940e4",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. on a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "drought-tee",
+      "name": "Lava Meets Guava Tee",
+      "title": "Lava Meets Guava Tee",
+      "rack": "tees",
+      "image": "assets/drought-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Ivory",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7a4310cbddca40a9a35",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL."
+    },
+    {
+      "id": "sibling-tee",
+      "name": "Defunkolate It Tee",
+      "title": "Defunkolate It Tee",
+      "rack": "tees",
+      "image": "assets/sibling-tee.jpg",
+      "price": "$14.99",
+      "proposed_price": "$14.99",
+      "base_cost": "$11.77",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7b5043220c0bc0129d9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Defunkolate it. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Defunkolate it. on a White Gildan 5000 heavy cotton tee. Sizes S to 2XL."
+    },
+    {
+      "id": "four-jobs-tee",
+      "name": "Heat Happens, Bomb Balm Handles The Rest Tee",
+      "title": "Heat Happens, Bomb Balm Handles The Rest Tee",
+      "rack": "tees",
+      "image": "assets/four-jobs-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7c1382225d45209bf1b",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. printed on the back of a Natural Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "mist-long-sleeve",
+      "name": "Lava-Guava Lava Meets Guava Long Sleeve Tee",
+      "title": "Lava-Guava Lava Meets Guava Long Sleeve Tee",
+      "rack": "tees",
+      "image": "assets/mist-long-sleeve.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.25",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7cac5175dd283094103",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Lava-Guava Bomb Balm, with Lava meets guava. Heat meets fruit. and Heat happens. Bomb Balm handles the rest. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL.",
+      "description": "Lava-Guava Bomb Balm, with Lava meets guava. Heat meets fruit. and Heat happens. Bomb Balm handles the rest. in crisp type on a White Bella+Canvas 3501 unisex long sleeve tee. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-tank",
+      "name": "Lava-Guava Wordmark Tank",
+      "title": "Lava-Guava Wordmark Tank",
+      "rack": "tees",
+      "image": "assets/wordmark-tank.jpg",
+      "price": "$21.99",
+      "proposed_price": "$21.99",
+      "base_cost": "$16.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7d0310cbddca40a9a5e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava wordmark with Lava meets guava, small batch, Bomb Balm and Heat happens. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL.",
+      "description": "The Lava-Guava wordmark with Lava meets guava, small batch, Bomb Balm and Heat happens. on a White Bella+Canvas 3480 jersey tank. Sizes S, M, XL and 2XL."
+    },
+    {
+      "id": "parched-hoodie",
+      "name": "Heat Happens Hoodie",
+      "title": "Heat Happens Hoodie",
+      "rack": "hoodies",
+      "image": "assets/parched-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7d3310cbddca40a9a62",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "drought-hoodie",
+      "name": "Lava Meets Guava Hoodie",
+      "title": "Lava Meets Guava Hoodie",
+      "rack": "hoodies",
+      "image": "assets/drought-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7d767a290d24f01d26c",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "sibling-crewneck",
+      "name": "Defunkolate It Crewneck",
+      "title": "Defunkolate It Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/sibling-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.61",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7db862bb224860fef11",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Defunkolate it. printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Defunkolate it. printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "four-jobs-crewneck",
+      "name": "Heat Happens, Bomb Balm Handles The Rest Crewneck",
+      "title": "Heat Happens, Bomb Balm Handles The Rest Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/four-jobs-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.63",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7e0862bb224860fef17",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. on a White Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "wordmark-zip-hoodie",
+      "name": "Lava-Guava Wordmark Zip Hoodie",
+      "title": "Lava-Guava Wordmark Zip Hoodie",
+      "rack": "jackets",
+      "image": "assets/wordmark-zip-hoodie.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.27",
+      "colors": [
+        "Sport Grey"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sport Grey",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7e6c5175dd283094118",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava wordmark with Bomb Balm and Heat happens. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL.",
+      "description": "The Lava-Guava wordmark with Bomb Balm and Heat happens. printed on the back of a Sport Grey Gildan 18600 full zip hooded sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-windbreaker",
+      "name": "Lava-Guava Badge Windbreaker",
+      "title": "Lava-Guava Badge Windbreaker",
+      "rack": "jackets",
+      "image": "assets/badge-windbreaker.jpg",
+      "price": "$45.99",
+      "proposed_price": "$45.99",
+      "base_cost": "$36.58",
+      "colors": [
+        "White Camo"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White Camo",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7e9310cbddca40a9a73",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava Bomb Balm badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL.",
+      "description": "The Lava-Guava Bomb Balm badge printed on the back of a White Camo Independent Trading Co. full-zip windbreaker. Sizes S to 2XL."
+    },
+    {
+      "id": "badge-sweatpants",
+      "name": "Lava-Guava Badge Sweatpants",
+      "title": "Lava-Guava Badge Sweatpants",
+      "rack": "sweatsuits",
+      "image": "assets/badge-sweatpants.jpg",
+      "price": "$39.99",
+      "proposed_price": "$39.99",
+      "base_cost": "$31.63",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a7f9742fb9ead3026232",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Lava-Guava and Heat happens. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL.",
+      "description": "The Lava-Guava badge with Lava-Guava and Heat happens. printed down the left leg of Sand Gildan 18200 sweatpants. Sizes S to 2XL."
+    },
+    {
+      "id": "lockup-dad-cap",
+      "name": "Lava-Guava Bomb Balm Dad Cap",
+      "title": "Lava-Guava Bomb Balm Dad Cap",
+      "rack": "hats",
+      "image": "assets/lockup-dad-cap.jpg",
+      "price": "$20.99",
+      "proposed_price": "$20.99",
+      "base_cost": "$16.12",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a808310cbddca40a9a92",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with the Lava-Guava wordmark, Bomb Balm and Heat happens. printed on the front of a White dad cap.",
+      "description": "The Lava-Guava badge with the Lava-Guava wordmark, Bomb Balm and Heat happens. printed on the front of a White dad cap."
+    },
+    {
+      "id": "wordmark-bucket-hat",
+      "name": "Lava-Guava Wordmark Bucket Hat",
+      "title": "Lava-Guava Wordmark Bucket Hat",
+      "rack": "hats",
+      "image": "assets/wordmark-bucket-hat.jpg",
+      "price": "$26.99",
+      "proposed_price": "$26.99",
+      "base_cost": "$21.05",
+      "colors": [
+        "Bone"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "Bone",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a80cb9b7b5d2d303249f",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava wordmark with Bomb Balm and Heat happens. printed on the front of a Bone bucket hat.",
+      "description": "The Lava-Guava wordmark with Bomb Balm and Heat happens. printed on the front of a Bone bucket hat."
+    },
+    {
+      "id": "wordmark-beanie",
+      "name": "Lava-Guava Bomb Balm Cuffed Beanie",
+      "title": "Lava-Guava Bomb Balm Cuffed Beanie",
+      "rack": "hats",
+      "image": "assets/wordmark-beanie.jpg",
+      "price": "$19.99",
+      "proposed_price": "$19.99",
+      "base_cost": "$15.26",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a812310cbddca40a9aa4",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Lava-Guava Bomb Balm, Heat happens. in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie.",
+      "description": "Lava-Guava Bomb Balm, Heat happens. in crisp type printed on the front of a White Yupoong 1501KC classic cuffed beanie."
+    },
+    {
+      "id": "parched-tote",
+      "name": "Heat Happens Tote Bag",
+      "title": "Heat Happens Tote Bag",
+      "rack": "totes",
+      "image": "assets/parched-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a817310cbddca40a9aad",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. on a Natural cotton tote bag.",
+      "description": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. on a Natural cotton tote bag."
+    },
+    {
+      "id": "mist-tote",
+      "name": "Lava Meets Guava Tote Bag",
+      "title": "Lava Meets Guava Tote Bag",
+      "rack": "totes",
+      "image": "assets/mist-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a8ecc5175dd283094249",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. on a Natural cotton tote bag.",
+      "description": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. on a Natural cotton tote bag."
+    },
+    {
+      "id": "lockup-mug",
+      "name": "Lava-Guava Bomb Balm Mug",
+      "title": "Lava-Guava Bomb Balm Mug",
+      "rack": "mugs",
+      "image": "assets/lockup-mug.jpg",
+      "price": "$6.99",
+      "proposed_price": "$6.99",
+      "base_cost": "$5.03",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "11oz"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a8f0862bb224860ff02a",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with the Lava-Guava wordmark, Bomb Balm and Heat happens. on an 11oz ceramic mug.",
+      "description": "The Lava-Guava badge with the Lava-Guava wordmark, Bomb Balm and Heat happens. on an 11oz ceramic mug."
+    },
+    {
+      "id": "badge-sticker",
+      "name": "Lava-Guava Badge Holographic Sticker",
+      "title": "Lava-Guava Badge Holographic Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-sticker.jpg",
+      "price": "$7.99",
+      "proposed_price": "$7.99",
+      "base_cost": "$6.13",
+      "colors": [
+        "Holographic"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "5\" x 5\""
+      ],
+      "blank": "Holographic",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a8f416062447b0051bd2",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava Bomb Balm badge as a holographic die cut sticker. 3, 4 and 5 inch.",
+      "description": "The Lava-Guava Bomb Balm badge as a holographic die cut sticker. 3, 4 and 5 inch."
+    },
+    {
+      "id": "badge-kiss-sticker",
+      "name": "Lava-Guava Badge Sticker",
+      "title": "Lava-Guava Badge Sticker",
+      "rack": "stickers",
+      "image": "assets/badge-kiss-sticker.jpg",
+      "price": "$2.99",
+      "proposed_price": "$2.99",
+      "base_cost": "$2.32",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "6\" x 6\""
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a8f72d7dc8fcef0528c2",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava Bomb Balm badge as a kiss cut sticker. 3, 4 and 6 inch.",
+      "description": "The Lava-Guava Bomb Balm badge as a kiss cut sticker. 3, 4 and 6 inch."
+    },
+    {
+      "id": "four-jobs-poster",
+      "name": "Heat Happens, Bomb Balm Handles The Rest Poster",
+      "title": "Heat Happens, Bomb Balm Handles The Rest Poster",
+      "rack": "posters",
+      "image": "assets/four-jobs-poster.jpg",
+      "price": "$13.99",
+      "proposed_price": "$13.99",
+      "base_cost": "$10.62",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 18\"",
+        "18\" x 24\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a91b043220c0bc012ada",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. and Defunkolate it. as a matte poster. 12 x 18 and 18 x 24 inch.",
+      "description": "The Lava-Guava badge with Heat happens. Bomb Balm handles the rest. and Defunkolate it. as a matte poster. 12 x 18 and 18 x 24 inch."
+    },
+    {
+      "id": "drought-poster",
+      "name": "Lava Meets Guava Poster",
+      "title": "Lava Meets Guava Poster",
+      "rack": "posters",
+      "image": "assets/drought-poster.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.97",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 16\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a94b16062447b0051c6e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. as a matte poster. 12 x 16 inch.",
+      "description": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. as a matte poster. 12 x 16 inch."
+    },
+    {
+      "id": "mist-pouch",
+      "name": "Lava Meets Guava Zipper Pouch",
+      "title": "Lava Meets Guava Zipper Pouch",
+      "rack": "pouches",
+      "image": "assets/mist-pouch.jpg",
+      "price": "$8.99",
+      "proposed_price": "$8.99",
+      "base_cost": "$6.92",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "8.3\" x 7.8\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a94eb3bbd5a2a9073cba",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. on a zipper accessory pouch.",
+      "description": "The Lava-Guava badge with Lava meets guava. Heat meets fruit. on a zipper accessory pouch."
+    },
+    {
+      "id": "wordmark-journal",
+      "name": "Lava-Guava Wordmark Journal",
+      "title": "Lava-Guava Wordmark Journal",
+      "rack": "journals",
+      "image": "assets/wordmark-journal.jpg",
+      "price": "$11.99",
+      "proposed_price": "$11.99",
+      "base_cost": "$9.52",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "One size"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32a95270fd2aa5c70859d8",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "The Lava-Guava wordmark with Bomb Balm and Heat happens. on a hardcover blank journal.",
+      "description": "The Lava-Guava wordmark with Bomb Balm and Heat happens. on a hardcover blank journal."
     }
   ]
 }
