@@ -46,7 +46,7 @@
     var li = el("li", "slot slot--open");
     var hang = el("div", "slot__hanger");
     hang.innerHTML = HANGER;
-    li.append(hang, el("b", null, "Open hanger"), el("span", null, rack.name + " slot " + n + ". Merch Bot stocks this one."));
+    li.append(hang, el("b", null, "Open hanger"), el("span", null, rack.name + " slot " + n + ". More on the way."));
     return li;
   }
 
