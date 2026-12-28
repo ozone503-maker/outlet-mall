@@ -6,7 +6,7 @@
 <title>The Arcade</title>
 <link rel="stylesheet" href="/mall.css">
 <link rel="stylesheet" href="/units/arcade/arcade.css">
-<link rel="stylesheet" href="/units/arcade/reels.css">
+<link rel="stylesheet" href="/units/arcade/cabinets.css">
 </head>
 <body class="arcade">
 
@@ -40,22 +40,45 @@
 
 <div class="floor">
   <div class="wrap">
-    <div class="label"><h2>Kudoken Reels</h2><span>Fruity Puppy &middot; free to play</span></div>
-    <div class="reels" id="reels">
-      <div class="reels__cab">
-        <p class="reels__marquee">Spin to win</p>
-        <div class="reels__screen" id="reels-screen">
-          <button class="reels__face" id="reels-face" type="button" aria-label="Play Kudoken Reels">
-            <span class="reels__row" id="reels-row"></span>
-            <span class="reels__go">Tap to play</span>
-          </button>
-        </div>
+    <div class="floor-head floor-head--modern">
+      <h2>Modern cabinets</h2>
+      <p>Our own games, running live. Tap a screen to play right here in the cabinet, or open it full screen.</p>
+    </div>
+    <div class="cabs cabs--modern" id="modern-cabs"></div>
+
+    <div class="floor-head floor-head--slots" id="slots">
+      <h2>Slot machine wall</h2>
+      <p>Kudoken reel games, lined up and ready to grow.</p>
+    </div>
+    <div class="slotwall">
+      <div class="cabs cabs--slots" id="slot-wall"></div>
+    </div>
+
+    <a class="kiosk" href="/units/kudoken-credit-union/">
+      <img class="kiosk__art" src="/units/arcade/assets/cabinets/kudoken-credit-union.jpg" alt="Kudoken Credit Union" loading="lazy" decoding="async">
+      <span class="kiosk__text">
+        <h3>Kudoken Credit Union</h3>
+        <p>The town's bank, right next to the slot wall. Kudoken (KDU) is the town's token: earn it in the games, spend it in town.</p>
+        <span class="kiosk__go">Visit the Credit Union</span>
+      </span>
+    </a>
+
+    <noscript>
+      <div class="nojs-games">
+        <p>Play the games:</p>
+        <ul>
+          <li><a href="https://monkeyjockey.space/">Monkey Jockey</a></li>
+          <li><a href="https://www.fishhawaii.space/">Fish Hawai&#x02BB;i</a></li>
+          <li><a href="https://www.flyhawaii.space/">Fly Hawai&#x02BB;i</a></li>
+          <li><a href="https://reel-engine-rho.vercel.app/spin_to_win/">Kudoken Reels</a></li>
+          <li><a href="https://reel-engine-rho.vercel.app/spin_to_win/?theme=shinobi">Kudoken Shinobi</a></li>
+        </ul>
       </div>
-      <div class="reels__say">
-        <p>Wins pay out in KDU. Land a Fruity Puppy jar on all five reels and win a free jar.</p>
-        <p>Every spin is free.</p>
-        <a class="reels__full" id="reels-full" href="#">Play full screen</a>
-      </div>
+    </noscript>
+
+    <div class="floor-head floor-head--vintage">
+      <h2>Vintage corner</h2>
+      <p>The claw, Punch-Out!! and the old machine row.</p>
     </div>
 
     <div class="label"><h2>The claw</h2><span>5 tokens</span></div>
@@ -71,7 +94,7 @@
     <div class="label"><h2>On the floor</h2><span></span></div>
     <div class="players" id="players"></div>
 
-    <div class="label"><h2>The machines</h2><span id="rail-count"></span></div>
+    <div class="label"><h2>The old machine row</h2><span id="rail-count"></span></div>
     <div class="railnav">
       <div class="railnav__dots" id="rail-dots"></div>
       <div class="railnav__btns">
@@ -137,7 +160,7 @@
 <script src="/mall.js" defer></script>
 <script src="/mall-tickets.js" defer></script>
 <script src="/units/arcade/arcade.js" defer></script>
-<script src="/units/arcade/reels.js" defer></script>
+<script src="/units/arcade/cabinets.js" defer></script>
 <script src="/video-governor.js" defer></script>
 <script>
 document.addEventListener('DOMContentLoaded', () => {
