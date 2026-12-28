@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520">
+<rect width="400" height="520" fill="#1c0f2e"/>
+<rect x="70" y="60" width="260" height="460" rx="18" fill="none" stroke="#e8b860" stroke-width="8"/>
+<circle cx="200" cy="210" r="62" fill="none" stroke="#e8b860" stroke-width="6"/>
+<text x="200" y="360" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#e8b860">ROSEMARY</text>
+<text x="200" y="402" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#e8b860">TAROT</text>
+</svg>
