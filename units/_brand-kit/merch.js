@@ -50,6 +50,10 @@
     return li;
   }
 
+  function hostOf(url) {
+    try { return new URL(url, location.href).hostname; } catch (e) { return ""; }
+  }
+
   function shopName(url) {
     var host = "";
     try { host = new URL(url, location.href).hostname.replace(/^www\./, ""); } catch (e) { return "its shop"; }
@@ -70,7 +74,7 @@
     if (meta.childNodes.length) body.append(meta);
     if (p.colors && p.colors.length) body.append(el("small", null, p.colors.join(" · ")));
     if (p.sizes && p.sizes.length) body.append(el("small", null, p.sizes.join(" · ")));
-    body.append(el("i", "slot__go", p.buy_url ? "See it on " + shopName(p.buy_url) + " \u2197" : "Not on sale yet"));
+    body.append(el("i", "slot__go", !p.buy_url ? "Not on sale yet" : /(^|\.)stripe\.com$/.test(hostOf(p.buy_url)) ? "Buy it \u2197" : "See it on " + shopName(p.buy_url) + " \u2197"));
     inner.append(body);
     li.append(inner);
     return li;
