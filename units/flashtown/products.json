@@ -1,0 +1,395 @@
+{
+  "_read_me": "Merch Bot: add products to \"products\". Each one hangs on the rack named in its \"rack\". Open hangers show for every slot a rack still has free. \"wall\" is design art pinned up, not products. Full guide: /docs/MERCH-BOT.md",
+  "_product_shape": {
+    "id": "unique-slug-for-this-piece",
+    "name": "Name exactly as it is sold",
+    "rack": "hoodies",
+    "image": "assets/your-photo.jpg  (or a full https URL)",
+    "price": "$00.00 as shown on the real store",
+    "colors": [
+      "Black",
+      "White"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "2XL"
+    ],
+    "status": "available  or  coming-soon",
+    "buy_url": "https://www.fruitypuppy.com/store/product/...",
+    "blurb": "One short line"
+  },
+  "store": "flashtown",
+  "brand": "flashtown",
+  "racks": [
+    {
+      "id": "tees",
+      "name": "Tees",
+      "slots": 3
+    },
+    {
+      "id": "hoodies",
+      "name": "Hoodies",
+      "slots": 3
+    },
+    {
+      "id": "sweatshirts",
+      "name": "Crewnecks",
+      "slots": 3
+    },
+    {
+      "id": "totes",
+      "name": "Totes",
+      "slots": 3
+    },
+    {
+      "id": "stickers",
+      "name": "Stickers",
+      "slots": 3
+    },
+    {
+      "id": "posters",
+      "name": "Posters",
+      "slots": 3
+    }
+  ],
+  "wall": [
+    {
+      "image": "assets/tee-lava-piranhas.jpg",
+      "name": "Lava Piranhas",
+      "caption": "Beware of the lava piranhas. Chicks eat tomatoes on cooled lava. Flashtown, Hawaii."
+    },
+    {
+      "image": "assets/tee-cat-pee.jpg",
+      "name": "Cat Pee",
+      "caption": "Do I smell like cat pee a little bit? Asked by a cat, in front of a volcano."
+    },
+    {
+      "image": "assets/tee-people-food.jpg",
+      "name": "People Food",
+      "caption": "I feed animals people food. The animals have accepted this arrangement."
+    },
+    {
+      "image": "assets/tee-hot-dog-party.jpg",
+      "name": "Hot Dog Party",
+      "caption": "So is this your first hot dog party? Six cats, one dog, three hot dogs."
+    }
+  ],
+  "products": [
+    {
+      "id": "test-lava-tee",
+      "name": "Beware of the Lava Piranhas Tee",
+      "title": "Beware of the Lava Piranhas Tee",
+      "rack": "tees",
+      "image": "assets/test-lava-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3290e6310cbddca40a86d5",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a white Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a white Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "people-food-tee",
+      "name": "I Feed Animals People Food Tee",
+      "title": "I Feed Animals People Food Tee",
+      "rack": "tees",
+      "image": "assets/people-food-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Ivory"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Ivory",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32913b96851f37390dcec9",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of an Ivory Comfort Colors 1717 garment-dyed tee. Sizes S to 2XL."
+    },
+    {
+      "id": "hot-dog-party-tee",
+      "name": "Hot Dog Party Tee",
+      "title": "Hot Dog Party Tee",
+      "rack": "tees",
+      "image": "assets/hot-dog-party-tee.jpg",
+      "price": "$17.99",
+      "proposed_price": "$17.99",
+      "base_cost": "$13.92",
+      "colors": [
+        "Soft Cream"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Soft Cream",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b329141043220c0bc0118e2",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Soft Cream Bella+Canvas 3001 unisex tee. Sizes S to 2XL."
+    },
+    {
+      "id": "lava-piranhas-hoodie",
+      "name": "Beware of the Lava Piranhas Hoodie",
+      "title": "Beware of the Lava Piranhas Hoodie",
+      "rack": "hoodies",
+      "image": "assets/lava-piranhas-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32916b382225d45209ad1b",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, printed on the back of a White Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "hot-dog-party-hoodie",
+      "name": "Hot Dog Party Hoodie",
+      "title": "Hot Dog Party Hoodie",
+      "rack": "hoodies",
+      "image": "assets/hot-dog-party-hoodie.jpg",
+      "price": "$29.99",
+      "proposed_price": "$29.99",
+      "base_cost": "$23.86",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32916e851102949b01548a",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, printed on the back of a Sand Gildan 18500 pullover hoodie. Sizes S to 2XL."
+    },
+    {
+      "id": "people-food-crewneck",
+      "name": "I Feed Animals People Food Crewneck",
+      "title": "I Feed Animals People Food Crewneck",
+      "rack": "sweatshirts",
+      "image": "assets/people-food-crewneck.jpg",
+      "price": "$25.99",
+      "proposed_price": "$25.99",
+      "base_cost": "$20.61",
+      "colors": [
+        "Sand"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "blank": "Sand",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32917367a290d24f01c11e",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL.",
+      "description": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, printed on the back of a Sand Gildan 18000 crewneck sweatshirt. Sizes S to 2XL."
+    },
+    {
+      "id": "lava-piranhas-tote",
+      "name": "Beware of the Lava Piranhas Tote Bag",
+      "title": "Beware of the Lava Piranhas Tote Bag",
+      "rack": "totes",
+      "image": "assets/lava-piranhas-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32919a742fb9ead3025152",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, on a Natural cotton tote bag.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, on a Natural cotton tote bag."
+    },
+    {
+      "id": "people-food-tote",
+      "name": "I Feed Animals People Food Tote Bag",
+      "title": "I Feed Animals People Food Tote Bag",
+      "rack": "totes",
+      "image": "assets/people-food-tote.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.67",
+      "colors": [
+        "Natural"
+      ],
+      "sizes": [
+        "15\" x 16\""
+      ],
+      "blank": "Natural",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b32919d96851f37390dcf22",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, on a Natural cotton tote bag.",
+      "description": "Jessie's FlashTown Hawai'i design, I Feed Animals People Food, on a Natural cotton tote bag."
+    },
+    {
+      "id": "hot-dog-sticker",
+      "name": "Hot Dog Party Sticker",
+      "title": "Hot Dog Party Sticker",
+      "rack": "stickers",
+      "image": "assets/hot-dog-sticker.jpg",
+      "price": "$2.99",
+      "proposed_price": "$2.99",
+      "base_cost": "$2.32",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "3\" x 3\"",
+        "4\" x 4\"",
+        "6\" x 6\""
+      ],
+      "blank": "White",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291a72d7dc8fcef0514cf",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a kiss cut sticker. 3, 4 and 6 inch.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a kiss cut sticker. 3, 4 and 6 inch."
+    },
+    {
+      "id": "lava-piranhas-poster",
+      "name": "Beware of the Lava Piranhas Poster",
+      "title": "Beware of the Lava Piranhas Poster",
+      "rack": "posters",
+      "image": "assets/lava-piranhas-poster.jpg",
+      "price": "$13.99",
+      "proposed_price": "$13.99",
+      "base_cost": "$10.62",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 18\"",
+        "18\" x 24\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291aab549b6123b0f8a29",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, as a matte poster. 12 x 18 and 18 x 24 inch.",
+      "description": "Jessie's FlashTown Hawai'i design, Beware of the Lava Piranhas, as a matte poster. 12 x 18 and 18 x 24 inch."
+    },
+    {
+      "id": "hot-dog-poster",
+      "name": "Hot Dog Party Poster",
+      "title": "Hot Dog Party Poster",
+      "rack": "posters",
+      "image": "assets/hot-dog-poster.jpg",
+      "price": "$12.99",
+      "proposed_price": "$12.99",
+      "base_cost": "$9.97",
+      "colors": [
+        "Matte"
+      ],
+      "sizes": [
+        "12\" x 16\""
+      ],
+      "blank": "Matte",
+      "status": "awaiting Jessie publish OK",
+      "buy_url": "",
+      "checkout_link": "",
+      "printify_draft_id": "6b3291ae043220c0bc01193f",
+      "printify_shop_id": 4867886,
+      "print_provider_id": 99,
+      "published": false,
+      "blurb": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a matte poster. 12 x 16 inch.",
+      "description": "Jessie's FlashTown Hawai'i design, So Is This Your First Hot Dog Party, as a matte poster. 12 x 16 inch."
+    }
+  ]
+}
