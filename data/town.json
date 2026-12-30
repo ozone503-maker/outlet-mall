@@ -109,7 +109,7 @@
     {
       "id": "flashtown", "name": "FlashTown", "tag": "Farm and sanctuary",
       "color": "#8EE59A", "dark": "#36A651",
-      "door": "/units/flashtown/", "room": true,
+      "door": "/units/flashtown/", "room": false,
       "site": { "url": "https://flashtown.space", "status": "live" },
       "box": [208, 913, 466, 1048],
       "line": "Fruit farm, botanical garden and cat sanctuary on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.",

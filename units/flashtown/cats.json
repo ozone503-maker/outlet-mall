@@ -1,0 +1,158 @@
+{
+  "_read_me": "The FlashTown cat room. One entry per cat on the floor. Put the cat's real name in \"name\" and it shows on the page; empty shows a name slot. Cat art goes at \"image\" (sitting, eyes open) and \"image_pet\" (being petted, eyes closed). Until a file lands, the page draws a stand-in from \"look\".",
+  "cats": [
+    {
+      "slot": 1,
+      "name": "",
+      "coat": "Orange tabby",
+      "image": "assets/cats/cat-01.webp",
+      "image_pet": "assets/cats/cat-01-pet.webp",
+      "look": {
+        "fur": "#F29B38",
+        "dark": "#C2621A",
+        "eye": "#7BB043",
+        "stripes": true
+      }
+    },
+    {
+      "slot": 2,
+      "name": "",
+      "coat": "Black",
+      "image": "assets/cats/cat-02.webp",
+      "image_pet": "assets/cats/cat-02-pet.webp",
+      "look": {
+        "fur": "#2B2622",
+        "dark": "#14110F",
+        "eye": "#F2C230"
+      }
+    },
+    {
+      "slot": 3,
+      "name": "",
+      "coat": "White",
+      "image": "assets/cats/cat-03.webp",
+      "image_pet": "assets/cats/cat-03-pet.webp",
+      "look": {
+        "fur": "#F7F4EE",
+        "dark": "#E3DCD0",
+        "eye": "#5AA7E0"
+      }
+    },
+    {
+      "slot": 4,
+      "name": "",
+      "coat": "Calico",
+      "image": "assets/cats/cat-04.webp",
+      "image_pet": "assets/cats/cat-04-pet.webp",
+      "look": {
+        "fur": "#F7F2E8",
+        "dark": "#E3DCD0",
+        "patch": "#E8893A",
+        "patch2": "#2E2824",
+        "eye": "#D9A33A"
+      }
+    },
+    {
+      "slot": 5,
+      "name": "",
+      "coat": "Grey",
+      "image": "assets/cats/cat-05.webp",
+      "image_pet": "assets/cats/cat-05-pet.webp",
+      "look": {
+        "fur": "#8D939B",
+        "dark": "#6A7078",
+        "eye": "#E5B33A"
+      }
+    },
+    {
+      "slot": 6,
+      "name": "",
+      "coat": "Tuxedo",
+      "image": "assets/cats/cat-06.webp",
+      "image_pet": "assets/cats/cat-06-pet.webp",
+      "look": {
+        "fur": "#26221F",
+        "dark": "#14110F",
+        "chest": "#F7F4EE",
+        "eye": "#9BCB4A"
+      }
+    },
+    {
+      "slot": 7,
+      "name": "",
+      "coat": "Cream point",
+      "image": "assets/cats/cat-07.webp",
+      "image_pet": "assets/cats/cat-07-pet.webp",
+      "look": {
+        "fur": "#EADBC4",
+        "dark": "#5A4235",
+        "points": true,
+        "eye": "#4C8FD6"
+      }
+    },
+    {
+      "slot": 8,
+      "name": "",
+      "coat": "Tortie",
+      "image": "assets/cats/cat-08.webp",
+      "image_pet": "assets/cats/cat-08-pet.webp",
+      "look": {
+        "fur": "#3A2A22",
+        "dark": "#22180F",
+        "patch": "#C9772E",
+        "eye": "#E0A43A"
+      }
+    },
+    {
+      "slot": 9,
+      "name": "",
+      "coat": "Cream",
+      "image": "assets/cats/cat-09.webp",
+      "image_pet": "assets/cats/cat-09-pet.webp",
+      "look": {
+        "fur": "#F3DDB2",
+        "dark": "#D9B87D",
+        "eye": "#C08A2E"
+      }
+    },
+    {
+      "slot": 10,
+      "name": "",
+      "coat": "Brown tabby",
+      "image": "assets/cats/cat-10.webp",
+      "image_pet": "assets/cats/cat-10-pet.webp",
+      "look": {
+        "fur": "#8B6A4A",
+        "dark": "#4E3A28",
+        "stripes": true,
+        "eye": "#A9B84A"
+      }
+    },
+    {
+      "slot": 11,
+      "name": "",
+      "coat": "Grey and white",
+      "image": "assets/cats/cat-11.webp",
+      "image_pet": "assets/cats/cat-11-pet.webp",
+      "look": {
+        "fur": "#8D939B",
+        "dark": "#6A7078",
+        "chest": "#F7F4EE",
+        "eye": "#7BB043"
+      }
+    },
+    {
+      "slot": 12,
+      "name": "",
+      "coat": "Ginger and white",
+      "image": "assets/cats/cat-12.webp",
+      "image_pet": "assets/cats/cat-12-pet.webp",
+      "look": {
+        "fur": "#E8893A",
+        "dark": "#B85F1C",
+        "chest": "#F7F4EE",
+        "eye": "#D9A33A"
+      }
+    }
+  ]
+}

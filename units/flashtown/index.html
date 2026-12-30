@@ -4,71 +4,107 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>FlashTown | Fruity Puppy Outlet Mall</title>
-<meta name="description" content="FlashTown, farm and sanctuary. Fruit farm, botanical garden and cat sanctuary on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.">
+<meta name="description" content="FlashTown, the cat petting zoo in the Fruity Puppy Outlet Mall. Pet the cats, then shop the FlashTown racks. The real farm and sanctuary is on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.">
 <link rel="canonical" href="https://outletmall.space/units/flashtown/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="FlashTown">
-<meta property="og:description" content="Fruit farm, botanical garden and cat sanctuary on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.">
+<meta property="og:title" content="FlashTown | Cat petting zoo">
+<meta property="og:description" content="Pet the cats, then shop the FlashTown racks.">
 <meta property="og:url" content="https://outletmall.space/units/flashtown/">
-<meta property="og:image" content="https://outletmall.space/assets/town/flashtown.png">
+<meta property="og:image" content="https://outletmall.space/units/flashtown/assets/storefront.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#36A651">
 <link rel="stylesheet" href="/mall.css">
-<link rel="stylesheet" href="/town/town.css">
+<link rel="stylesheet" href="/units/_brand-kit/brand-kit.css">
+<link rel="stylesheet" href="/units/_brand-kit/merch.css">
+<link rel="stylesheet" href="/units/flashtown/petting-zoo.css">
 </head>
-<!-- Built by scripts/build-town.mjs from data/town.json. Edit those, not this file. -->
-<body class="townroom" style="--c:#8EE59A;--d:#36A651">
+<!-- Hand-built store page. data/town.json sets "room": false for flashtown so scripts/build-town.mjs leaves this file alone.
+     Cats: units/flashtown/cats.json. Merch: units/flashtown/products.json (see /docs/MERCH-BOT.md). -->
+<body class="bk bk--merch ft" style="--main:#36A651;--soft:#DDF5DF;--deep:#1D5A2E;--sun:#FFB347">
 
-<section class="front" id="approach">
- <div class="awning" aria-hidden="true"></div>
- <div class="front__body">
-  <div class="front__art slot" data-shot="/units/flashtown/assets/storefront.jpg" data-need="FlashTown Farm: berries, jungle and a few of the cats">
-   <img class="slot__stand" src="/assets/town/flashtown.png" alt="FlashTown on the town map" decoding="async">
-   <span class="slot__tag"><b>Art goes here</b><i>units/flashtown/assets/storefront.jpg</i><em>FlashTown Farm: berries, jungle and a few of the cats</em></span>
+<nav class="bk-top" aria-label="Where you are">
+  <a href="/">&larr; Hallway</a>
+  <span class="here">FlashTown</span>
+  <a href="/map/"><span class="hide-sm">Town </span>map &rarr;</a>
+</nav>
+
+<header class="bk-hero ft-hero" id="top">
+  <div class="bk-hero__paint"></div>
+  <div class="bk-hero__media"><img src="/units/flashtown/assets/storefront.jpg" alt="" decoding="async" data-fallback="hide"></div>
+  <div class="bk-card">
+    <p class="bk-eyebrow">Town map &middot; Farm and sanctuary</p>
+    <h1 class="bk-title">FlashTown</h1>
+    <p class="bk-tag">The cat petting zoo. About twenty-five cats live at the real farm, and a few of them run this room.</p>
+    <div class="bk-btns">
+      <a class="bk-btn" href="#cats">Pet the cats &darr;</a>
+      <a class="bk-btn bk-btn--ghost" href="#racks">FlashTown merch &darr;</a>
+    </div>
   </div>
-  <div class="front__text">
-   <p class="eyebrow">Town map &middot; Fruity Puppy Outlet Mall</p>
-   <h1 class="title">FlashTown</h1>
-   <p class="tag">Farm and sanctuary</p>
-   <p class="sub">Fruit farm, botanical garden and cat sanctuary on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.</p>
-   <a class="go" href="https://flashtown.space" target="_blank" rel="noopener">Go to flashtown.space</a>
-   <p class="go__note">Opens the real site in a new tab. The mall stays where you left it.</p>
+</header>
+
+<main class="bk-wrap" data-merch="/units/flashtown/">
+
+  <section class="bk-sec ft-room" id="cats" aria-labelledby="cats-h">
+    <div class="bk-h"><h2 id="cats-h">The cat room</h2><span>Tap a cat to say hi. Hold to pet.</span></div>
+    <div class="ft-bar">
+      <p class="ft-count"><b data-pets>0</b> pets given</p>
+      <button type="button" class="ft-sound" data-sound aria-pressed="true">Purr sound on</button>
+    </div>
+    <div class="ft-floor" data-floor>
+      <ul class="ft-cats" data-cats><noscript><li class="bk-note">The cats need JavaScript to come out.</li></noscript></ul>
+    </div>
+    <p class="ft-rules">Gentle hands. If a cat walks off, let it go. It'll come back.</p>
+  </section>
+
+  <section class="bk-sec bk-wall" data-live hidden>
+    <div class="bk-h"><h2>On the wall</h2><span>Made at the farm</span></div>
+    <div class="bk-gallery"></div>
+  </section>
+
+  <section class="bk-sec" id="racks" data-live>
+    <div class="bk-h"><h2>FlashTown merch</h2><span data-count>Racks are up, stock is on the way</span></div>
+    <div class="bk-racks"><noscript><p class="bk-note">The racks need JavaScript to hang.</p></noscript></div>
+  </section>
+
+  <div class="bk-two">
+    <aside class="bk-counter">
+      <h2>The real farm</h2>
+      <p>Fruit farm, botanical garden and cat sanctuary on the Big Island of Hawaiʻi, where Fruity Puppy is handmade.</p>
+      <a class="bk-btn" href="https://flashtown.space" target="_blank" rel="noopener">Go to flashtown.space &#8599;</a>
+    </aside>
+    <a class="bk-door" href="/units/fruity-puppy-front-door/">
+      <h2>Fruity Puppy, next door</h2>
+      <p>Berries and tropical fruit, watered from the rain, made into skincare.</p>
+      <span class="go">Walk over &rarr;</span>
+    </a>
   </div>
- </div>
-</section>
 
-<div class="wrap">
- <section class="block" id="inside">
-  <div class="label"><h2>Inside</h2><span>Live site</span></div>
-  <div class="exhibits">
-  <a class="exhibit" href="/units/fruity-puppy-front-door/"><b>The fruit</b><span>Berries and tropical fruit, watered from the rain.</span><small>In the mall →</small></a>
-  <a class="exhibit" href="https://flashtown.space" target="_blank" rel="noopener"><b>The sanctuary</b><span>About twenty-five cats live here.</span><small>flashtown.space ↗</small></a>
-  <a class="exhibit" href="/units/ishipmyplants/"><b>Plants to ship</b><span>ishipmyplants, the plant store.</span><small>In the mall →</small></a>
-  </div>
- </section>
+  <section class="bk-sec ft-roads" aria-labelledby="roads-h">
+    <div class="bk-h"><h2 id="roads-h">Roads from here</h2><span>The arrows on the town map</span></div>
+    <ul>
+      <li><a href="/" style="--rc:#FFD84A">Fruity Puppy Outlet Mall <small>Center of town</small></a></li>
+      <li><a href="/units/brobots-retail/" style="--rc:#B8B8B8">BroBots Space Factory <small>Retail space</small></a></li>
+      <li><a href="/units/ishipmyplants/" style="--rc:#8FD45A">ishipmyplants <small>Real plant store</small></a></li>
+      <li><a href="/units/fruity-puppy-front-door/" style="--rc:#E07BC8">Fruity Puppy <small>Front door</small></a></li>
+      <li><a href="/map/" style="--rc:#36A651">The whole town map <small>Every place</small></a></li>
+    </ul>
+  </section>
+</main>
 
- <section class="block" id="roads">
-  <div class="label"><h2>Roads from here</h2><span>The arrows on the town map</span></div>
-  <ul class="roads">
-  <li><a href="/" style="--rc:#FFD84A;--rd:#D9A400">Fruity Puppy Outlet Mall <small>Center of town</small></a></li>
-  <li><a href="/units/brobots-retail/" style="--rc:#E8E8E8;--rd:#9A9A9A">BroBots Space Factory <small>Retail space</small></a></li>
-  <li><a href="/units/ishipmyplants/" style="--rc:#C3F285;--rd:#6DB33F">ishipmyplants <small>Real plant store</small></a></li>
-  <li><a href="/units/fruity-puppy-front-door/" style="--rc:#FF9EE0;--rd:#C44FB0">Fruity Puppy <small>Front door</small></a></li>
-  </ul>
-  <p class="roads__map"><a href="/map/">See the whole town map</a></p>
- </section>
-</div>
-
-<p class="fine">FlashTown &middot; Fruity Puppy Outlet Mall</p>
+<p class="bk-fine">FlashTown &middot; Fruity Puppy Outlet Mall</p>
 
 <div class="unit-nav">
- <a class="unit-nav__back" href="/" aria-label="Back to hallway">&larr; Back to hallway</a>
- <div class="unit-nav__doors">
-  <a class="unit-nav__prev" href="#" id="nav-prev" aria-label="Previous store">&larr; Previous</a>
-  <a class="unit-nav__next" href="#" id="nav-next" aria-label="Next store">Next &rarr;</a>
- </div>
+  <a class="unit-nav__back" href="/" aria-label="Back to hallway">&larr; Back to hallway</a>
+  <div class="unit-nav__doors">
+    <a class="unit-nav__prev" href="#" id="nav-prev" aria-label="Previous store">&larr; Previous</a>
+    <a class="unit-nav__next" href="#" id="nav-next" aria-label="Next store">Next &rarr;</a>
+  </div>
 </div>
 
 <script src="/hallway.js" defer></script>
 <script src="/mall.js" defer></script>
-<script src="/town/town.js" defer></script>
+<script src="/units/_brand-kit/brand-kit.js" defer></script>
+<script src="/units/_brand-kit/merch.js" defer></script>
+<script src="/units/flashtown/petting-zoo.js" defer></script>
 </body>
 </html>
