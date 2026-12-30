@@ -89,3 +89,8 @@
   .ft-cat .tail,.ft-cat.is-petting .ft-cat__pet svg,.ft-cat.is-petting .ft-cat__pet img,.ft-cat.is-rolled .ft-cat__pet svg{animation:none}
   .ft-heart{animation-duration:1ms}
 }
+
+/* Over the room art, keep the labels readable. */
+.ft-floor.has-room .ft-coat{padding:3px 10px;border-radius:999px;background:rgba(255,248,236,.9);color:var(--ink-2)}
+.ft-floor.has-room .ft-name--slot{background:rgba(255,248,236,.92)}
+.ft-floor.has-room .ft-meter{background:rgba(255,248,236,.85)}
