@@ -48,14 +48,14 @@
 .ft-cat.is-petting .tail{animation-duration:1.1s}
 .ft-cat .ear-l{transform-origin:70px 52px}
 .ft-cat.is-flick .ear-l{animation:ft-flick 260ms ease-in-out 2}
-.ft-cat.is-rolled .ft-cat__pet svg,.ft-cat.is-rolled .ft-cat__pet img{animation:ft-roll 1600ms var(--ease)}
+.ft-cat.is-rolled .ft-cat__pet svg,.ft-cat.is-rolled .ft-cat__pet img{transform-origin:50% 55%;animation:ft-roll 1600ms var(--ease)}
 .ft-cat.is-away .ft-cat__pet{transform:translateX(140%) rotate(6deg);opacity:0;transition:transform 900ms var(--ease),opacity 900ms}
 .ft-cat.is-back .ft-cat__pet{transition:transform 700ms var(--bounce),opacity 400ms}
 
 @keyframes ft-lean{0%,100%{transform:rotate(-2deg) scaleY(.99)}50%{transform:rotate(2.5deg) scaleY(1.01)}}
 @keyframes ft-tail{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(10deg)}}
 @keyframes ft-flick{50%{transform:rotate(-14deg)}}
-@keyframes ft-roll{0%{transform:rotate(0)}35%{transform:rotate(-90deg) translateY(-6%)}70%{transform:rotate(-90deg) translateY(-6%)}100%{transform:rotate(0)}}
+@keyframes ft-roll{0%{transform:rotate(0)}35%{transform:translateY(8%) rotate(-80deg) scale(.82)}70%{transform:translateY(8%) rotate(-80deg) scale(.82)}100%{transform:rotate(0)}}
 
 .ft-meter{width:74%;max-width:150px;height:8px;margin:8px 0 0;border-radius:999px;background:rgba(255,255,255,.55);overflow:hidden}
 .ft-meter i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--sun),#E86A8E);transition:width 200ms var(--ease)}
