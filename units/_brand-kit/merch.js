@@ -108,7 +108,7 @@
       host.append(sec);
     });
 
-    var count = root.querySelector("[data-count]");
+    var count = root.querySelector("[data-count]") || document.querySelector("[data-count]");
     if (count) count.textContent = total ? total + (total === 1 ? " piece" : " pieces") + " on the racks" : "Racks are up, stock is on the way";
   }
 
